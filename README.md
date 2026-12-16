@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, repos, and field notes I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/).
 
-**16 sources** · **64 installable skills** · **7 resources & tips** · Machine-readable index: [`skills.json`](./skills.json)
+**17 sources** · **65 installable skills** · **7 resources & tips** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -41,6 +41,7 @@ npx skills add tonyethera/skills --all
 | [**Webapp Testing (Anthropic)**](https://github.com/anthropics/skills/tree/main/skills) | `skill` | Verification & Review | `playwright` `browser-qa` | Playwright browser verification toolkit for testing real rendered UI, console logs, and screenshots locally. | — | 1 |
 | [**Vitest Best Practices**](https://github.com/gohypergiant/agent-skills/tree/main/skills) | `skill` | Verification & Review | `testing` `typescript` | Clean Vitest patterns for AAA structure, async assertions, test doubles, and fast suites. | — | 1 |
 | [**Obsidian Skills**](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills) | `plugin` | Knowledge & Discovery | `obsidian` `pkm` `markdown` | Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction. | — | 7 |
+| [**Jane Street Agent Skills**](https://github.com/janestreet/agent_skills) | `skill-repo` | Knowledge & Discovery | `learning` `tutoring` `socratic` | Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading. | — | 1 |
 | [**Find Skills (Vercel Labs)**](https://github.com/vercel-labs/skills/tree/main/skills) | `skill` | Knowledge & Discovery | `meta` `discovery` | Search and vet open-source skills from the skills.sh registry before writing new workflows from scratch. | [skills.sh Directory](https://skills.sh/) | 1 |
 
 ## Skills by Category
@@ -126,7 +127,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`supabase-postgres-best-practices`**](./skills/supabase-postgres-best-practices/SKILL.md) | [Supabase Agent Skills](https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices) | `skill-repo` | `daily-driver` `postgres` `rls` `sql` | Always load before altering tables, writing migrations, indexing, or auditing RLS policies. | — |
 | [**`use-railway`**](./skills/use-railway/SKILL.md) | [Railway Skills](https://github.com/railwayapp/railway-skills/tree/main/plugins/railway/skills/use-railway) | `plugin` | `infra` `deployment` `railway` | Provision services, configure env vars, debug build failures, and inspect logs on Railway. | — |
 
-### Knowledge & Discovery (10)
+### Knowledge & Discovery (11)
 
 | Skill | Pack | Type | Labels | Description | Resources |
 | --- | --- | --- | --- | --- | --- |
@@ -139,6 +140,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`json-canvas`**](./skills/json-canvas/SKILL.md) | [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/json-canvas) | `plugin` | `obsidian` `pkm` `markdown` `canvas` | Create and edit spatial .canvas boards for architecture and visual thinking. | — |
 | [**`defuddle`**](./skills/defuddle/SKILL.md) | [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/defuddle) | `plugin` | `obsidian` `pkm` `markdown` `extraction` `research` | Extract clean markdown and YouTube transcripts from URLs without scraper bloat. | — |
 | [**`knap`**](./skills/knap/SKILL.md) | [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/knap) | `plugin` | `obsidian` `pkm` `markdown` `templates` | Render structured JSON/CSV or Defuddle output into clean templated markdown notes. | — |
+| [**`socratic-tutor`**](./skills/socratic-tutor/SKILL.md) | [Jane Street Agent Skills](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) | `skill-repo` | `learning` `tutoring` `socratic` `mastery` `teach` | Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check. | — |
 | [**`find-skills`**](./skills/find-skills/SKILL.md) | [Find Skills (Vercel Labs)](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | `skill` | `meta` `discovery` `skills.sh` | Discover battle-tested skills by domain and vet install counts/sources before adopting. | [skills.sh Directory](https://skills.sh/) |
 
 ## Resources & Field Notes

@@ -580,6 +580,26 @@
       }
     },
     {
+      "id": "janestreet",
+      "name": "Jane Street Agent Skills",
+      "kind": "skill-repo",
+      "repo": "janestreet/agent_skills",
+      "branch": "master",
+      "subdir": "",
+      "license": "MIT",
+      "category": "Knowledge & Discovery",
+      "labels": ["learning", "tutoring", "socratic"],
+      "description": "Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading.",
+      "sync": "vendor",
+      "include": ["socratic-tutor"],
+      "skills": {
+        "socratic-tutor": {
+          "labels": ["learning", "mastery", "teach"],
+          "description": "Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check."
+        }
+      }
+    },
+    {
       "id": "find-skills",
       "name": "Find Skills (Vercel Labs)",
       "kind": "skill",
