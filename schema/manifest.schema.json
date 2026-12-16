@@ -94,7 +94,7 @@
           "shortTitle": { "type": "string" },
           "type": {
             "type": "string",
-            "enum": ["video", "article", "docs", "repo", "tip"]
+            "enum": ["directory", "video", "article", "docs", "repo", "tip"]
           },
           "url": { "type": "string" },
           "author": { "type": "string" },
