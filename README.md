@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, repos, and directories I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/).
 
-**14 sources** · **94 installable skills** · **9 directories** · Machine-readable index: [`skills.json`](./skills.json)
+**15 sources** · **95 installable skills** · **9 directories** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -40,6 +40,7 @@ npx skills add tonyethera/skills --all
 | [**HyperFrames**](https://github.com/heygen-com/hyperframes) | Design & Motion | Official HeyGen HyperFrames suite for deterministic HTML-to-MP4 video production, 450+ visual blocks, Figma-to-video, slideshows, and Remotion porting. |
 | [**Hairline**](https://github.com/lucasmarkes/hairline) | Design & Motion | Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals. |
 | [**REA**](https://github.com/morluto/rea) | Engineering & Architecture | Reverse Engineer Anything — decompile and inspect shipped native, Electron/JS, mobile, firmware, and browser targets from runtime evidence. |
+| [**REA Video**](https://github.com/JuneYaooo/rea-video) | Design & Motion | Reverse-engineer any video shot by shot — classify filmed, AI-generated, or coded footage, break down overlays and audio, and output VIDEO.md remake plans. |
 
 ## Skills by Category
 
@@ -60,7 +61,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`shipping-and-launch`**](./skills/shipping-and-launch/SKILL.md) | [Addy Osmani](https://github.com/addyosmani/agent-skills/tree/main/skills/shipping-and-launch) | Final pre-release checklist covering rollout, observability, and launch readiness. |
 | [**`sharpen`**](./skills/sharpen/SKILL.md) | [Lauren Tan Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/sharpen) | Make a task deeper rather than bigger by rewriting the prompt from a top-practitioner angle. |
 
-### Design & Motion (43)
+### Design & Motion (44)
 
 | Skill | Pack | Description |
 | --- | --- | --- |
@@ -107,6 +108,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`slideshow`**](./skills/slideshow/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/slideshow) | Build live interactive HyperFrames slide decks with fragment reveals, hotspots, and presenter notes. |
 | [**`remotion-to-hyperframes`**](./skills/remotion-to-hyperframes/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/remotion-to-hyperframes) | Port existing Remotion, Lottie, Three.js, Motion Canvas, or After Effects animations into HyperFrames. |
 | [**`hairline-create`**](./skills/hairline-create/SKILL.md) | [Hairline](https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create) | Generate self-contained interactive isometric hairline figures that respond to cursor movement. |
+| [**`rea-video`**](./skills/rea-video/SKILL.md) | [REA Video](https://github.com/JuneYaooo/rea-video/tree/main/skills/rea-video) | Dissect reference videos shot by shot (filmed vs AI vs coded, overlays, SFX/BGM, lighting) and produce structured VIDEO.md remake plans. |
 
 ### Engineering & Architecture (11)
 

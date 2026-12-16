@@ -813,6 +813,28 @@
           "description": "Analyze shipped binaries, Electron/JS bundles, firmware, and browser apps via decompilation and passive runtime evidence."
         }
       }
+    },
+    {
+      "id": "rea-video",
+      "name": "REA Video",
+      "kind": "skill-repo",
+      "repo": "JuneYaooo/rea-video",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "Apache-2.0",
+      "tag": "Video",
+      "category": "Design & Motion",
+      "labels": ["video", "reverse-engineering", "remake"],
+      "description": "Reverse-engineer any video shot by shot — classify filmed, AI-generated, or coded footage, break down overlays and audio, and output VIDEO.md remake plans.",
+      "sync": "vendor",
+      "include": ["rea-video"],
+      "skills": {
+        "rea-video": {
+          "tag": "Video",
+          "labels": ["video", "breakdown", "remake"],
+          "description": "Dissect reference videos shot by shot (filmed vs AI vs coded, overlays, SFX/BGM, lighting) and produce structured VIDEO.md remake plans."
+        }
+      }
     }
   ],
   "directories": [

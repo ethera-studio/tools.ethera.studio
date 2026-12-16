@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T21:53:27.966Z",
+  "generatedAt": "2026-12-16T21:55:05.123Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
   "installCommand": "npx skills add tonyethera/skills",
   "stats": {
-    "totalSources": 14,
-    "totalSkills": 94,
+    "totalSources": 15,
+    "totalSkills": 95,
     "totalDirectories": 9,
     "byCategory": {
       "SDLC & Planning": 10,
       "Engineering & Architecture": 11,
       "Verification & Review": 15,
-      "Design & Motion": 43,
+      "Design & Motion": 44,
       "Knowledge & Discovery": 12,
       "Cloud & Data": 3
     },
     "byKind": {
-      "skill-repo": 10,
+      "skill-repo": 11,
       "plugin": 4
     }
   },
@@ -503,6 +503,35 @@
       "lastSynced": "2026-12-16T21:46:12.679Z",
       "skillNames": [
         "reverse-engineer-anything"
+      ]
+    },
+    {
+      "id": "rea-video",
+      "name": "REA Video",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "JuneYaooo/rea-video",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/JuneYaooo/rea-video/tree/main/skills",
+      "repoUrl": "https://github.com/JuneYaooo/rea-video",
+      "installCommand": "npx skills add tonyethera/skills -s rea-video",
+      "license": "Apache-2.0",
+      "official": false,
+      "tag": "Video",
+      "category": "Design & Motion",
+      "labels": [
+        "video",
+        "reverse-engineering",
+        "remake"
+      ],
+      "description": "Reverse-engineer any video shot by shot — classify filmed, AI-generated, or coded footage, break down overlays and audio, and output VIDEO.md remake plans.",
+      "status": "synced",
+      "commitSha": "5a36ddadd7e6eb91f6031775dc02a00ab88f5500",
+      "commitDate": "2026-12-16T08:26:26-08:00",
+      "lastSynced": "2026-12-16T21:55:05.123Z",
+      "skillNames": [
+        "rea-video"
       ]
     }
   ],
@@ -3022,6 +3051,33 @@
       "license": "MIT",
       "status": "synced",
       "lastSynced": "2026-12-16T21:46:12.679Z"
+    },
+    {
+      "name": "rea-video",
+      "upstreamName": "rea-video",
+      "frontmatterName": "rea-video",
+      "sourceId": "rea-video",
+      "sourceName": "REA Video",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Video",
+      "category": "Design & Motion",
+      "labels": [
+        "video",
+        "reverse-engineering",
+        "remake",
+        "breakdown"
+      ],
+      "description": "Dissect reference videos shot by shot (filmed vs AI vs coded, overlays, SFX/BGM, lighting) and produce structured VIDEO.md remake plans.",
+      "upstreamDescription": "逆向拆解一条视频是怎么做出来的——逐镜头判断实拍 / 影视片段 / AI 生成 / 3D 渲染 / 2D 动画 / 定格动画 / 代码模板渲染 / 录屏截图 / 静态图推拉 / 静帧，以及实拍是否经过 AI 加工（换脸、对口型、风格化），标出后期叠加层（逐句字幕时间轴、花字、标题、贴纸 / GIF / 表情包、画中画）和用户真实素材，拆解人声、背景音乐、音效（卡在哪个画面事件上）与剪辑节奏，并给出可执行的复刻方案（可用 capsule-cinema、ChatCut 等复刻）；也能抓魔术揭秘、反转、高潮、穿帮等特殊时刻，出逐帧图解和慢放。当用户给出参考视频、问\"这条视频怎么做的 / 是不是 AI / 用了什么素材 / 怎么复刻 / 想二创或做一条同款 / 魔术怎么变的 / 抓高光\"时使用。Use when the user shares a reference video and asks how it was made, whether it is AI, what footage it uses, how to remake it, or how a magic trick works; reply in the user's language.",
+      "skillPath": "skills/rea-video/SKILL.md",
+      "upstreamPath": "skills/rea-video",
+      "repoUrl": "https://github.com/JuneYaooo/rea-video",
+      "upstreamUrl": "https://github.com/JuneYaooo/rea-video/tree/main/skills/rea-video",
+      "commitSha": "5a36ddadd7e6eb91f6031775dc02a00ab88f5500",
+      "license": "Apache-2.0",
+      "status": "synced",
+      "lastSynced": "2026-12-16T21:55:05.123Z"
     }
   ],
   "directories": [
