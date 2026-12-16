@@ -680,6 +680,16 @@
       "author": "Julien Thibeaut (ibelick)",
       "linksTo": ["ibelick", "extract-taste"],
       "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components."
+    },
+    {
+      "id": "ras-mic-ui-design-solved",
+      "title": "UI Design Is Solved",
+      "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+      "author": "Ras Mic",
+      "linksTo": ["ibelick", "extract-taste"],
+      "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages."
     }
   ]
 }
