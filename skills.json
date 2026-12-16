@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T20:05:12.373Z",
+  "generatedAt": "2026-12-16T20:24:33.561Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
@@ -182,34 +182,6 @@
       ]
     },
     {
-      "id": "hairline",
-      "name": "Hairline",
-      "kind": "skill-repo",
-      "sync": "vendor",
-      "repo": "lucasmarkes/hairline",
-      "branch": "main",
-      "subdir": "skills",
-      "url": "https://github.com/lucasmarkes/hairline/tree/main/skills",
-      "repoUrl": "https://github.com/lucasmarkes/hairline",
-      "installCommand": "npx skills add tonyethera/skills -s hairline-create",
-      "license": "MIT",
-      "official": false,
-      "tag": "Design",
-      "category": "Design & Motion",
-      "labels": [
-        "isometric",
-        "svg"
-      ],
-      "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
-      "status": "synced",
-      "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
-      "commitDate": "2026-11-13T17:50:35-03:00",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "skillNames": [
-        "hairline-create"
-      ]
-    },
-    {
       "id": "ibelick",
       "name": "ibelick",
       "kind": "skill-repo",
@@ -367,6 +339,34 @@
       "lastSynced": "2026-12-16T12:54:53.633Z",
       "skillNames": [
         "socratic-tutor"
+      ]
+    },
+    {
+      "id": "hairline",
+      "name": "Hairline",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "lucasmarkes/hairline",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/lucasmarkes/hairline/tree/main/skills",
+      "repoUrl": "https://github.com/lucasmarkes/hairline",
+      "installCommand": "npx skills add tonyethera/skills -s hairline-create",
+      "license": "MIT",
+      "official": false,
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "isometric",
+        "svg"
+      ],
+      "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
+      "status": "synced",
+      "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
+      "commitDate": "2026-11-13T17:50:35-03:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "hairline-create"
       ]
     }
   ],
@@ -1476,32 +1476,6 @@
       "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
-      "name": "hairline-create",
-      "upstreamName": "hairline-create",
-      "frontmatterName": "hairline-create",
-      "sourceId": "hairline",
-      "sourceName": "Hairline",
-      "kind": "skill-repo",
-      "sync": "vendor",
-      "tag": "Design",
-      "category": "Design & Motion",
-      "labels": [
-        "isometric",
-        "svg",
-        "visuals"
-      ],
-      "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement.",
-      "upstreamDescription": "Use when someone asks for a new Hairline figure, or runs /hairline-create with an idea. Draws one isometric line figure that answers the pointer, in the style and on the engine of @lucasmarkes/hairline, and hands it over as a single self-contained HTML file.",
-      "skillPath": "skills/hairline-create/SKILL.md",
-      "upstreamPath": "skills/hairline-create",
-      "repoUrl": "https://github.com/lucasmarkes/hairline",
-      "upstreamUrl": "https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create",
-      "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z"
-    },
-    {
       "name": "baseline-ui",
       "upstreamName": "baseline-ui",
       "frontmatterName": "baseline-ui",
@@ -2196,6 +2170,32 @@
       "license": "MIT",
       "status": "synced",
       "lastSynced": "2026-12-16T12:54:53.633Z"
+    },
+    {
+      "name": "hairline-create",
+      "upstreamName": "hairline-create",
+      "frontmatterName": "hairline-create",
+      "sourceId": "hairline",
+      "sourceName": "Hairline",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "isometric",
+        "svg",
+        "visuals"
+      ],
+      "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement.",
+      "upstreamDescription": "Use when someone asks for a new Hairline figure, or runs /hairline-create with an idea. Draws one isometric line figure that answers the pointer, in the style and on the engine of @lucasmarkes/hairline, and hands it over as a single self-contained HTML file.",
+      "skillPath": "skills/hairline-create/SKILL.md",
+      "upstreamPath": "skills/hairline-create",
+      "repoUrl": "https://github.com/lucasmarkes/hairline",
+      "upstreamUrl": "https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create",
+      "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     }
   ],
   "directories": [

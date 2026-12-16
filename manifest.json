@@ -354,28 +354,6 @@
       }
     },
     {
-      "id": "hairline",
-      "name": "Hairline",
-      "kind": "skill-repo",
-      "repo": "lucasmarkes/hairline",
-      "branch": "main",
-      "subdir": "skills",
-      "license": "MIT",
-      "tag": "Design",
-      "category": "Design & Motion",
-      "labels": ["isometric", "svg"],
-      "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
-      "sync": "vendor",
-      "include": ["hairline-create"],
-      "skills": {
-        "hairline-create": {
-          "tag": "Design",
-          "labels": ["isometric", "visuals"],
-          "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement."
-        }
-      }
-    },
-    {
       "id": "ibelick",
       "name": "ibelick",
       "kind": "skill-repo",
@@ -602,6 +580,28 @@
           "tag": "Learning",
           "labels": ["learning", "mastery", "teach"],
           "description": "Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check."
+        }
+      }
+    },
+    {
+      "id": "hairline",
+      "name": "Hairline",
+      "kind": "skill-repo",
+      "repo": "lucasmarkes/hairline",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": ["isometric", "svg"],
+      "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
+      "sync": "vendor",
+      "include": ["hairline-create"],
+      "skills": {
+        "hairline-create": {
+          "tag": "Design",
+          "labels": ["isometric", "visuals"],
+          "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement."
         }
       }
     }

@@ -30,12 +30,12 @@ npx skills add tonyethera/skills --all
 | [**Addy Osmani**](https://github.com/addyosmani/agent-skills) | SDLC & Planning | Full 6-stage SDLC (Define, Plan, Build, Verify, Review, Ship) with anti-rationalization tables and reviewer personas. Reach for this on production builds, team shipping, security hardening, and web perf. |
 | [**Lauren Tan Pstack**](https://github.com/cursor/plugins) | Verification & Review | Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works. |
 | [**Emil Kowalski**](https://github.com/emilkowalski/skills) | Design & Motion | Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy. |
-| [**Hairline**](https://github.com/lucasmarkes/hairline) | Design & Motion | Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals. |
 | [**ibelick**](https://github.com/ibelick/skills) | Design & Motion | Full design-engineering toolkit from Julien Thibeaut (ibelick): taste extraction and refinement, UI audits, spatial canvases, product photography/film, accessibility, metadata, and motion perf. |
 | [**Supabase**](https://github.com/supabase/agent-skills) | Cloud & Data | Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance. |
 | [**Railway**](https://github.com/railwayapp/railway-skills) | Cloud & Data | Operate Railway services, databases, buckets, domains, and deployments directly from agents. |
 | [**Obsidian**](https://github.com/obsidianmd/obsidian-skills) | Knowledge & Discovery | Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction. |
 | [**Jane Street**](https://github.com/janestreet/agent_skills) | Knowledge & Discovery | Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading. |
+| [**Hairline**](https://github.com/lucasmarkes/hairline) | Design & Motion | Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals. |
 
 ## Skills by Category
 
@@ -70,7 +70,6 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`apple-design`**](./skills/apple-design/SKILL.md) | [Emil Kowalski](https://github.com/emilkowalski/skills/tree/main/skills/apple-design) | Apply Apple HIG tactile conventions, spacing, and native visual hierarchy. |
 | [**`mobile-native`**](./skills/mobile-native/SKILL.md) | [Emil Kowalski](https://github.com/emilkowalski/skills/tree/main/skills/mobile-native) | Make mobile web and native apps feel genuinely native instead of shrunk desktop sites. |
 | [**`pick-ui-library`**](./skills/pick-ui-library/SKILL.md) | [Emil Kowalski](https://github.com/emilkowalski/skills/tree/main/skills/pick-ui-library) | Choose the right accessible primitive and component library for a given product. |
-| [**`hairline-create`**](./skills/hairline-create/SKILL.md) | [Hairline](https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create) | Generate self-contained interactive isometric hairline figures that respond to cursor movement. |
 | [**`baseline-ui`**](./skills/baseline-ui/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/baseline-ui) | Fast deslop pass on UI code fixing spacing, hierarchy, typography, and small layout issues. |
 | [**`component-canvas`**](./skills/component-canvas/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/component-canvas) | Build a full-screen pan-and-zoom canvas to inspect existing UI components and their variants side by side. |
 | [**`create-canvas`**](./skills/create-canvas/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/create-canvas) | Build a freeform interactive canvas to explore, compare, and iterate on visual or product concepts. |
@@ -83,6 +82,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`refine-taste`**](./skills/refine-taste/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/refine-taste) | Iterate a taste canvas closer to its source (v2, v3...) by comparing pieces against the original and steering from canvas comments. |
 | [**`session-reels`**](./skills/session-reels/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/session-reels) | Turn past coding-agent sessions into a swipeable local web feed of short visual build reels exportable to MP4. |
 | [**`ui-skills-root`**](./skills/ui-skills-root/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/ui-skills-root) | Select the smallest useful UI Skills context through the ui-skills CLI before starting UI work. |
+| [**`hairline-create`**](./skills/hairline-create/SKILL.md) | [Hairline](https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create) | Generate self-contained interactive isometric hairline figures that respond to cursor movement. |
 
 ### Engineering & Architecture (8)
 
