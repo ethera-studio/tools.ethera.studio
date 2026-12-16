@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:46:42.711Z",
+  "generatedAt": "2026-12-16T12:50:55.968Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
   "installCommand": "npx skills add tonyethera/skills",
   "stats": {
-    "totalSources": 15,
-    "totalSkills": 63,
-    "totalResources": 5,
+    "totalSources": 16,
+    "totalSkills": 64,
+    "totalResources": 6,
     "byCategory": {
       "SDLC & Planning": 10,
       "Engineering & Architecture": 11,
       "Verification & Review": 18,
-      "Design & Motion": 11,
+      "Design & Motion": 12,
       "Knowledge & Discovery": 10,
       "Cloud & Data": 3
     },
     "byKind": {
-      "skill-repo": 6,
+      "skill-repo": 7,
       "plugin": 3,
       "cli": 1,
       "skill": 5
@@ -295,6 +295,43 @@
       "resources": []
     },
     {
+      "id": "ibelick",
+      "name": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "ibelick/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/ibelick/skills/tree/main/skills",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "installCommand": "npx skills add tonyethera/skills -s extract-taste",
+      "license": "MIT",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "visual-reference"
+      ],
+      "description": "Design-engineering and visual taste workflows from Julien Thibeaut (ibelick) for extracting real code references and refining interfaces.",
+      "status": "synced",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "commitDate": "2026-12-11T09:53:32+01:00",
+      "lastSynced": "2026-12-16T12:50:55.968Z",
+      "skillNames": [
+        "extract-taste"
+      ],
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components."
+        }
+      ]
+    },
+    {
       "id": "ui-skills",
       "name": "UI Skills",
       "kind": "cli",
@@ -314,7 +351,7 @@
       "description": "Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion.",
       "status": "reference",
       "commitSha": null,
-      "lastSynced": "2026-12-16T12:46:42.711Z",
+      "lastSynced": "2026-12-16T12:50:55.968Z",
       "skillNames": [],
       "resources": []
     },
@@ -2756,6 +2793,43 @@
       "resources": []
     },
     {
+      "name": "extract-taste",
+      "upstreamName": "extract-taste",
+      "frontmatterName": "extract-taste",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "visual-reference",
+        "canvas"
+      ],
+      "description": "Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements.",
+      "upstreamDescription": "Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, signature moment and key elements, for an agent to build from. Use when asked to extract, capture or study a style, to build \"in the style of\" something, or when building with a canvas already in taste/.",
+      "skillPath": "skills/extract-taste/SKILL.md",
+      "upstreamPath": "skills/extract-taste",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/extract-taste",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:50:55.968Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": false
+        }
+      ]
+    },
+    {
       "name": "before-and-after",
       "upstreamName": "before-and-after",
       "frontmatterName": "before-and-after",
@@ -3382,6 +3456,19 @@
         "animate",
         "gestures",
         "mobile-native"
+      ]
+    },
+    {
+      "id": "ui-skills-extract-taste",
+      "title": "ui-skills — extract-taste (ibelick)",
+      "shortTitle": "extract-taste on ui-skills.com",
+      "type": "docs",
+      "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+      "author": "Julien Thibeaut (ibelick)",
+      "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+      "linksTo": [
+        "ibelick",
+        "extract-taste"
       ]
     }
   ]

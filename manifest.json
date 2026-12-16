@@ -327,6 +327,26 @@
       }
     },
     {
+      "id": "ibelick",
+      "name": "ibelick Skills",
+      "kind": "skill-repo",
+      "repo": "ibelick/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "category": "Design & Motion",
+      "labels": ["taste", "design-eng", "visual-reference"],
+      "description": "Design-engineering and visual taste workflows from Julien Thibeaut (ibelick) for extracting real code references and refining interfaces.",
+      "sync": "vendor",
+      "include": ["extract-taste"],
+      "skills": {
+        "extract-taste": {
+          "labels": ["taste", "canvas", "visual-reference"],
+          "description": "Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements."
+        }
+      }
+    },
+    {
       "id": "ui-skills",
       "name": "UI Skills",
       "kind": "cli",
@@ -650,6 +670,16 @@
       "author": "Emil Kowalski",
       "linksTo": ["emilkowalski", "emil-design-eng", "animate", "gestures", "mobile-native"],
       "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces."
+    },
+    {
+      "id": "ui-skills-extract-taste",
+      "title": "ui-skills — extract-taste (ibelick)",
+      "shortTitle": "extract-taste on ui-skills.com",
+      "type": "docs",
+      "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+      "author": "Julien Thibeaut (ibelick)",
+      "linksTo": ["ibelick", "extract-taste"],
+      "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components."
     }
   ]
 }

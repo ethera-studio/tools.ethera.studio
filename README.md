@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, repos, and field notes I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/).
 
-**15 sources** · **63 installable skills** · **5 resources & tips** · Machine-readable index: [`skills.json`](./skills.json)
+**16 sources** · **64 installable skills** · **6 resources & tips** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -31,6 +31,7 @@ npx skills add tonyethera/skills --all
 | [**pstack (Lauren Tan)**](https://github.com/cursor/plugins/tree/main/pstack/skills) | `plugin` | Verification & Review | `big-three` `verification` `cursor` | Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works. | [Pocock vs Pstack vs Osmani (Video)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)<br>[3-Tier Effort Rule (Tip)](#resources--field-notes)<br>[Treat Packs as Textbooks (Tip)](#resources--field-notes) | 10 |
 | [**Emil Kowalski Skills**](https://github.com/emilkowalski/skills/tree/main/skills) | `skill-repo` | Design & Motion | `daily-driver` `design-eng` `motion` | Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy. | [Emil Kowalski Skills Repo](https://github.com/emilkowalski/skills) | 10 |
 | [**Hairline**](https://github.com/lucasmarkes/hairline/tree/main/skills) | `skill-repo` | Design & Motion | `isometric` `interactive-svg` | Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals. | — | 1 |
+| [**ibelick Skills**](https://github.com/ibelick/skills/tree/main/skills) | `skill-repo` | Design & Motion | `taste` `design-eng` `visual-reference` | Design-engineering and visual taste workflows from Julien Thibeaut (ibelick) for extracting real code references and refining interfaces. | [extract-taste on ui-skills.com](https://www.ui-skills.com/skills/ibelick/extract-taste) | 1 |
 | [**UI Skills**](https://www.ui-skills.com) | `cli` | Design & Motion | `ui` `constraints` `tailwind` | Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion. | — | `npx ui-skills` |
 | [**rstack (Michael Shimeles)**](https://github.com/michaelshimeles/rstack) | `skill-repo` | Verification & Review | `testing` `visual-diff` | Pragmatic engineering loop skills focused on evidence-driven verification, before/after visual proof, and clean feature structure. | — | 5 |
 | [**C4 Architecture**](https://github.com/softaworks/agent-toolkit/tree/main/skills) | `skill` | Engineering & Architecture | `diagrams` `architecture` | Generate clear C4 Context, Container, Component, and Deployment Mermaid diagrams for multi-tenant systems. | — | 1 |
@@ -61,7 +62,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`shipping-and-launch`**](./skills/shipping-and-launch/SKILL.md) | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/shipping-and-launch) | `skill-repo` | `big-three` `sdlc` `production` `release` | Final pre-release checklist covering rollout, observability, and launch readiness. | [Pocock vs Pstack vs Osmani (Video)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)<br>[3-Tier Effort Rule (Tip)](#resources--field-notes) |
 | [**`sharpen`**](./skills/sharpen/SKILL.md) | [pstack (Lauren Tan)](https://github.com/cursor/plugins/tree/main/pstack/skills/sharpen) | `plugin` | `big-three` `verification` `cursor` `prompting` `craft` | Make a task deeper rather than bigger by rewriting the prompt from a top-practitioner angle. | [Pocock vs Pstack vs Osmani (Video)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)<br>[3-Tier Effort Rule (Tip)](#resources--field-notes) |
 
-### Design & Motion (11)
+### Design & Motion (12)
 
 | Skill | Pack | Type | Labels | Description | Resources |
 | --- | --- | --- | --- | --- | --- |
@@ -76,6 +77,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`mobile-native`**](./skills/mobile-native/SKILL.md) | [Emil Kowalski Skills](https://github.com/emilkowalski/skills/tree/main/skills/mobile-native) | `skill-repo` | `daily-driver` `design-eng` `motion` `mobile` `ios` | Make mobile web and native apps feel genuinely native instead of shrunk desktop sites. | [Emil Kowalski Skills Repo](https://github.com/emilkowalski/skills) |
 | [**`pick-ui-library`**](./skills/pick-ui-library/SKILL.md) | [Emil Kowalski Skills](https://github.com/emilkowalski/skills/tree/main/skills/pick-ui-library) | `skill-repo` | `daily-driver` `design-eng` `motion` `ui` `architecture` | Choose the right accessible primitive and component library for a given product. | [Emil Kowalski Skills Repo](https://github.com/emilkowalski/skills) |
 | [**`hairline-create`**](./skills/hairline-create/SKILL.md) | [Hairline](https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create) | `skill-repo` | `isometric` `interactive-svg` `visuals` | Generate self-contained interactive isometric hairline figures that respond to cursor movement. | — |
+| [**`extract-taste`**](./skills/extract-taste/SKILL.md) | [ibelick Skills](https://github.com/ibelick/skills/tree/main/skills/extract-taste) | `skill-repo` | `taste` `design-eng` `visual-reference` `canvas` | Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements. | [extract-taste on ui-skills.com](https://www.ui-skills.com/skills/ibelick/extract-taste) |
 
 ### Engineering & Architecture (11)
 
@@ -148,6 +150,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | **Field Tip: Treat Packs as Textbooks & Prune Ruthlessly** | `tip` | `addyosmani` `mattpocock` `pstack` `writing-for-agents` | Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up. |
 | [**skills.sh — Open Agent Skills Directory & CLI**](https://skills.sh/) _(Vercel Labs)_ | `docs` | `find-skills` | Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity. |
 | [**Emil Kowalski — Design Engineering & Motion Reference**](https://github.com/emilkowalski/skills) _(Emil Kowalski)_ | `repo` | `emilkowalski` `emil-design-eng` `animate` `gestures` `mobile-native` | Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces. |
+| [**ui-skills — extract-taste (ibelick)**](https://www.ui-skills.com/skills/ibelick/extract-taste) _(Julien Thibeaut (ibelick))_ | `docs` | `ibelick` `extract-taste` | Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components. |
 
 ## Maintaining This Library
 
