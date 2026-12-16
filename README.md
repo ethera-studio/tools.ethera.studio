@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, repos, and directories I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/).
 
-**10 sources** · **69 installable skills** · **9 directories** · Machine-readable index: [`skills.json`](./skills.json)
+**12 sources** · **71 installable skills** · **9 directories** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -35,7 +35,9 @@ npx skills add tonyethera/skills --all
 | [**Railway**](https://github.com/railwayapp/railway-skills) | Cloud & Data | Operate Railway services, databases, buckets, domains, and deployments directly from agents. |
 | [**Obsidian**](https://github.com/obsidianmd/obsidian-skills) | Knowledge & Discovery | Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction. |
 | [**Jane Street**](https://github.com/janestreet/agent_skills) | Knowledge & Discovery | Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading. |
+| [**Monid**](https://github.com/monid-ai/cli) | Knowledge & Discovery | Unified CLI and tool marketplace for web scraping, data enrichment, social feeds, search, and structured API access. |
 | [**Hairline**](https://github.com/lucasmarkes/hairline) | Design & Motion | Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals. |
+| [**REA**](https://github.com/morluto/rea) | Engineering & Architecture | Reverse Engineer Anything — decompile and inspect shipped native, Electron/JS, mobile, firmware, and browser targets from runtime evidence. |
 
 ## Skills by Category
 
@@ -84,7 +86,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`ui-skills-root`**](./skills/ui-skills-root/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/ui-skills-root) | Select the smallest useful UI Skills context through the ui-skills CLI before starting UI work. |
 | [**`hairline-create`**](./skills/hairline-create/SKILL.md) | [Hairline](https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create) | Generate self-contained interactive isometric hairline figures that respond to cursor movement. |
 
-### Engineering & Architecture (8)
+### Engineering & Architecture (9)
 
 | Skill | Pack | Description |
 | --- | --- | --- |
@@ -96,6 +98,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`architect`**](./skills/architect/SKILL.md) | [Lauren Tan Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/architect) | Think deeply through system boundaries and trade-offs before large structural changes. |
 | [**`statechart`**](./skills/statechart/SKILL.md) | [Lauren Tan Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/statechart) | Check a TLA+ model or Lean 4 proof and render state transitions and counterexamples as Mermaid diagrams. |
 | [**`fixing-metadata`**](./skills/fixing-metadata/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/fixing-metadata) | Audit and fix page titles, meta descriptions, canonicals, Open Graph tags, Twitter cards, favicons, and JSON-LD. |
+| [**`reverse-engineer-anything`**](./skills/reverse-engineer-anything/SKILL.md) | [REA](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) | Analyze shipped binaries, Electron/JS bundles, firmware, and browser apps via decompilation and passive runtime evidence. |
 
 ### Verification & Review (15)
 
@@ -125,7 +128,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`supabase-postgres-best-practices`**](./skills/supabase-postgres-best-practices/SKILL.md) | [Supabase](https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices) | Always load before altering tables, writing migrations, indexing, or auditing RLS policies. |
 | [**`use-railway`**](./skills/use-railway/SKILL.md) | [Railway](https://github.com/railwayapp/railway-skills/tree/main/plugins/railway/skills/use-railway) | Provision services, configure env vars, debug build failures, and inspect logs on Railway. |
 
-### Knowledge & Discovery (10)
+### Knowledge & Discovery (11)
 
 | Skill | Pack | Description |
 | --- | --- | --- |
@@ -139,6 +142,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`defuddle`**](./skills/defuddle/SKILL.md) | [Obsidian](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/defuddle) | Extract clean markdown and YouTube transcripts from URLs without scraper bloat. |
 | [**`knap`**](./skills/knap/SKILL.md) | [Obsidian](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/knap) | Render structured JSON/CSV or Defuddle output into clean templated markdown notes. |
 | [**`socratic-tutor`**](./skills/socratic-tutor/SKILL.md) | [Jane Street](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) | Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check. |
+| [**`monid`**](./skills/monid/SKILL.md) | [Monid](https://github.com/monid-ai/cli/tree/main/skills/monid) | Discover and execute hundreds of scraping, enrichment, search, and API endpoints through a single CLI. |
 
 ## Directories
 

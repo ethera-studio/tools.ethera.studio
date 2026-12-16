@@ -584,6 +584,29 @@
       }
     },
     {
+      "id": "monid",
+      "name": "Monid",
+      "kind": "skill-repo",
+      "repo": "monid-ai/cli",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "official": true,
+      "tag": "Data",
+      "category": "Knowledge & Discovery",
+      "labels": ["scraping", "enrichment", "cli"],
+      "description": "Unified CLI and tool marketplace for web scraping, data enrichment, social feeds, search, and structured API access.",
+      "sync": "vendor",
+      "include": ["monid"],
+      "skills": {
+        "monid": {
+          "tag": "Data",
+          "labels": ["scraping", "enrichment", "apis"],
+          "description": "Discover and execute hundreds of scraping, enrichment, search, and API endpoints through a single CLI."
+        }
+      }
+    },
+    {
       "id": "hairline",
       "name": "Hairline",
       "kind": "skill-repo",
@@ -602,6 +625,28 @@
           "tag": "Design",
           "labels": ["isometric", "visuals"],
           "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement."
+        }
+      }
+    },
+    {
+      "id": "rea",
+      "name": "REA",
+      "kind": "skill-repo",
+      "repo": "morluto/rea",
+      "branch": "main",
+      "subdir": ".agents/skills",
+      "license": "MIT",
+      "tag": "RE",
+      "category": "Engineering & Architecture",
+      "labels": ["reverse-engineering", "decompilation"],
+      "description": "Reverse Engineer Anything — decompile and inspect shipped native, Electron/JS, mobile, firmware, and browser targets from runtime evidence.",
+      "sync": "vendor",
+      "include": ["reverse-engineer-anything"],
+      "skills": {
+        "reverse-engineer-anything": {
+          "tag": "RE",
+          "labels": ["reverse-engineering", "binaries", "electron"],
+          "description": "Analyze shipped binaries, Electron/JS bundles, firmware, and browser apps via decompilation and passive runtime evidence."
         }
       }
     }

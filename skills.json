@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T20:33:35.426Z",
+  "generatedAt": "2026-12-16T21:46:12.679Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
   "installCommand": "npx skills add tonyethera/skills",
   "stats": {
-    "totalSources": 10,
-    "totalSkills": 69,
+    "totalSources": 12,
+    "totalSkills": 71,
     "totalDirectories": 9,
     "byCategory": {
       "SDLC & Planning": 10,
-      "Engineering & Architecture": 8,
+      "Engineering & Architecture": 9,
       "Verification & Review": 15,
       "Design & Motion": 23,
-      "Knowledge & Discovery": 10,
+      "Knowledge & Discovery": 11,
       "Cloud & Data": 3
     },
     "byKind": {
-      "skill-repo": 7,
+      "skill-repo": 9,
       "plugin": 3
     }
   },
@@ -342,6 +342,35 @@
       ]
     },
     {
+      "id": "monid",
+      "name": "Monid",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "monid-ai/cli",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/monid-ai/cli/tree/main/skills",
+      "repoUrl": "https://github.com/monid-ai/cli",
+      "installCommand": "npx skills add tonyethera/skills -s monid",
+      "license": "MIT",
+      "official": true,
+      "tag": "Data",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "scraping",
+        "enrichment",
+        "cli"
+      ],
+      "description": "Unified CLI and tool marketplace for web scraping, data enrichment, social feeds, search, and structured API access.",
+      "status": "synced",
+      "commitSha": "27649083b21a16a65ce5785d1b306a5650135ad5",
+      "commitDate": "2026-12-10T22:49:40-08:00",
+      "lastSynced": "2026-12-16T21:46:10.824Z",
+      "skillNames": [
+        "monid"
+      ]
+    },
+    {
       "id": "hairline",
       "name": "Hairline",
       "kind": "skill-repo",
@@ -367,6 +396,34 @@
       "lastSynced": "2026-12-16T12:44:59.762Z",
       "skillNames": [
         "hairline-create"
+      ]
+    },
+    {
+      "id": "rea",
+      "name": "REA",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "morluto/rea",
+      "branch": "main",
+      "subdir": ".agents/skills",
+      "url": "https://github.com/morluto/rea/tree/main/.agents/skills",
+      "repoUrl": "https://github.com/morluto/rea",
+      "installCommand": "npx skills add tonyethera/skills -s reverse-engineer-anything",
+      "license": "MIT",
+      "official": false,
+      "tag": "RE",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "reverse-engineering",
+        "decompilation"
+      ],
+      "description": "Reverse Engineer Anything — decompile and inspect shipped native, Electron/JS, mobile, firmware, and browser targets from runtime evidence.",
+      "status": "synced",
+      "commitSha": "64544445608c17bfc90759334306d49609c81df2",
+      "commitDate": "2026-12-16T21:45:47Z",
+      "lastSynced": "2026-12-16T21:46:12.679Z",
+      "skillNames": [
+        "reverse-engineer-anything"
       ]
     }
   ],
@@ -2172,6 +2229,33 @@
       "lastSynced": "2026-12-16T12:54:53.633Z"
     },
     {
+      "name": "monid",
+      "upstreamName": "monid",
+      "frontmatterName": "monid",
+      "sourceId": "monid",
+      "sourceName": "Monid",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Data",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "scraping",
+        "enrichment",
+        "cli",
+        "apis"
+      ],
+      "description": "Discover and execute hundreds of scraping, enrichment, search, and API endpoints through a single CLI.",
+      "upstreamDescription": "Monid is the OpenRouter for agent tools: hundreds of paid data and AI endpoints behind one key and one balance, paid per call. Web search and scraping, social media (including the Chinese platforms), people and company enrichment, email and phone verification, maps and reviews, e-commerce prices, real estate, financial and on-chain data, and image, video, speech and music generation. Describe what you need; Monid finds the endpoint, runs it and returns structured JSON. Connect with the CLI or MCP, or pay per call with x402. This file sets Monid up.",
+      "skillPath": "skills/monid/SKILL.md",
+      "upstreamPath": "skills/monid",
+      "repoUrl": "https://github.com/monid-ai/cli",
+      "upstreamUrl": "https://github.com/monid-ai/cli/tree/main/skills/monid",
+      "commitSha": "27649083b21a16a65ce5785d1b306a5650135ad5",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T21:46:10.824Z"
+    },
+    {
       "name": "hairline-create",
       "upstreamName": "hairline-create",
       "frontmatterName": "hairline-create",
@@ -2196,6 +2280,33 @@
       "license": "MIT",
       "status": "synced",
       "lastSynced": "2026-12-16T12:44:59.762Z"
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "upstreamName": "reverse-engineer-anything",
+      "frontmatterName": "reverse-engineer-anything",
+      "sourceId": "rea",
+      "sourceName": "REA",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "RE",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "reverse-engineering",
+        "decompilation",
+        "binaries",
+        "electron"
+      ],
+      "description": "Analyze shipped binaries, Electron/JS bundles, firmware, and browser apps via decompilation and passive runtime evidence.",
+      "upstreamDescription": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip REA for ordinary source-repository architecture analysis.",
+      "skillPath": "skills/reverse-engineer-anything/SKILL.md",
+      "upstreamPath": ".agents/skills/reverse-engineer-anything",
+      "repoUrl": "https://github.com/morluto/rea",
+      "upstreamUrl": "https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything",
+      "commitSha": "64544445608c17bfc90759334306d49609c81df2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T21:46:12.679Z"
     }
   ],
   "directories": [
