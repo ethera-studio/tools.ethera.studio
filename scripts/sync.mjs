@@ -23,6 +23,7 @@ const MANIFEST_PATH = path.join(ROOT, "manifest.json");
 const SKILLS_DIR = path.join(ROOT, "skills");
 const SKILLS_JSON_PATH = path.join(ROOT, "skills.json");
 const README_PATH = path.join(ROOT, "README.md");
+const MARKETPLACE_PATH = path.join(ROOT, ".claude-plugin", "marketplace.json");
 
 const args = process.argv.slice(2);
 const DOCS_ONLY = args.includes("--docs-only");
@@ -519,12 +520,47 @@ function main() {
 
   fs.writeFileSync(SKILLS_JSON_PATH, `${JSON.stringify(indexData, null, 2)}\n`, "utf8");
   fs.writeFileSync(README_PATH, generateReadme(indexData), "utf8");
+  fs.mkdirSync(path.dirname(MARKETPLACE_PATH), { recursive: true });
+  fs.writeFileSync(MARKETPLACE_PATH, `${JSON.stringify(generateMarketplace(indexData), null, 2)}\n`, "utf8");
 
-  console.log(`\nGenerated skills.json and README.md (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories).`);
+  console.log(`\nGenerated skills.json, README.md, and .claude-plugin/marketplace.json (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories).`);
   if (warnings.length) {
     console.warn("\nWarnings:");
     for (const w of warnings) console.warn(`  - ${w}`);
   }
+}
+
+function slugifyPluginName(name) {
+  return String(name || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+function generateMarketplace(data) {
+  // Multi-skill packs become named groups in `npx skills add`; single-skill sources
+  // are intentionally omitted so the CLI groups them automatically under "Other".
+  const plugins = data.sources
+    .filter((src) => Array.isArray(src.skillNames) && src.skillNames.length > 1)
+    .map((src) => ({
+      name: slugifyPluginName(src.name || src.id),
+      description: src.description || "",
+      source: "./",
+      strict: false,
+      skills: src.skillNames.map((slug) => `./skills/${slug}`),
+    }));
+
+  return {
+    name: `${data.owner}-skills`,
+    owner: {
+      name: "Tony Ethera",
+      url: "https://tony.ethera.studio",
+    },
+    metadata: {
+      description: "Curated agent skills library by Tony Ethera",
+    },
+    plugins,
+  };
 }
 
 function generateReadme(data) {

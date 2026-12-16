@@ -1,0 +1,134 @@
+{
+  "name": "tonyethera-skills",
+  "owner": {
+    "name": "Tony Ethera",
+    "url": "https://tony.ethera.studio"
+  },
+  "metadata": {
+    "description": "Curated agent skills library by Tony Ethera"
+  },
+  "plugins": [
+    {
+      "name": "matt-pocock",
+      "description": "Small, composable skills for getting aligned on what we are building before writing code. My go-to when a problem is fuzzy or on long-lived codebases where domain design matters.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/grill-me",
+        "./skills/domain-modeling",
+        "./skills/codebase-design",
+        "./skills/tdd",
+        "./skills/diagnosing-bugs",
+        "./skills/code-review",
+        "./skills/to-spec",
+        "./skills/to-tickets",
+        "./skills/implement-spec",
+        "./skills/prototype",
+        "./skills/research",
+        "./skills/pr",
+        "./skills/writing-for-agents"
+      ]
+    },
+    {
+      "name": "addy-osmani",
+      "description": "Full 6-stage SDLC (Define, Plan, Build, Verify, Review, Ship) with anti-rationalization tables and reviewer personas. Reach for this on production builds, team shipping, security hardening, and web perf.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/spec-driven-development",
+        "./skills/planning-and-task-breakdown",
+        "./skills/incremental-implementation",
+        "./skills/constraint-driven-development",
+        "./skills/doubt-driven-development",
+        "./skills/performance-optimization",
+        "./skills/code-simplification",
+        "./skills/security-and-hardening",
+        "./skills/shipping-and-launch"
+      ]
+    },
+    {
+      "name": "lauren-tan-pstack",
+      "description": "Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/architect",
+        "./skills/blast-radius",
+        "./skills/interrogate",
+        "./skills/statechart",
+        "./skills/sharpen",
+        "./skills/unslop",
+        "./skills/swarm",
+        "./skills/arena",
+        "./skills/principle-prove-it-works",
+        "./skills/principle-fix-root-causes"
+      ]
+    },
+    {
+      "name": "emil-kowalski",
+      "description": "Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/emil-design-eng",
+        "./skills/animate",
+        "./skills/animate-expo",
+        "./skills/animation-performance",
+        "./skills/choreograph",
+        "./skills/gestures",
+        "./skills/apple-design",
+        "./skills/mobile-native",
+        "./skills/break-ui",
+        "./skills/pick-ui-library"
+      ]
+    },
+    {
+      "name": "ibelick",
+      "description": "Full design-engineering toolkit from Julien Thibeaut (ibelick): taste extraction and refinement, UI audits, spatial canvases, product photography/film, accessibility, metadata, and motion perf.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/baseline-ui",
+        "./skills/component-canvas",
+        "./skills/create-canvas",
+        "./skills/create-design-md",
+        "./skills/device-frames",
+        "./skills/extract-taste",
+        "./skills/filming-software",
+        "./skills/fixing-accessibility",
+        "./skills/fixing-metadata",
+        "./skills/fixing-motion-performance",
+        "./skills/improve-ui",
+        "./skills/photographing-software",
+        "./skills/refine-taste",
+        "./skills/session-reels",
+        "./skills/ui-skills-root"
+      ]
+    },
+    {
+      "name": "supabase",
+      "description": "Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/supabase",
+        "./skills/supabase-postgres-best-practices"
+      ]
+    },
+    {
+      "name": "obsidian",
+      "description": "Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/obsidian-markdown",
+        "./skills/obsidian-bases",
+        "./skills/obsidian-cli",
+        "./skills/obsidian-headless",
+        "./skills/json-canvas",
+        "./skills/defuddle",
+        "./skills/knap"
+      ]
+    }
+  ]
+}
