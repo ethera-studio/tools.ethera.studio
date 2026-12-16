@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, repos, and directories I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/).
 
-**15 sources** · **95 installable skills** · **5 directories** · Machine-readable index: [`skills.json`](./skills.json)
+**17 sources** · **121 installable skills** · **5 directories** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -31,6 +31,8 @@ npx skills add tonyethera/skills --all
 | [**Lauren Tan Pstack**](https://github.com/cursor/plugins) | Verification & Review | Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works. |
 | [**Emil Kowalski**](https://github.com/emilkowalski/skills) | Design & Motion | Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy. |
 | [**ibelick**](https://github.com/ibelick/skills) | Design & Motion | Full design-engineering toolkit from Julien Thibeaut (ibelick): taste extraction and refinement, UI audits, spatial canvases, product photography/film, accessibility, metadata, and motion perf. |
+| [**AWS**](https://github.com/aws/agent-toolkit-for-aws) | Cloud & Data | Official AWS toolkit for signing in, inspecting existing deployments, securing IAM and secrets, and building across Bedrock, CDK, serverless, and JS/Python SDKs. |
+| [**Cloudflare**](https://github.com/cloudflare/skills) | Cloud & Data | Official Cloudflare skills for Workers, Pages, Wrangler and cf CLI, Next.js and framework deployments, Durable Objects, Agents SDK, and Turnstile. |
 | [**Supabase**](https://github.com/supabase/agent-skills) | Cloud & Data | Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance. |
 | [**Railway**](https://github.com/railwayapp/railway-skills) | Cloud & Data | Operate Railway services, databases, buckets, domains, and deployments directly from agents. |
 | [**Obsidian**](https://github.com/obsidianmd/obsidian-skills) | Knowledge & Discovery | Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction. |
@@ -110,7 +112,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`hairline-create`**](./skills/hairline-create/SKILL.md) | [Hairline](https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create) | Generate self-contained interactive isometric hairline figures that respond to cursor movement. |
 | [**`rea-video`**](./skills/rea-video/SKILL.md) | [REA Video](https://github.com/JuneYaooo/rea-video/tree/main/skills/rea-video) | Dissect reference videos shot by shot (filmed vs AI vs coded, overlays, SFX/BGM, lighting) and produce structured VIDEO.md remake plans. |
 
-### Engineering & Architecture (11)
+### Engineering & Architecture (16)
 
 | Skill | Pack | Description |
 | --- | --- | --- |
@@ -122,11 +124,16 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`architect`**](./skills/architect/SKILL.md) | [Lauren Tan Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/architect) | Think deeply through system boundaries and trade-offs before large structural changes. |
 | [**`statechart`**](./skills/statechart/SKILL.md) | [Lauren Tan Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/statechart) | Check a TLA+ model or Lean 4 proof and render state transitions and counterexamples as Mermaid diagrams. |
 | [**`fixing-metadata`**](./skills/fixing-metadata/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/fixing-metadata) | Audit and fix page titles, meta descriptions, canonicals, Open Graph tags, Twitter cards, favicons, and JSON-LD. |
+| [**`aws-sdk-js-v3-usage`**](./skills/aws-sdk-js-v3-usage/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-sdk-js-v3-usage) | Idiomatic AWS SDK for JavaScript v3 (@aws-sdk/*) patterns for TypeScript and Node.js. |
+| [**`aws-sdk-python-usage`**](./skills/aws-sdk-python-usage/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-sdk-python-usage) | Idiomatic boto3 and botocore patterns for Python services calling AWS APIs. |
+| [**`workers-profiling`**](./skills/workers-profiling/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/workers-profiling) | Profile CPU usage and memory allocation in deployed Workers and Durable Objects. |
+| [**`nextjs-on-cloudflare`**](./skills/nextjs-on-cloudflare/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/nextjs-on-cloudflare) | Build, migrate, and deploy Next.js apps on Cloudflare Workers using vinext or OpenNext. |
+| [**`frameworks-on-cloudflare`**](./skills/frameworks-on-cloudflare/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/frameworks-on-cloudflare) | Deploy Astro, SvelteKit, React Router, TanStack Start, Hono, and React SPAs onto Cloudflare Workers. |
 | [**`remotion-saas`**](./skills/remotion-saas/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-saas) | Architect production SaaS apps with server-side or cloud Remotion video rendering. |
 | [**`remotion-upgrade`**](./skills/remotion-upgrade/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-upgrade) | Safely upgrade Remotion and its related packages across a project. |
 | [**`reverse-engineer-anything`**](./skills/reverse-engineer-anything/SKILL.md) | [REA](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) | Analyze shipped binaries, Electron/JS bundles, firmware, and browser apps via decompilation and passive runtime evidence. |
 
-### Verification & Review (15)
+### Verification & Review (21)
 
 | Skill | Pack | Description |
 | --- | --- | --- |
@@ -145,11 +152,32 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`break-ui`**](./skills/break-ui/SKILL.md) | [Emil Kowalski](https://github.com/emilkowalski/skills/tree/main/skills/break-ui) | Stress-test UI edge cases: long strings, empty states, overflow, and rapid interaction. |
 | [**`fixing-accessibility`**](./skills/fixing-accessibility/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/fixing-accessibility) | Audit and fix ARIA labels, keyboard navigation, focus management, contrast, and WCAG issues. |
 | [**`improve-ui`**](./skills/improve-ui/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/improve-ui) | Read-only UI audit against a product's own design evidence producing self-contained improvement plans without losing identity. |
+| [**`aws-iam`**](./skills/aws-iam/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-iam) | Verified IAM policy evaluation, trust policy, and permission debugging guardrails. |
+| [**`aws-secrets-manager`**](./skills/aws-secrets-manager/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-secrets-manager) | Handle AWS Secrets Manager credentials, API keys, and tokens safely without leaking secrets into context. |
+| [**`aws-security`**](./skills/aws-security/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-security) | AWS security service suitability, WAF/origin overlap, and firewall policy guardrails. |
+| [**`aws-investigation`**](./skills/aws-investigation/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-investigation) | Investigate live AWS accounts from real deployed artifacts, service logs, and account query evidence. |
+| [**`workers-development`**](./skills/workers-development/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/workers-development) | Run, inspect, seed bindings, and debug Workers locally and in production observability. |
+| [**`turnstile-spin`**](./skills/turnstile-spin/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/turnstile-spin) | Wire up Cloudflare Turnstile bot protection across frontend forms and server-side siteverify. |
 
-### Cloud & Data (3)
+### Cloud & Data (18)
 
 | Skill | Pack | Description |
 | --- | --- | --- |
+| [**`signing-in-to-aws`**](./skills/signing-in-to-aws/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/signing-in-to-aws) | Authenticate via aws login, switch --profile across existing AWS accounts, and recover from expired sessions. |
+| [**`amazon-bedrock`**](./skills/amazon-bedrock/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/amazon-bedrock) | Build generative AI apps on Amazon Bedrock using Converse API, InvokeModel, and Knowledge Bases. |
+| [**`aws-cdk`**](./skills/aws-cdk/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-cdk) | Author, deploy, and troubleshoot AWS infrastructure stacks with CDK in TypeScript or Python. |
+| [**`aws-serverless`**](./skills/aws-serverless/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-serverless) | Architect and debug serverless workloads across Lambda, API Gateway, EventBridge, and Step Functions. |
+| [**`aws-storage`**](./skills/aws-storage/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-storage) | Select, secure, and troubleshoot AWS S3, EFS, and EBS storage configurations and cost trade-offs. |
+| [**`aws-database`**](./skills/aws-database/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-database) | Choose, configure, and operate AWS databases across RDS, Aurora, and DynamoDB. |
+| [**`aws-networking`**](./skills/aws-networking/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-networking) | Configure and troubleshoot AWS networking across VPC, Route 53, CloudFront, and routing policies. |
+| [**`aws-observability`**](./skills/aws-observability/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-observability) | Configure and debug CloudWatch observability, Application Signals, alarms, and telemetry. |
+| [**`aws-billing-and-cost-management`**](./skills/aws-billing-and-cost-management/SKILL.md) | [AWS](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core/skills/aws-billing-and-cost-management) | Analyze AWS spend, manage budgets, spot waste, and right-size resources. |
+| [**`cloudflare`**](./skills/cloudflare/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/cloudflare) | Choose the right Cloudflare products and troubleshoot 52x, 1xxx, and 403 edge errors. |
+| [**`cf-cli`**](./skills/cf-cli/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/cf-cli) | Use Cloudflare's official cf CLI 1.0 for init, dev, build, deploy, DNS, D1, KV, R2, and Wrangler migrations. |
+| [**`wrangler`**](./skills/wrangler/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/wrangler) | Run local dev, previews, deployments, and resource management for Wrangler-configured projects. |
+| [**`workers-best-practices`**](./skills/workers-best-practices/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/workers-best-practices) | Production guardrails for writing, reviewing, and configuring Cloudflare Workers. |
+| [**`durable-objects`**](./skills/durable-objects/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/durable-objects) | Build and review stateful coordination and persistent storage with Cloudflare Durable Objects. |
+| [**`agents-sdk`**](./skills/agents-sdk/SKILL.md) | [Cloudflare](https://github.com/cloudflare/skills/tree/main/skills/agents-sdk) | Build, debug, and review stateful AI agents using the Cloudflare Agents SDK. |
 | [**`supabase`**](./skills/supabase/SKILL.md) | [Supabase](https://github.com/supabase/agent-skills/tree/main/skills/supabase) | Work across Supabase Auth, SSR cookies, Edge Functions, Storage, and Realtime safely. |
 | [**`supabase-postgres-best-practices`**](./skills/supabase-postgres-best-practices/SKILL.md) | [Supabase](https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices) | Always load before altering tables, writing migrations, indexing, or auditing RLS policies. |
 | [**`use-railway`**](./skills/use-railway/SKILL.md) | [Railway](https://github.com/railwayapp/railway-skills/tree/main/plugins/railway/skills/use-railway) | Provision services, configure env vars, debug build failures, and inspect logs on Railway. |

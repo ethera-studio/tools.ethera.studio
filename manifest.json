@@ -449,6 +449,211 @@
       }
     },
     {
+      "id": "aws",
+      "name": "AWS",
+      "kind": "plugin",
+      "repo": "aws/agent-toolkit-for-aws",
+      "branch": "main",
+      "subdir": "plugins/aws-core/skills",
+      "license": "Apache-2.0",
+      "official": true,
+      "tag": "Cloud",
+      "category": "Cloud & Data",
+      "labels": ["aws", "bedrock", "infra"],
+      "description": "Official AWS toolkit for signing in, inspecting existing deployments, securing IAM and secrets, and building across Bedrock, CDK, serverless, and JS/Python SDKs.",
+      "sync": "vendor",
+      "include": [
+        "signing-in-to-aws",
+        "aws-iam",
+        "aws-secrets-manager",
+        "aws-security",
+        "aws-investigation",
+        "amazon-bedrock",
+        "aws-cdk",
+        "aws-serverless",
+        "aws-storage",
+        "aws-database",
+        "aws-networking",
+        "aws-observability",
+        "aws-billing-and-cost-management",
+        "aws-sdk-js-v3-usage",
+        "aws-sdk-python-usage"
+      ],
+      "skills": {
+        "signing-in-to-aws": {
+          "tag": "Auth",
+          "labels": ["aws", "login", "profiles"],
+          "description": "Authenticate via aws login, switch --profile across existing AWS accounts, and recover from expired sessions."
+        },
+        "aws-iam": {
+          "tag": "Security",
+          "category": "Verification & Review",
+          "labels": ["aws", "iam"],
+          "description": "Verified IAM policy evaluation, trust policy, and permission debugging guardrails."
+        },
+        "aws-secrets-manager": {
+          "tag": "Security",
+          "category": "Verification & Review",
+          "labels": ["aws", "secrets"],
+          "description": "Handle AWS Secrets Manager credentials, API keys, and tokens safely without leaking secrets into context."
+        },
+        "aws-security": {
+          "tag": "Security",
+          "category": "Verification & Review",
+          "labels": ["aws", "security"],
+          "description": "AWS security service suitability, WAF/origin overlap, and firewall policy guardrails."
+        },
+        "aws-investigation": {
+          "tag": "Debugging",
+          "category": "Verification & Review",
+          "labels": ["aws", "logs", "triage"],
+          "description": "Investigate live AWS accounts from real deployed artifacts, service logs, and account query evidence."
+        },
+        "amazon-bedrock": {
+          "tag": "AI",
+          "labels": ["aws", "bedrock", "llm"],
+          "description": "Build generative AI apps on Amazon Bedrock using Converse API, InvokeModel, and Knowledge Bases."
+        },
+        "aws-cdk": {
+          "tag": "Infra",
+          "labels": ["aws", "cdk", "iac"],
+          "description": "Author, deploy, and troubleshoot AWS infrastructure stacks with CDK in TypeScript or Python."
+        },
+        "aws-serverless": {
+          "tag": "Infra",
+          "labels": ["aws", "lambda", "serverless"],
+          "description": "Architect and debug serverless workloads across Lambda, API Gateway, EventBridge, and Step Functions."
+        },
+        "aws-storage": {
+          "tag": "Data",
+          "labels": ["aws", "s3", "storage"],
+          "description": "Select, secure, and troubleshoot AWS S3, EFS, and EBS storage configurations and cost trade-offs."
+        },
+        "aws-database": {
+          "tag": "Data",
+          "labels": ["aws", "rds", "dynamodb"],
+          "description": "Choose, configure, and operate AWS databases across RDS, Aurora, and DynamoDB."
+        },
+        "aws-networking": {
+          "tag": "Infra",
+          "labels": ["aws", "vpc", "route53"],
+          "description": "Configure and troubleshoot AWS networking across VPC, Route 53, CloudFront, and routing policies."
+        },
+        "aws-observability": {
+          "tag": "Ops",
+          "labels": ["aws", "cloudwatch", "observability"],
+          "description": "Configure and debug CloudWatch observability, Application Signals, alarms, and telemetry."
+        },
+        "aws-billing-and-cost-management": {
+          "tag": "Ops",
+          "labels": ["aws", "billing", "finops"],
+          "description": "Analyze AWS spend, manage budgets, spot waste, and right-size resources."
+        },
+        "aws-sdk-js-v3-usage": {
+          "tag": "SDK",
+          "category": "Engineering & Architecture",
+          "labels": ["aws", "typescript", "sdk"],
+          "description": "Idiomatic AWS SDK for JavaScript v3 (@aws-sdk/*) patterns for TypeScript and Node.js."
+        },
+        "aws-sdk-python-usage": {
+          "tag": "SDK",
+          "category": "Engineering & Architecture",
+          "labels": ["aws", "python", "boto3"],
+          "description": "Idiomatic boto3 and botocore patterns for Python services calling AWS APIs."
+        }
+      }
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "kind": "skill-repo",
+      "repo": "cloudflare/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "Apache-2.0",
+      "official": true,
+      "tag": "Cloud",
+      "category": "Cloud & Data",
+      "labels": ["cloudflare", "workers", "edge"],
+      "description": "Official Cloudflare skills for Workers, Pages, Wrangler and cf CLI, Next.js and framework deployments, Durable Objects, Agents SDK, and Turnstile.",
+      "sync": "vendor",
+      "include": [
+        "cloudflare",
+        "cf-cli",
+        "wrangler",
+        "workers-best-practices",
+        "workers-development",
+        "workers-profiling",
+        "nextjs-on-cloudflare",
+        "frameworks-on-cloudflare",
+        "durable-objects",
+        "agents-sdk",
+        "turnstile-spin"
+      ],
+      "skills": {
+        "cloudflare": {
+          "tag": "Cloud",
+          "labels": ["cloudflare", "architecture"],
+          "description": "Choose the right Cloudflare products and troubleshoot 52x, 1xxx, and 403 edge errors."
+        },
+        "cf-cli": {
+          "tag": "CLI",
+          "labels": ["cloudflare", "cli"],
+          "description": "Use Cloudflare's official cf CLI 1.0 for init, dev, build, deploy, DNS, D1, KV, R2, and Wrangler migrations."
+        },
+        "wrangler": {
+          "tag": "CLI",
+          "labels": ["cloudflare", "wrangler"],
+          "description": "Run local dev, previews, deployments, and resource management for Wrangler-configured projects."
+        },
+        "workers-best-practices": {
+          "tag": "Edge",
+          "labels": ["cloudflare", "workers"],
+          "description": "Production guardrails for writing, reviewing, and configuring Cloudflare Workers."
+        },
+        "workers-development": {
+          "tag": "Debugging",
+          "category": "Verification & Review",
+          "labels": ["cloudflare", "workers", "dev"],
+          "description": "Run, inspect, seed bindings, and debug Workers locally and in production observability."
+        },
+        "workers-profiling": {
+          "tag": "Perf",
+          "category": "Engineering & Architecture",
+          "labels": ["cloudflare", "workers", "profiling"],
+          "description": "Profile CPU usage and memory allocation in deployed Workers and Durable Objects."
+        },
+        "nextjs-on-cloudflare": {
+          "tag": "Web",
+          "category": "Engineering & Architecture",
+          "labels": ["cloudflare", "nextjs"],
+          "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers using vinext or OpenNext."
+        },
+        "frameworks-on-cloudflare": {
+          "tag": "Web",
+          "category": "Engineering & Architecture",
+          "labels": ["cloudflare", "frameworks"],
+          "description": "Deploy Astro, SvelteKit, React Router, TanStack Start, Hono, and React SPAs onto Cloudflare Workers."
+        },
+        "durable-objects": {
+          "tag": "State",
+          "labels": ["cloudflare", "durable-objects"],
+          "description": "Build and review stateful coordination and persistent storage with Cloudflare Durable Objects."
+        },
+        "agents-sdk": {
+          "tag": "AI",
+          "labels": ["cloudflare", "agents"],
+          "description": "Build, debug, and review stateful AI agents using the Cloudflare Agents SDK."
+        },
+        "turnstile-spin": {
+          "tag": "Security",
+          "category": "Verification & Review",
+          "labels": ["cloudflare", "turnstile"],
+          "description": "Wire up Cloudflare Turnstile bot protection across frontend forms and server-side siteverify."
+        }
+      }
+    },
+    {
       "id": "supabase",
       "name": "Supabase",
       "kind": "skill-repo",

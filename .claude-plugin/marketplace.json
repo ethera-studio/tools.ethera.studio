@@ -106,6 +106,48 @@
       ]
     },
     {
+      "name": "aws",
+      "description": "Official AWS toolkit for signing in, inspecting existing deployments, securing IAM and secrets, and building across Bedrock, CDK, serverless, and JS/Python SDKs.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/signing-in-to-aws",
+        "./skills/aws-iam",
+        "./skills/aws-secrets-manager",
+        "./skills/aws-security",
+        "./skills/aws-investigation",
+        "./skills/amazon-bedrock",
+        "./skills/aws-cdk",
+        "./skills/aws-serverless",
+        "./skills/aws-storage",
+        "./skills/aws-database",
+        "./skills/aws-networking",
+        "./skills/aws-observability",
+        "./skills/aws-billing-and-cost-management",
+        "./skills/aws-sdk-js-v3-usage",
+        "./skills/aws-sdk-python-usage"
+      ]
+    },
+    {
+      "name": "cloudflare",
+      "description": "Official Cloudflare skills for Workers, Pages, Wrangler and cf CLI, Next.js and framework deployments, Durable Objects, Agents SDK, and Turnstile.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/cloudflare",
+        "./skills/cf-cli",
+        "./skills/wrangler",
+        "./skills/workers-best-practices",
+        "./skills/workers-development",
+        "./skills/workers-profiling",
+        "./skills/nextjs-on-cloudflare",
+        "./skills/frameworks-on-cloudflare",
+        "./skills/durable-objects",
+        "./skills/agents-sdk",
+        "./skills/turnstile-spin"
+      ]
+    },
+    {
       "name": "supabase",
       "description": "Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance.",
       "source": "./",
