@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T21:55:05.123Z",
+  "generatedAt": "2026-12-16T21:59:52.982Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
@@ -8,7 +8,7 @@
   "stats": {
     "totalSources": 15,
     "totalSkills": 95,
-    "totalDirectories": 9,
+    "totalDirectories": 8,
     "byCategory": {
       "SDLC & Planning": 10,
       "Engineering & Architecture": 11,
@@ -3128,14 +3128,6 @@
       "url": "https://context7.com",
       "author": "Upstash",
       "description": "Live, version-specific library documentation directory and MCP server for coding agents."
-    },
-    {
-      "id": "smithery",
-      "title": "Smithery",
-      "shortTitle": "smithery.ai",
-      "url": "https://smithery.ai",
-      "author": "Smithery",
-      "description": "Public registry, hosting platform, and CLI installer for Model Context Protocol (MCP) servers."
     },
     {
       "id": "cursor-directory",

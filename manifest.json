@@ -887,14 +887,6 @@
       "description": "Live, version-specific library documentation directory and MCP server for coding agents."
     },
     {
-      "id": "smithery",
-      "title": "Smithery",
-      "shortTitle": "smithery.ai",
-      "url": "https://smithery.ai",
-      "author": "Smithery",
-      "description": "Public registry, hosting platform, and CLI installer for Model Context Protocol (MCP) servers."
-    },
-    {
       "id": "cursor-directory",
       "title": "Cursor Directory",
       "shortTitle": "cursor.directory",
