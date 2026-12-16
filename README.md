@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, repos, and directories I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/).
 
-**12 sources** · **71 installable skills** · **9 directories** · Machine-readable index: [`skills.json`](./skills.json)
+**14 sources** · **94 installable skills** · **9 directories** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -36,6 +36,8 @@ npx skills add tonyethera/skills --all
 | [**Obsidian**](https://github.com/obsidianmd/obsidian-skills) | Knowledge & Discovery | Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction. |
 | [**Jane Street**](https://github.com/janestreet/agent_skills) | Knowledge & Discovery | Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading. |
 | [**Monid**](https://github.com/monid-ai/cli) | Knowledge & Discovery | Unified CLI and tool marketplace for web scraping, data enrichment, social feeds, search, and structured API access. |
+| [**Remotion**](https://github.com/remotion-dev/skills) | Design & Motion | Official Remotion skill suite for programmatic React videos: scaffolding, animations, captions, maps, elements, Studio editing, and rendering. |
+| [**HyperFrames**](https://github.com/heygen-com/hyperframes) | Design & Motion | Official HeyGen HyperFrames suite for deterministic HTML-to-MP4 video production, 450+ visual blocks, Figma-to-video, slideshows, and Remotion porting. |
 | [**Hairline**](https://github.com/lucasmarkes/hairline) | Design & Motion | Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals. |
 | [**REA**](https://github.com/morluto/rea) | Engineering & Architecture | Reverse Engineer Anything — decompile and inspect shipped native, Electron/JS, mobile, firmware, and browser targets from runtime evidence. |
 
@@ -58,7 +60,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`shipping-and-launch`**](./skills/shipping-and-launch/SKILL.md) | [Addy Osmani](https://github.com/addyosmani/agent-skills/tree/main/skills/shipping-and-launch) | Final pre-release checklist covering rollout, observability, and launch readiness. |
 | [**`sharpen`**](./skills/sharpen/SKILL.md) | [Lauren Tan Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/sharpen) | Make a task deeper rather than bigger by rewriting the prompt from a top-practitioner angle. |
 
-### Design & Motion (23)
+### Design & Motion (43)
 
 | Skill | Pack | Description |
 | --- | --- | --- |
@@ -84,9 +86,29 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`refine-taste`**](./skills/refine-taste/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/refine-taste) | Iterate a taste canvas closer to its source (v2, v3...) by comparing pieces against the original and steering from canvas comments. |
 | [**`session-reels`**](./skills/session-reels/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/session-reels) | Turn past coding-agent sessions into a swipeable local web feed of short visual build reels exportable to MP4. |
 | [**`ui-skills-root`**](./skills/ui-skills-root/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/ui-skills-root) | Select the smallest useful UI Skills context through the ui-skills CLI before starting UI work. |
+| [**`remotion-best-practices`**](./skills/remotion-best-practices/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices) | Master router across all official Remotion skills and programmatic React video patterns. |
+| [**`remotion-captions`**](./skills/remotion-captions/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions) | Transcribe speech and display or animate timed captions in Remotion videos. |
+| [**`remotion-create`**](./skills/remotion-create/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-create) | Scaffold a new Remotion video project and compositions cleanly from scratch. |
+| [**`remotion-docs`**](./skills/remotion-docs/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-docs) | Search official Remotion APIs and documentation directly during video builds. |
+| [**`remotion-elements`**](./skills/remotion-elements/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-elements) | Install reusable Remotion Elements (titles, backgrounds, charts, caption styles) and register libraries. |
+| [**`remotion-interactivity`**](./skills/remotion-interactivity/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-interactivity) | Structure Remotion markup so layers, timing, and styles stay editable inside Remotion Studio. |
+| [**`remotion-maps`**](./skills/remotion-maps/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps) | Build animated geographic maps, camera routes, and marker paths in Remotion. |
+| [**`remotion-markup`**](./skills/remotion-markup/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-markup) | Write idiomatic Remotion React markup for animations, typography, layout, timing, and visual effects. |
+| [**`remotion-multimedia`**](./skills/remotion-multimedia/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-multimedia) | Handle media inspection, decoding, and asset pipelines with Mediabunny. |
+| [**`remotion-render`**](./skills/remotion-render/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-render) | Export Remotion videos, still frames, or editable OpenTimelineIO timelines via CLI. |
+| [**`remotion-studio`**](./skills/remotion-studio/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-studio) | Launch and preview compositions interactively inside Remotion Studio. |
+| [**`hyperframes`**](./skills/hyperframes/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes) | Core HyperFrames render contract and workflow for authoring, animating, and rendering deterministic HTML-to-MP4 videos. |
+| [**`hyperframes-cli`**](./skills/hyperframes-cli/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-cli) | Use the HyperFrames CLI to scaffold projects, inspect frames, preview timelines, render, and recover from errors. |
+| [**`hyperframes-registry`**](./skills/hyperframes-registry/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry) | Pull from ~450 editable HyperFrames visual blocks (titles, kinetic type, overlays, charts, maps, 3D, camera moves). |
+| [**`media-use`**](./skills/media-use/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/media-use) | Source, generate, grade, and mix music, SFX, voiceover, cutouts, and footage for HyperFrames videos. |
+| [**`reverse-any-video`**](./skills/reverse-any-video/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video) | Recreate any reference video as an editable HyperFrames project verified frame-by-frame against the original. |
+| [**`style-sampling`**](./skills/style-sampling/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/style-sampling) | Produce a new video in a proven visual format (collage, finance, science, or 3D explainer) on any topic. |
+| [**`figma`**](./skills/figma/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/figma) | Turn Figma frames, brand tokens, components, and storyboards into reconstructed HyperFrames motion. |
+| [**`slideshow`**](./skills/slideshow/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/slideshow) | Build live interactive HyperFrames slide decks with fragment reveals, hotspots, and presenter notes. |
+| [**`remotion-to-hyperframes`**](./skills/remotion-to-hyperframes/SKILL.md) | [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills/remotion-to-hyperframes) | Port existing Remotion, Lottie, Three.js, Motion Canvas, or After Effects animations into HyperFrames. |
 | [**`hairline-create`**](./skills/hairline-create/SKILL.md) | [Hairline](https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create) | Generate self-contained interactive isometric hairline figures that respond to cursor movement. |
 
-### Engineering & Architecture (9)
+### Engineering & Architecture (11)
 
 | Skill | Pack | Description |
 | --- | --- | --- |
@@ -98,6 +120,8 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`architect`**](./skills/architect/SKILL.md) | [Lauren Tan Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/architect) | Think deeply through system boundaries and trade-offs before large structural changes. |
 | [**`statechart`**](./skills/statechart/SKILL.md) | [Lauren Tan Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/statechart) | Check a TLA+ model or Lean 4 proof and render state transitions and counterexamples as Mermaid diagrams. |
 | [**`fixing-metadata`**](./skills/fixing-metadata/SKILL.md) | [ibelick](https://github.com/ibelick/skills/tree/main/skills/fixing-metadata) | Audit and fix page titles, meta descriptions, canonicals, Open Graph tags, Twitter cards, favicons, and JSON-LD. |
+| [**`remotion-saas`**](./skills/remotion-saas/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-saas) | Architect production SaaS apps with server-side or cloud Remotion video rendering. |
+| [**`remotion-upgrade`**](./skills/remotion-upgrade/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-upgrade) | Safely upgrade Remotion and its related packages across a project. |
 | [**`reverse-engineer-anything`**](./skills/reverse-engineer-anything/SKILL.md) | [REA](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) | Analyze shipped binaries, Electron/JS bundles, firmware, and browser apps via decompilation and passive runtime evidence. |
 
 ### Verification & Review (15)
@@ -128,7 +152,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`supabase-postgres-best-practices`**](./skills/supabase-postgres-best-practices/SKILL.md) | [Supabase](https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices) | Always load before altering tables, writing migrations, indexing, or auditing RLS policies. |
 | [**`use-railway`**](./skills/use-railway/SKILL.md) | [Railway](https://github.com/railwayapp/railway-skills/tree/main/plugins/railway/skills/use-railway) | Provision services, configure env vars, debug build failures, and inspect logs on Railway. |
 
-### Knowledge & Discovery (11)
+### Knowledge & Discovery (12)
 
 | Skill | Pack | Description |
 | --- | --- | --- |
@@ -143,6 +167,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`knap`**](./skills/knap/SKILL.md) | [Obsidian](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/knap) | Render structured JSON/CSV or Defuddle output into clean templated markdown notes. |
 | [**`socratic-tutor`**](./skills/socratic-tutor/SKILL.md) | [Jane Street](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) | Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check. |
 | [**`monid`**](./skills/monid/SKILL.md) | [Monid](https://github.com/monid-ai/cli/tree/main/skills/monid) | Discover and execute hundreds of scraping, enrichment, search, and API endpoints through a single CLI. |
+| [**`remotion-license`**](./skills/remotion-license/SKILL.md) | [Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-license) | Navigate Remotion licensing requirements, checkout setup, and team seats. |
 
 ## Directories
 

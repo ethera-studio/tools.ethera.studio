@@ -607,6 +607,170 @@
       }
     },
     {
+      "id": "remotion",
+      "name": "Remotion",
+      "kind": "skill-repo",
+      "repo": "remotion-dev/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "Remotion License",
+      "official": true,
+      "tag": "Video",
+      "category": "Design & Motion",
+      "labels": ["video", "react", "motion"],
+      "description": "Official Remotion skill suite for programmatic React videos: scaffolding, animations, captions, maps, elements, Studio editing, and rendering.",
+      "sync": "vendor",
+      "include": "*",
+      "skills": {
+        "remotion-best-practices": {
+          "tag": "Video",
+          "labels": ["video", "router"],
+          "description": "Master router across all official Remotion skills and programmatic React video patterns."
+        },
+        "remotion-create": {
+          "tag": "Video",
+          "labels": ["scaffolding"],
+          "description": "Scaffold a new Remotion video project and compositions cleanly from scratch."
+        },
+        "remotion-markup": {
+          "tag": "Motion",
+          "labels": ["animation", "effects"],
+          "description": "Write idiomatic Remotion React markup for animations, typography, layout, timing, and visual effects."
+        },
+        "remotion-studio": {
+          "tag": "Video",
+          "labels": ["preview"],
+          "description": "Launch and preview compositions interactively inside Remotion Studio."
+        },
+        "remotion-render": {
+          "tag": "Video",
+          "labels": ["export", "render"],
+          "description": "Export Remotion videos, still frames, or editable OpenTimelineIO timelines via CLI."
+        },
+        "remotion-multimedia": {
+          "tag": "Media",
+          "labels": ["audio", "video"],
+          "description": "Handle media inspection, decoding, and asset pipelines with Mediabunny."
+        },
+        "remotion-captions": {
+          "tag": "Video",
+          "labels": ["captions", "subtitles"],
+          "description": "Transcribe speech and display or animate timed captions in Remotion videos."
+        },
+        "remotion-elements": {
+          "tag": "Design",
+          "labels": ["components", "elements"],
+          "description": "Install reusable Remotion Elements (titles, backgrounds, charts, caption styles) and register libraries."
+        },
+        "remotion-interactivity": {
+          "tag": "Video",
+          "labels": ["studio", "editing"],
+          "description": "Structure Remotion markup so layers, timing, and styles stay editable inside Remotion Studio."
+        },
+        "remotion-maps": {
+          "tag": "Motion",
+          "labels": ["maps", "dataviz"],
+          "description": "Build animated geographic maps, camera routes, and marker paths in Remotion."
+        },
+        "remotion-docs": {
+          "tag": "Docs",
+          "labels": ["docs"],
+          "description": "Search official Remotion APIs and documentation directly during video builds."
+        },
+        "remotion-saas": {
+          "tag": "Engineering",
+          "category": "Engineering & Architecture",
+          "labels": ["saas", "rendering"],
+          "description": "Architect production SaaS apps with server-side or cloud Remotion video rendering."
+        },
+        "remotion-upgrade": {
+          "tag": "Maintenance",
+          "category": "Engineering & Architecture",
+          "labels": ["upgrades"],
+          "description": "Safely upgrade Remotion and its related packages across a project."
+        },
+        "remotion-license": {
+          "tag": "Docs",
+          "category": "Knowledge & Discovery",
+          "labels": ["licensing"],
+          "description": "Navigate Remotion licensing requirements, checkout setup, and team seats."
+        }
+      }
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "kind": "plugin",
+      "repo": "heygen-com/hyperframes",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "Apache-2.0",
+      "official": true,
+      "tag": "Video",
+      "category": "Design & Motion",
+      "labels": ["video", "html", "motion"],
+      "description": "Official HeyGen HyperFrames suite for deterministic HTML-to-MP4 video production, 450+ visual blocks, Figma-to-video, slideshows, and Remotion porting.",
+      "sync": "vendor",
+      "include": [
+        "hyperframes",
+        "hyperframes-cli",
+        "hyperframes-registry",
+        "media-use",
+        "reverse-any-video",
+        "style-sampling",
+        "figma",
+        "slideshow",
+        "remotion-to-hyperframes"
+      ],
+      "skills": {
+        "hyperframes": {
+          "tag": "Video",
+          "labels": ["html-video", "contract"],
+          "description": "Core HyperFrames render contract and workflow for authoring, animating, and rendering deterministic HTML-to-MP4 videos."
+        },
+        "hyperframes-cli": {
+          "tag": "CLI",
+          "labels": ["cli", "render"],
+          "description": "Use the HyperFrames CLI to scaffold projects, inspect frames, preview timelines, render, and recover from errors."
+        },
+        "hyperframes-registry": {
+          "tag": "Design",
+          "labels": ["components", "blocks"],
+          "description": "Pull from ~450 editable HyperFrames visual blocks (titles, kinetic type, overlays, charts, maps, 3D, camera moves)."
+        },
+        "media-use": {
+          "tag": "Media",
+          "labels": ["audio", "assets"],
+          "description": "Source, generate, grade, and mix music, SFX, voiceover, cutouts, and footage for HyperFrames videos."
+        },
+        "reverse-any-video": {
+          "tag": "Video",
+          "labels": ["remake", "analysis"],
+          "description": "Recreate any reference video as an editable HyperFrames project verified frame-by-frame against the original."
+        },
+        "style-sampling": {
+          "tag": "Design",
+          "labels": ["styles", "explainer"],
+          "description": "Produce a new video in a proven visual format (collage, finance, science, or 3D explainer) on any topic."
+        },
+        "figma": {
+          "tag": "Design",
+          "labels": ["figma", "motion"],
+          "description": "Turn Figma frames, brand tokens, components, and storyboards into reconstructed HyperFrames motion."
+        },
+        "slideshow": {
+          "tag": "Presentation",
+          "labels": ["decks", "slides"],
+          "description": "Build live interactive HyperFrames slide decks with fragment reveals, hotspots, and presenter notes."
+        },
+        "remotion-to-hyperframes": {
+          "tag": "Migration",
+          "labels": ["migration", "remotion"],
+          "description": "Port existing Remotion, Lottie, Three.js, Motion Canvas, or After Effects animations into HyperFrames."
+        }
+      }
+    },
+    {
       "id": "hairline",
       "name": "Hairline",
       "kind": "skill-repo",

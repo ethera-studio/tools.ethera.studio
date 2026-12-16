@@ -129,6 +129,45 @@
         "./skills/defuddle",
         "./skills/knap"
       ]
+    },
+    {
+      "name": "remotion",
+      "description": "Official Remotion skill suite for programmatic React videos: scaffolding, animations, captions, maps, elements, Studio editing, and rendering.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/remotion-best-practices",
+        "./skills/remotion-captions",
+        "./skills/remotion-create",
+        "./skills/remotion-docs",
+        "./skills/remotion-elements",
+        "./skills/remotion-interactivity",
+        "./skills/remotion-license",
+        "./skills/remotion-maps",
+        "./skills/remotion-markup",
+        "./skills/remotion-multimedia",
+        "./skills/remotion-render",
+        "./skills/remotion-saas",
+        "./skills/remotion-studio",
+        "./skills/remotion-upgrade"
+      ]
+    },
+    {
+      "name": "hyperframes",
+      "description": "Official HeyGen HyperFrames suite for deterministic HTML-to-MP4 video production, 450+ visual blocks, Figma-to-video, slideshows, and Remotion porting.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/hyperframes",
+        "./skills/hyperframes-cli",
+        "./skills/hyperframes-registry",
+        "./skills/media-use",
+        "./skills/reverse-any-video",
+        "./skills/style-sampling",
+        "./skills/figma",
+        "./skills/slideshow",
+        "./skills/remotion-to-hyperframes"
+      ]
     }
   ]
 }
