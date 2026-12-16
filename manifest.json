@@ -879,14 +879,6 @@
       "description": "Live, version-specific library documentation directory and MCP server for coding agents."
     },
     {
-      "id": "cursor-directory",
-      "title": "Cursor Directory",
-      "shortTitle": "cursor.directory",
-      "url": "https://cursor.directory",
-      "author": "Cursor Directory",
-      "description": "Community directory of stack-specific coding rules, prompts, and MCP setups."
-    },
-    {
       "id": "mcp-so",
       "title": "MCP.so",
       "shortTitle": "mcp.so",

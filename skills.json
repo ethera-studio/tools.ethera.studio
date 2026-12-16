@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T22:00:56.401Z",
+  "generatedAt": "2026-12-16T22:02:45.583Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
@@ -8,7 +8,7 @@
   "stats": {
     "totalSources": 15,
     "totalSkills": 95,
-    "totalDirectories": 7,
+    "totalDirectories": 6,
     "byCategory": {
       "SDLC & Planning": 10,
       "Engineering & Architecture": 11,
@@ -3120,14 +3120,6 @@
       "url": "https://context7.com",
       "author": "Upstash",
       "description": "Live, version-specific library documentation directory and MCP server for coding agents."
-    },
-    {
-      "id": "cursor-directory",
-      "title": "Cursor Directory",
-      "shortTitle": "cursor.directory",
-      "url": "https://cursor.directory",
-      "author": "Cursor Directory",
-      "description": "Community directory of stack-specific coding rules, prompts, and MCP setups."
     },
     {
       "id": "mcp-so",
