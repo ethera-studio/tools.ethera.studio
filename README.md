@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, repos, and directories I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/).
 
-**15 sources** · **95 installable skills** · **8 directories** · Machine-readable index: [`skills.json`](./skills.json)
+**15 sources** · **95 installable skills** · **7 directories** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -177,7 +177,6 @@ _The **Description** column reflects what I personally use each skill for (disti
 | --- | --- |
 | [**UI Skills**](https://www.ui-skills.com) _(Julien Thibeaut (ibelick))_ | Curated design-engineering skills directory, npx ui-skills CLI, MCP server, and UI Playbook. |
 | [**skills.sh**](https://skills.sh) _(Vercel Labs)_ | Open agent skills directory and leaderboard powering the npx skills add ecosystem. |
-| [**Agent Skills**](https://agentskills.io) _(Agent Skills)_ | Open SKILL.md specification and standard adopted across Claude Code, Codex, Cursor, and Gemini CLI. |
 | [**getdesign.md**](https://getdesign.md) _(getdesign.md)_ | Curated collection of DESIGN.md design-system breakdowns from top sites to drop into coding agents. |
 | [**21st.dev**](https://21st.dev) _(21st.dev)_ | Production React and Tailwind component registry with MCP and agent skills built for design engineers. |
 | [**Context7**](https://context7.com) _(Upstash)_ | Live, version-specific library documentation directory and MCP server for coding agents. |

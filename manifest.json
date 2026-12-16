@@ -855,14 +855,6 @@
       "description": "Open agent skills directory and leaderboard powering the npx skills add ecosystem."
     },
     {
-      "id": "agentskills-io",
-      "title": "Agent Skills",
-      "shortTitle": "agentskills.io",
-      "url": "https://agentskills.io",
-      "author": "Agent Skills",
-      "description": "Open SKILL.md specification and standard adopted across Claude Code, Codex, Cursor, and Gemini CLI."
-    },
-    {
       "id": "getdesign-md",
       "title": "getdesign.md",
       "shortTitle": "getdesign.md",
