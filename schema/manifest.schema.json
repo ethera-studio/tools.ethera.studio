@@ -97,6 +97,21 @@
           "description": { "type": "string" }
         }
       }
+    },
+    "uiLibraries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "url", "description"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "shortTitle": { "type": "string" },
+          "url": { "type": "string" },
+          "author": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
     }
   }
 }

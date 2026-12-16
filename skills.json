@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T22:02:45.583Z",
+  "generatedAt": "2026-12-16T22:05:55.350Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
@@ -8,7 +8,8 @@
   "stats": {
     "totalSources": 15,
     "totalSkills": 95,
-    "totalDirectories": 6,
+    "totalDirectories": 5,
+    "totalUiLibraries": 2,
     "byCategory": {
       "SDLC & Planning": 10,
       "Engineering & Architecture": 11,
@@ -3106,14 +3107,6 @@
       "description": "Curated collection of DESIGN.md design-system breakdowns from top sites to drop into coding agents."
     },
     {
-      "id": "21st-dev",
-      "title": "21st.dev",
-      "shortTitle": "21st.dev",
-      "url": "https://21st.dev",
-      "author": "21st.dev",
-      "description": "Production React and Tailwind component registry with MCP and agent skills built for design engineers."
-    },
-    {
       "id": "context7",
       "title": "Context7",
       "shortTitle": "context7.com",
@@ -3128,6 +3121,24 @@
       "url": "https://mcp.so",
       "author": "MCP.so",
       "description": "Searchable directory of official and community Model Context Protocol (MCP) servers."
+    }
+  ],
+  "uiLibraries": [
+    {
+      "id": "shadcn-ui",
+      "title": "shadcn/ui",
+      "shortTitle": "ui.shadcn.com",
+      "url": "https://ui.shadcn.com",
+      "author": "shadcn",
+      "description": "Open-code React and Tailwind component system built on accessible primitives you own in your repo."
+    },
+    {
+      "id": "21st-dev",
+      "title": "21st.dev",
+      "shortTitle": "21st.dev",
+      "url": "https://21st.dev",
+      "author": "21st.dev",
+      "description": "Production React and Tailwind component registry with MCP and agent skills built for design engineers."
     }
   ]
 }

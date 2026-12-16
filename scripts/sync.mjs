@@ -474,6 +474,15 @@ function main() {
     description: d.description || "",
   }));
 
+  const normalizedUiLibraries = (manifest.uiLibraries || []).map((lib) => ({
+    id: lib.id,
+    title: lib.title,
+    shortTitle: lib.shortTitle || lib.title,
+    url: lib.url || null,
+    author: lib.author || null,
+    description: lib.description || "",
+  }));
+
   if (CHECK_ONLY) {
     if (warnings.length) {
       console.error("Validation failed with issues:");
@@ -484,7 +493,7 @@ function main() {
       console.error("Missing generated skills.json or README.md. Run `npm run sync`.");
       process.exit(1);
     }
-    console.log(`Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories.`);
+    console.log(`Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries.`);
     return;
   }
 
@@ -509,6 +518,7 @@ function main() {
       totalSources: outputSources.length,
       totalSkills: outputSkills.length,
       totalDirectories: normalizedDirectories.length,
+      totalUiLibraries: normalizedUiLibraries.length,
       byCategory,
       byKind,
     },
@@ -516,6 +526,7 @@ function main() {
     sources: outputSources,
     skills: outputSkills,
     directories: normalizedDirectories,
+    uiLibraries: normalizedUiLibraries,
   };
 
   fs.writeFileSync(SKILLS_JSON_PATH, `${JSON.stringify(indexData, null, 2)}\n`, "utf8");
@@ -523,7 +534,7 @@ function main() {
   fs.mkdirSync(path.dirname(MARKETPLACE_PATH), { recursive: true });
   fs.writeFileSync(MARKETPLACE_PATH, `${JSON.stringify(generateMarketplace(indexData), null, 2)}\n`, "utf8");
 
-  console.log(`\nGenerated skills.json, README.md, and .claude-plugin/marketplace.json (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories).`);
+  console.log(`\nGenerated skills.json, README.md, and .claude-plugin/marketplace.json (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`);
   if (warnings.length) {
     console.warn("\nWarnings:");
     for (const w of warnings) console.warn(`  - ${w}`);
@@ -646,6 +657,21 @@ function generateReadme(data) {
     lines.push(`| ${titleCell}${authorSuffix} | ${descCell} |`);
   }
   lines.push("");
+
+  // Section 4: UI Libraries
+  if (data.uiLibraries && data.uiLibraries.length) {
+    lines.push("## UI Libraries");
+    lines.push("");
+    lines.push("| Library | Description |");
+    lines.push("| --- | --- |");
+    for (const lib of data.uiLibraries) {
+      const titleCell = lib.url ? `[**${escapeMd(lib.title)}**](${lib.url})` : `**${escapeMd(lib.title)}**`;
+      const authorSuffix = lib.author ? ` _(${escapeMd(lib.author)})_` : "";
+      const descCell = escapeMd(lib.description || "—");
+      lines.push(`| ${titleCell}${authorSuffix} | ${descCell} |`);
+    }
+    lines.push("");
+  }
 
   // Section 4: Maintenance
   lines.push("## Maintaining This Library");
