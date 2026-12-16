@@ -27,6 +27,10 @@
           "branch": { "type": "string" },
           "subdir": { "type": "string" },
           "url": { "type": "string" },
+          "installTarget": {
+            "type": "string",
+            "description": "Upstream target passed to `npx skills add <installTarget>` (defaults to repo)."
+          },
           "installCommand": { "type": "string" },
           "license": { "type": "string" },
           "official": {
@@ -48,7 +52,7 @@
           },
           "sync": {
             "type": "string",
-            "enum": ["vendor", "local", "reference"]
+            "enum": ["index", "vendor", "local", "reference"]
           },
           "include": {
             "oneOf": [

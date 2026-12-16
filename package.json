@@ -1,13 +1,19 @@
 {
   "name": "@tonyethera/skills",
-  "version": "1.0.0",
-  "private": true,
+  "version": "2.0.0",
   "type": "module",
-  "description": "Tony Ethera's curated agent skills, plugins, and workflow library — installable via npx skills add tonyethera/skills.",
+  "description": "Tony Ethera's curated agent skills catalog & interactive installer — runs each author's upstream install command via npx github:tonyethera/skills.",
+  "bin": "./bin/cli.mjs",
+  "files": [
+    "bin/cli.mjs",
+    "skills.json",
+    "README.md"
+  ],
   "scripts": {
     "sync": "node scripts/sync.mjs",
     "build": "node scripts/sync.mjs --docs-only",
-    "check": "node scripts/sync.mjs --check"
+    "check": "node scripts/sync.mjs --check",
+    "cli": "node bin/cli.mjs"
   },
   "engines": {
     "node": ">=18.0.0"

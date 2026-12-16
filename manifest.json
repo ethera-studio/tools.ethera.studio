@@ -21,97 +21,117 @@
       "license": "MIT",
       "tag": "SDLC",
       "category": "SDLC & Planning",
-      "labels": ["daily-driver", "planning"],
-      "description": "Small, composable skills for getting aligned on what we are building before writing code. My go-to when a problem is fuzzy or on long-lived codebases where domain design matters.",
-      "sync": "vendor",
-      "include": [
-        "grill-me",
-        "domain-modeling",
-        "codebase-design",
-        "tdd",
-        "diagnosing-bugs",
-        "code-review",
-        "to-spec",
-        "to-tickets",
-        "implement-spec",
-        "prototype",
-        "research",
-        "pr",
-        "writing-for-agents"
+      "labels": [
+        "daily-driver",
+        "planning"
       ],
+      "description": "Small, composable skills for getting aligned on what we are building before writing code. My go-to when a problem is fuzzy or on long-lived codebases where domain design matters.",
+      "sync": "index",
+      "include": "*",
       "skills": {
         "grill-me": {
           "tag": "Planning",
-          "labels": ["daily-driver", "discovery"],
+          "labels": [
+            "daily-driver",
+            "discovery"
+          ],
           "description": "Have the agent interrogate my plan and surface hidden decisions before touching code."
         },
         "domain-modeling": {
           "tag": "Architecture",
           "category": "Engineering & Architecture",
-          "labels": ["architecture", "glossary"],
+          "labels": [
+            "architecture",
+            "glossary"
+          ],
           "description": "Sharpen shared terminology, GLOSSARY.md, and ADRs so the codebase and agents speak one language."
         },
         "codebase-design": {
           "tag": "Architecture",
           "category": "Engineering & Architecture",
-          "labels": ["architecture", "deep-modules"],
+          "labels": [
+            "architecture",
+            "deep-modules"
+          ],
           "description": "Design deep modules and clean seams before abstracting or refactoring."
         },
         "tdd": {
           "tag": "Testing",
           "category": "Verification & Review",
-          "labels": ["daily-driver", "testing"],
+          "labels": [
+            "daily-driver",
+            "testing"
+          ],
           "description": "Red-green-refactor loop for core business logic and deterministic engines."
         },
         "diagnosing-bugs": {
           "tag": "Debugging",
           "category": "Verification & Review",
-          "labels": ["debugging"],
+          "labels": [
+            "debugging"
+          ],
           "description": "Structured root-cause diagnosis loop for tricky bugs and performance regressions."
         },
         "code-review": {
           "tag": "Review",
           "category": "Verification & Review",
-          "labels": ["review"],
+          "labels": [
+            "review"
+          ],
           "description": "Dual-axis branch/PR review checking both repo standards and spec fidelity."
         },
         "to-spec": {
           "tag": "Planning",
-          "labels": ["planning"],
+          "labels": [
+            "planning"
+          ],
           "description": "Turn a rough idea or interview into a tight implementation spec."
         },
         "to-tickets": {
           "tag": "Planning",
-          "labels": ["planning"],
+          "labels": [
+            "planning"
+          ],
           "description": "Slice a spec into small, independently shippable vertical tickets."
         },
         "implement-spec": {
           "tag": "Build",
-          "labels": ["execution"],
+          "labels": [
+            "execution"
+          ],
           "description": "Execute a written spec systematically against its acceptance criteria."
         },
         "prototype": {
           "tag": "Design",
           "category": "Design & Motion",
-          "labels": ["prototyping"],
+          "labels": [
+            "prototyping"
+          ],
           "description": "Spin up a fast throwaway prototype to sanity-check UI feel or state logic."
         },
         "research": {
           "tag": "Research",
           "category": "Knowledge & Discovery",
-          "labels": ["research"],
+          "labels": [
+            "research"
+          ],
           "description": "Investigate APIs and primary docs thoroughly and capture findings in markdown."
         },
         "pr": {
           "tag": "Shipping",
           "category": "Engineering & Architecture",
-          "labels": ["git"],
+          "labels": [
+            "git"
+          ],
           "description": "Write clear, scannable pull request descriptions."
         },
         "writing-for-agents": {
           "tag": "Agents",
           "category": "Knowledge & Discovery",
-          "labels": ["meta", "skills"],
+          "labels": [
+            "meta",
+            "skills"
+          ],
           "description": "Author and tighten my own SKILL.md, AGENTS.md, and CLAUDE.md instructions."
         }
       }
@@ -126,68 +146,87 @@
       "license": "MIT",
       "tag": "SDLC",
       "category": "SDLC & Planning",
-      "labels": ["sdlc", "production"],
-      "description": "Full 6-stage SDLC (Define, Plan, Build, Verify, Review, Ship) with anti-rationalization tables and reviewer personas. Reach for this on production builds, team shipping, security hardening, and web perf.",
-      "sync": "vendor",
-      "include": [
-        "spec-driven-development",
-        "planning-and-task-breakdown",
-        "incremental-implementation",
-        "constraint-driven-development",
-        "doubt-driven-development",
-        "performance-optimization",
-        "code-simplification",
-        "security-and-hardening",
-        "shipping-and-launch"
+      "labels": [
+        "sdlc",
+        "production"
       ],
+      "description": "Full 6-stage SDLC (Define, Plan, Build, Verify, Review, Ship) with anti-rationalization tables and reviewer personas. Reach for this on production builds, team shipping, security hardening, and web perf.",
+      "sync": "index",
+      "include": "*",
       "skills": {
         "spec-driven-development": {
           "tag": "Planning",
-          "labels": ["sdlc", "prd"],
+          "labels": [
+            "sdlc",
+            "prd"
+          ],
           "description": "Draft a structured PRD covering objectives, boundaries, code style, and testing before building."
         },
         "planning-and-task-breakdown": {
           "tag": "Planning",
-          "labels": ["sdlc", "planning"],
+          "labels": [
+            "sdlc",
+            "planning"
+          ],
           "description": "Break a PRD into atomic, verifiable tasks with clear acceptance criteria."
         },
         "incremental-implementation": {
           "tag": "Build",
-          "labels": ["sdlc", "execution"],
+          "labels": [
+            "sdlc",
+            "execution"
+          ],
           "description": "Ship one thin vertical slice at a time with test-verify-commit discipline."
         },
         "constraint-driven-development": {
           "tag": "Planning",
-          "labels": ["sdlc", "quality-bar"],
+          "labels": [
+            "sdlc",
+            "quality-bar"
+          ],
           "description": "Interview and lock in explicit quality constraints into constraints.md up front."
         },
         "doubt-driven-development": {
           "tag": "Review",
           "category": "Verification & Review",
-          "labels": ["adversarial-review", "production"],
+          "labels": [
+            "adversarial-review",
+            "production"
+          ],
           "description": "Adversarial fresh-context review (claim -> extract -> doubt -> reconcile) on high-stakes decisions."
         },
         "performance-optimization": {
           "tag": "Perf",
           "category": "Engineering & Architecture",
-          "labels": ["web-perf", "core-web-vitals"],
+          "labels": [
+            "web-perf",
+            "core-web-vitals"
+          ],
           "description": "Audit and optimize frontend load speed, rendering performance, and Core Web Vitals."
         },
         "code-simplification": {
           "tag": "Refactor",
           "category": "Engineering & Architecture",
-          "labels": ["refactoring"],
+          "labels": [
+            "refactoring"
+          ],
           "description": "Simplify complex working code using Chesterton's fence discipline before deleting anything."
         },
         "security-and-hardening": {
           "tag": "Security",
           "category": "Verification & Review",
-          "labels": ["security", "production"],
+          "labels": [
+            "security",
+            "production"
+          ],
           "description": "Run a pre-launch security hardening pass on auth, inputs, and irreversible paths."
         },
         "shipping-and-launch": {
           "tag": "Shipping",
-          "labels": ["sdlc", "release"],
+          "labels": [
+            "sdlc",
+            "release"
+          ],
           "description": "Final pre-release checklist covering rollout, observability, and launch readiness."
         }
       }
@@ -203,76 +242,96 @@
       "official": true,
       "tag": "SDLC",
       "category": "Verification & Review",
-      "labels": ["cursor", "verification"],
-      "description": "Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works.",
-      "sync": "vendor",
-      "include": [
-        "architect",
-        "blast-radius",
-        "interrogate",
-        "statechart",
-        "sharpen",
-        "unslop",
-        "swarm",
-        "arena",
-        "principle-prove-it-works",
-        "principle-fix-root-causes"
+      "labels": [
+        "cursor",
+        "verification"
       ],
+      "description": "Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works.",
+      "sync": "index",
+      "include": "*",
       "skills": {
         "architect": {
           "tag": "Architecture",
           "category": "Engineering & Architecture",
-          "labels": ["architecture"],
+          "labels": [
+            "architecture"
+          ],
           "description": "Think deeply through system boundaries and trade-offs before large structural changes."
         },
         "blast-radius": {
           "tag": "Review",
-          "labels": ["migrations", "risk"],
+          "labels": [
+            "migrations",
+            "risk"
+          ],
           "description": "Map every caller, dependency, and risk zone before touching shared infrastructure or migrations."
         },
         "interrogate": {
           "tag": "Review",
-          "labels": ["adversarial-review", "multi-model"],
+          "labels": [
+            "adversarial-review",
+            "multi-model"
+          ],
           "description": "Adversarial multi-model stress test on a change or design where only findings proven by a real run survive."
         },
         "statechart": {
           "tag": "Verification",
           "category": "Engineering & Architecture",
-          "labels": ["formal-verification", "tla-plus"],
+          "labels": [
+            "formal-verification",
+            "tla-plus"
+          ],
           "description": "Check a TLA+ model or Lean 4 proof and render state transitions and counterexamples as Mermaid diagrams."
         },
         "sharpen": {
           "tag": "Planning",
           "category": "SDLC & Planning",
-          "labels": ["prompting", "craft"],
+          "labels": [
+            "prompting",
+            "craft"
+          ],
           "description": "Make a task deeper rather than bigger by rewriting the prompt from a top-practitioner angle."
         },
         "unslop": {
           "tag": "Writing",
-          "labels": ["daily-driver", "writing"],
+          "labels": [
+            "daily-driver",
+            "writing"
+          ],
           "description": "Cut AI tells and sterile phrasing from commit messages, PR descriptions, docs, and human-facing copy."
         },
         "swarm": {
           "tag": "Agents",
-          "labels": ["multi-agent"],
+          "labels": [
+            "multi-agent"
+          ],
           "description": "Coordinate parallel agents on complex multi-part investigations or builds."
         },
         "arena": {
           "tag": "Review",
-          "labels": ["multi-model", "review"],
+          "labels": [
+            "multi-model",
+            "review"
+          ],
           "description": "Run multi-axis / multi-model competitive reviews when stakes are high."
         },
         "principle-prove-it-works": {
           "tag": "Verification",
-          "labels": ["verification", "evidence"],
+          "labels": [
+            "verification",
+            "evidence"
+          ],
           "description": "Require real runtime evidence against the running app rather than trusting green unit tests alone."
         },
         "principle-fix-root-causes": {
           "tag": "Debugging",
-          "labels": ["debugging"],
+          "labels": [
+            "debugging"
+          ],
           "description": "Enforce fixing underlying failure mechanisms instead of patching symptoms."
         }
-      }
+      },
+      "installTarget": "https://github.com/cursor/plugins/tree/main/pstack"
     },
     {
       "id": "emilkowalski",
@@ -284,71 +343,92 @@
       "license": "MIT",
       "tag": "Motion",
       "category": "Design & Motion",
-      "labels": ["daily-driver", "motion"],
-      "description": "Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy.",
-      "sync": "vendor",
-      "include": [
-        "emil-design-eng",
-        "animate",
-        "animate-expo",
-        "animation-performance",
-        "choreograph",
-        "gestures",
-        "apple-design",
-        "mobile-native",
-        "break-ui",
-        "pick-ui-library"
+      "labels": [
+        "daily-driver",
+        "motion"
       ],
+      "description": "Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy.",
+      "sync": "index",
+      "include": "*",
       "skills": {
         "emil-design-eng": {
           "tag": "Design",
-          "labels": ["daily-driver", "ui"],
+          "labels": [
+            "daily-driver",
+            "ui"
+          ],
           "description": "My baseline design-engineering taste and polish checklist for interactive interfaces."
         },
         "animate": {
           "tag": "Motion",
-          "labels": ["motion", "web"],
+          "labels": [
+            "motion",
+            "web"
+          ],
           "description": "Craft purposeful, responsive web animations with natural easing and timing."
         },
         "animate-expo": {
           "tag": "Motion",
-          "labels": ["motion", "mobile", "expo"],
+          "labels": [
+            "motion",
+            "mobile",
+            "expo"
+          ],
           "description": "Build fluid 60fps animations in React Native / Expo apps."
         },
         "animation-performance": {
           "tag": "Perf",
-          "labels": ["motion", "perf"],
+          "labels": [
+            "motion",
+            "perf"
+          ],
           "description": "Keep transitions compositor-friendly and jank-free across desktop and mobile."
         },
         "choreograph": {
           "tag": "Motion",
-          "labels": ["motion"],
+          "labels": [
+            "motion"
+          ],
           "description": "Sequence multi-element motion transitions so screens feel cohesive rather than noisy."
         },
         "gestures": {
           "tag": "Interaction",
-          "labels": ["mobile", "interaction"],
+          "labels": [
+            "mobile",
+            "interaction"
+          ],
           "description": "Tune drag, swipe, and spring gesture physics for native-feeling touch interfaces."
         },
         "apple-design": {
           "tag": "Design",
-          "labels": ["ios", "craft"],
+          "labels": [
+            "ios",
+            "craft"
+          ],
           "description": "Apply Apple HIG tactile conventions, spacing, and native visual hierarchy."
         },
         "mobile-native": {
           "tag": "Mobile",
-          "labels": ["mobile", "ios"],
+          "labels": [
+            "mobile",
+            "ios"
+          ],
           "description": "Make mobile web and native apps feel genuinely native instead of shrunk desktop sites."
         },
         "break-ui": {
           "tag": "Testing",
           "category": "Verification & Review",
-          "labels": ["ui-qa"],
+          "labels": [
+            "ui-qa"
+          ],
           "description": "Stress-test UI edge cases: long strings, empty states, overflow, and rapid interaction."
         },
         "pick-ui-library": {
           "tag": "Design",
-          "labels": ["ui", "architecture"],
+          "labels": [
+            "ui",
+            "architecture"
+          ],
           "description": "Choose the right accessible primitive and component library for a given product."
         }
       }
@@ -363,87 +443,135 @@
       "license": "MIT",
       "tag": "Design",
       "category": "Design & Motion",
-      "labels": ["taste", "design-eng"],
+      "labels": [
+        "taste",
+        "design-eng"
+      ],
       "description": "Full design-engineering toolkit from Julien Thibeaut (ibelick): taste extraction and refinement, UI audits, spatial canvases, product photography/film, accessibility, metadata, and motion perf.",
-      "sync": "vendor",
+      "sync": "index",
       "include": "*",
       "skills": {
         "extract-taste": {
           "tag": "Design",
-          "labels": ["taste", "canvas"],
+          "labels": [
+            "taste",
+            "canvas"
+          ],
           "description": "Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements."
         },
         "refine-taste": {
           "tag": "Design",
-          "labels": ["taste", "iteration"],
+          "labels": [
+            "taste",
+            "iteration"
+          ],
           "description": "Iterate a taste canvas closer to its source (v2, v3...) by comparing pieces against the original and steering from canvas comments."
         },
         "baseline-ui": {
           "tag": "Polish",
-          "labels": ["ui", "cleanup"],
+          "labels": [
+            "ui",
+            "cleanup"
+          ],
           "description": "Fast deslop pass on UI code fixing spacing, hierarchy, typography, and small layout issues."
         },
         "improve-ui": {
           "tag": "Review",
           "category": "Verification & Review",
-          "labels": ["ui-audit", "design-system"],
+          "labels": [
+            "ui-audit",
+            "design-system"
+          ],
           "description": "Read-only UI audit against a product's own design evidence producing self-contained improvement plans without losing identity."
         },
         "create-design-md": {
           "tag": "Design",
-          "labels": ["design-system", "tokens"],
+          "labels": [
+            "design-system",
+            "tokens"
+          ],
           "description": "Reconstruct a repo or site's visual system, design tokens, and UI guidance into a persistent DESIGN.md for agents."
         },
         "component-canvas": {
           "tag": "Design",
-          "labels": ["canvas", "components"],
+          "labels": [
+            "canvas",
+            "components"
+          ],
           "description": "Build a full-screen pan-and-zoom canvas to inspect existing UI components and their variants side by side."
         },
         "create-canvas": {
           "tag": "Design",
-          "labels": ["canvas", "exploration"],
+          "labels": [
+            "canvas",
+            "exploration"
+          ],
           "description": "Build a freeform interactive canvas to explore, compare, and iterate on visual or product concepts."
         },
         "device-frames": {
           "tag": "Media",
-          "labels": ["mockups", "launch"],
+          "labels": [
+            "mockups",
+            "launch"
+          ],
           "description": "Place screenshots, recordings, or live UI inside realistic phone, tablet, laptop, monitor, or browser frames."
         },
         "photographing-software": {
           "tag": "Media",
-          "labels": ["photography", "launch"],
+          "labels": [
+            "photography",
+            "launch"
+          ],
           "description": "Create photographic images of software on real devices with camera depth of field, room light, and film finish."
         },
         "filming-software": {
           "tag": "Motion",
-          "labels": ["video", "launch"],
+          "labels": [
+            "video",
+            "launch"
+          ],
           "description": "Shoot product films and launch loops of software on real screens through a moving lens, rendered frame by frame to MP4."
         },
         "session-reels": {
           "tag": "Media",
-          "labels": ["recap", "video"],
+          "labels": [
+            "recap",
+            "video"
+          ],
           "description": "Turn past coding-agent sessions into a swipeable local web feed of short visual build reels exportable to MP4."
         },
         "fixing-accessibility": {
           "tag": "A11y",
           "category": "Verification & Review",
-          "labels": ["accessibility", "wcag"],
+          "labels": [
+            "accessibility",
+            "wcag"
+          ],
           "description": "Audit and fix ARIA labels, keyboard navigation, focus management, contrast, and WCAG issues."
         },
         "fixing-metadata": {
           "tag": "SEO",
           "category": "Engineering & Architecture",
-          "labels": ["metadata", "og"],
+          "labels": [
+            "metadata",
+            "og"
+          ],
           "description": "Audit and fix page titles, meta descriptions, canonicals, Open Graph tags, Twitter cards, favicons, and JSON-LD."
         },
         "fixing-motion-performance": {
           "tag": "Perf",
-          "labels": ["motion", "perf"],
+          "labels": [
+            "motion",
+            "perf"
+          ],
           "description": "Audit and fix layout thrashing, non-composited animations, scroll-linked jank, and expensive blur effects."
         },
         "ui-skills-root": {
           "tag": "Design",
-          "labels": ["constraints", "cli"],
+          "labels": [
+            "constraints",
+            "cli"
+          ],
           "description": "Select the smallest useful UI Skills context through the ui-skills CLI before starting UI work."
         }
       }
@@ -459,109 +587,155 @@
       "official": true,
       "tag": "Cloud",
       "category": "Cloud & Data",
-      "labels": ["aws", "bedrock", "infra"],
-      "description": "Official AWS toolkit for signing in, inspecting existing deployments, securing IAM and secrets, and building across Bedrock, CDK, serverless, and JS/Python SDKs.",
-      "sync": "vendor",
-      "include": [
-        "signing-in-to-aws",
-        "aws-iam",
-        "aws-secrets-manager",
-        "aws-security",
-        "aws-investigation",
-        "amazon-bedrock",
-        "aws-cdk",
-        "aws-serverless",
-        "aws-storage",
-        "aws-database",
-        "aws-networking",
-        "aws-observability",
-        "aws-billing-and-cost-management",
-        "aws-sdk-js-v3-usage",
-        "aws-sdk-python-usage"
+      "labels": [
+        "aws",
+        "bedrock",
+        "infra"
       ],
+      "description": "Official AWS toolkit for signing in, inspecting existing deployments, securing IAM and secrets, and building across Bedrock, CDK, serverless, and JS/Python SDKs.",
+      "sync": "index",
+      "include": "*",
       "skills": {
         "signing-in-to-aws": {
           "tag": "Auth",
-          "labels": ["aws", "login", "profiles"],
+          "labels": [
+            "aws",
+            "login",
+            "profiles"
+          ],
           "description": "Authenticate via aws login, switch --profile across existing AWS accounts, and recover from expired sessions."
         },
         "aws-iam": {
           "tag": "Security",
           "category": "Verification & Review",
-          "labels": ["aws", "iam"],
+          "labels": [
+            "aws",
+            "iam"
+          ],
           "description": "Verified IAM policy evaluation, trust policy, and permission debugging guardrails."
         },
         "aws-secrets-manager": {
           "tag": "Security",
           "category": "Verification & Review",
-          "labels": ["aws", "secrets"],
+          "labels": [
+            "aws",
+            "secrets"
+          ],
           "description": "Handle AWS Secrets Manager credentials, API keys, and tokens safely without leaking secrets into context."
         },
         "aws-security": {
           "tag": "Security",
           "category": "Verification & Review",
-          "labels": ["aws", "security"],
+          "labels": [
+            "aws",
+            "security"
+          ],
           "description": "AWS security service suitability, WAF/origin overlap, and firewall policy guardrails."
         },
         "aws-investigation": {
           "tag": "Debugging",
           "category": "Verification & Review",
-          "labels": ["aws", "logs", "triage"],
+          "labels": [
+            "aws",
+            "logs",
+            "triage"
+          ],
           "description": "Investigate live AWS accounts from real deployed artifacts, service logs, and account query evidence."
         },
         "amazon-bedrock": {
           "tag": "AI",
-          "labels": ["aws", "bedrock", "llm"],
+          "labels": [
+            "aws",
+            "bedrock",
+            "llm"
+          ],
           "description": "Build generative AI apps on Amazon Bedrock using Converse API, InvokeModel, and Knowledge Bases."
         },
         "aws-cdk": {
           "tag": "Infra",
-          "labels": ["aws", "cdk", "iac"],
+          "labels": [
+            "aws",
+            "cdk",
+            "iac"
+          ],
           "description": "Author, deploy, and troubleshoot AWS infrastructure stacks with CDK in TypeScript or Python."
         },
         "aws-serverless": {
           "tag": "Infra",
-          "labels": ["aws", "lambda", "serverless"],
+          "labels": [
+            "aws",
+            "lambda",
+            "serverless"
+          ],
           "description": "Architect and debug serverless workloads across Lambda, API Gateway, EventBridge, and Step Functions."
         },
         "aws-storage": {
           "tag": "Data",
-          "labels": ["aws", "s3", "storage"],
+          "labels": [
+            "aws",
+            "s3",
+            "storage"
+          ],
           "description": "Select, secure, and troubleshoot AWS S3, EFS, and EBS storage configurations and cost trade-offs."
         },
         "aws-database": {
           "tag": "Data",
-          "labels": ["aws", "rds", "dynamodb"],
+          "labels": [
+            "aws",
+            "rds",
+            "dynamodb"
+          ],
           "description": "Choose, configure, and operate AWS databases across RDS, Aurora, and DynamoDB."
         },
         "aws-networking": {
           "tag": "Infra",
-          "labels": ["aws", "vpc", "route53"],
+          "labels": [
+            "aws",
+            "vpc",
+            "route53"
+          ],
           "description": "Configure and troubleshoot AWS networking across VPC, Route 53, CloudFront, and routing policies."
         },
         "aws-observability": {
           "tag": "Ops",
-          "labels": ["aws", "cloudwatch", "observability"],
+          "labels": [
+            "aws",
+            "cloudwatch",
+            "observability"
+          ],
           "description": "Configure and debug CloudWatch observability, Application Signals, alarms, and telemetry."
         },
         "aws-billing-and-cost-management": {
           "tag": "Ops",
-          "labels": ["aws", "billing", "finops"],
+          "labels": [
+            "aws",
+            "billing",
+            "finops"
+          ],
           "description": "Analyze AWS spend, manage budgets, spot waste, and right-size resources."
         },
         "aws-sdk-js-v3-usage": {
           "tag": "SDK",
           "category": "Engineering & Architecture",
-          "labels": ["aws", "typescript", "sdk"],
+          "labels": [
+            "aws",
+            "typescript",
+            "sdk"
+          ],
           "description": "Idiomatic AWS SDK for JavaScript v3 (@aws-sdk/*) patterns for TypeScript and Node.js."
         },
         "aws-sdk-python-usage": {
           "tag": "SDK",
           "category": "Engineering & Architecture",
-          "labels": ["aws", "python", "boto3"],
+          "labels": [
+            "aws",
+            "python",
+            "boto3"
+          ],
           "description": "Idiomatic boto3 and botocore patterns for Python services calling AWS APIs."
         }
-      }
+      },
+      "installTarget": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core"
     },
     {
       "id": "cloudflare",
@@ -574,81 +748,108 @@
       "official": true,
       "tag": "Cloud",
       "category": "Cloud & Data",
-      "labels": ["cloudflare", "workers", "edge"],
-      "description": "Official Cloudflare skills for Workers, Pages, Wrangler and cf CLI, Next.js and framework deployments, Durable Objects, Agents SDK, and Turnstile.",
-      "sync": "vendor",
-      "include": [
+      "labels": [
         "cloudflare",
-        "cf-cli",
-        "wrangler",
-        "workers-best-practices",
-        "workers-development",
-        "workers-profiling",
-        "nextjs-on-cloudflare",
-        "frameworks-on-cloudflare",
-        "durable-objects",
-        "agents-sdk",
-        "turnstile-spin"
+        "workers",
+        "edge"
       ],
+      "description": "Official Cloudflare skills for Workers, Pages, Wrangler and cf CLI, Next.js and framework deployments, Durable Objects, Agents SDK, and Turnstile.",
+      "sync": "index",
+      "include": "*",
       "skills": {
         "cloudflare": {
           "tag": "Cloud",
-          "labels": ["cloudflare", "architecture"],
+          "labels": [
+            "cloudflare",
+            "architecture"
+          ],
           "description": "Choose the right Cloudflare products and troubleshoot 52x, 1xxx, and 403 edge errors."
         },
         "cf-cli": {
           "tag": "CLI",
-          "labels": ["cloudflare", "cli"],
+          "labels": [
+            "cloudflare",
+            "cli"
+          ],
           "description": "Use Cloudflare's official cf CLI 1.0 for init, dev, build, deploy, DNS, D1, KV, R2, and Wrangler migrations."
         },
         "wrangler": {
           "tag": "CLI",
-          "labels": ["cloudflare", "wrangler"],
+          "labels": [
+            "cloudflare",
+            "wrangler"
+          ],
           "description": "Run local dev, previews, deployments, and resource management for Wrangler-configured projects."
         },
         "workers-best-practices": {
           "tag": "Edge",
-          "labels": ["cloudflare", "workers"],
+          "labels": [
+            "cloudflare",
+            "workers"
+          ],
           "description": "Production guardrails for writing, reviewing, and configuring Cloudflare Workers."
         },
         "workers-development": {
           "tag": "Debugging",
           "category": "Verification & Review",
-          "labels": ["cloudflare", "workers", "dev"],
+          "labels": [
+            "cloudflare",
+            "workers",
+            "dev"
+          ],
           "description": "Run, inspect, seed bindings, and debug Workers locally and in production observability."
         },
         "workers-profiling": {
           "tag": "Perf",
           "category": "Engineering & Architecture",
-          "labels": ["cloudflare", "workers", "profiling"],
+          "labels": [
+            "cloudflare",
+            "workers",
+            "profiling"
+          ],
           "description": "Profile CPU usage and memory allocation in deployed Workers and Durable Objects."
         },
         "nextjs-on-cloudflare": {
           "tag": "Web",
           "category": "Engineering & Architecture",
-          "labels": ["cloudflare", "nextjs"],
+          "labels": [
+            "cloudflare",
+            "nextjs"
+          ],
           "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers using vinext or OpenNext."
         },
         "frameworks-on-cloudflare": {
           "tag": "Web",
           "category": "Engineering & Architecture",
-          "labels": ["cloudflare", "frameworks"],
+          "labels": [
+            "cloudflare",
+            "frameworks"
+          ],
           "description": "Deploy Astro, SvelteKit, React Router, TanStack Start, Hono, and React SPAs onto Cloudflare Workers."
         },
         "durable-objects": {
           "tag": "State",
-          "labels": ["cloudflare", "durable-objects"],
+          "labels": [
+            "cloudflare",
+            "durable-objects"
+          ],
           "description": "Build and review stateful coordination and persistent storage with Cloudflare Durable Objects."
         },
         "agents-sdk": {
           "tag": "AI",
-          "labels": ["cloudflare", "agents"],
+          "labels": [
+            "cloudflare",
+            "agents"
+          ],
           "description": "Build, debug, and review stateful AI agents using the Cloudflare Agents SDK."
         },
         "turnstile-spin": {
           "tag": "Security",
           "category": "Verification & Review",
-          "labels": ["cloudflare", "turnstile"],
+          "labels": [
+            "cloudflare",
+            "turnstile"
+          ],
           "description": "Wire up Cloudflare Turnstile bot protection across frontend forms and server-side siteverify."
         }
       }
@@ -664,19 +865,30 @@
       "official": true,
       "tag": "Data",
       "category": "Cloud & Data",
-      "labels": ["daily-driver", "postgres"],
+      "labels": [
+        "daily-driver",
+        "postgres"
+      ],
       "description": "Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance.",
-      "sync": "vendor",
-      "include": ["supabase", "supabase-postgres-best-practices"],
+      "sync": "index",
+      "include": "*",
       "skills": {
         "supabase": {
           "tag": "Data",
-          "labels": ["supabase", "auth", "rls"],
+          "labels": [
+            "supabase",
+            "auth",
+            "rls"
+          ],
           "description": "Work across Supabase Auth, SSR cookies, Edge Functions, Storage, and Realtime safely."
         },
         "supabase-postgres-best-practices": {
           "tag": "Data",
-          "labels": ["daily-driver", "postgres", "sql"],
+          "labels": [
+            "daily-driver",
+            "postgres",
+            "sql"
+          ],
           "description": "Always load before altering tables, writing migrations, indexing, or auditing RLS policies."
         }
       }
@@ -692,14 +904,20 @@
       "official": true,
       "tag": "Infra",
       "category": "Cloud & Data",
-      "labels": ["infra", "deploy"],
+      "labels": [
+        "infra",
+        "deploy"
+      ],
       "description": "Operate Railway services, databases, buckets, domains, and deployments directly from agents.",
-      "sync": "vendor",
-      "include": ["use-railway"],
+      "sync": "index",
+      "include": "*",
       "skills": {
         "use-railway": {
           "tag": "Infra",
-          "labels": ["infra", "railway"],
+          "labels": [
+            "infra",
+            "railway"
+          ],
           "description": "Provision services, configure env vars, debug build failures, and inspect logs on Railway."
         }
       }
@@ -715,52 +933,67 @@
       "official": true,
       "tag": "Knowledge",
       "category": "Knowledge & Discovery",
-      "labels": ["vaults", "cli"],
-      "description": "Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction.",
-      "sync": "vendor",
-      "include": [
-        "obsidian-markdown",
-        "obsidian-bases",
-        "obsidian-cli",
-        "obsidian-headless",
-        "json-canvas",
-        "defuddle",
-        "knap"
+      "labels": [
+        "vaults",
+        "cli"
       ],
+      "description": "Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction.",
+      "sync": "index",
+      "include": "*",
       "skills": {
         "obsidian-markdown": {
           "tag": "Notes",
-          "labels": ["obsidian", "notes"],
+          "labels": [
+            "obsidian",
+            "notes"
+          ],
           "description": "Write and edit Obsidian Flavored Markdown with wikilinks, callouts, and frontmatter."
         },
         "obsidian-bases": {
           "tag": "Data",
-          "labels": ["obsidian", "databases"],
+          "labels": [
+            "obsidian",
+            "databases"
+          ],
           "description": "Build structured .base database views, filters, and formulas inside Obsidian."
         },
         "obsidian-cli": {
           "tag": "CLI",
-          "labels": ["obsidian", "cli"],
+          "labels": [
+            "obsidian",
+            "cli"
+          ],
           "description": "Search, update, and automate my Obsidian vault directly from the command line."
         },
         "obsidian-headless": {
           "tag": "Sync",
-          "labels": ["obsidian", "sync"],
+          "labels": [
+            "obsidian",
+            "sync"
+          ],
           "description": "Run Obsidian Sync and Publish headlessly in CLI or CI workflows."
         },
         "json-canvas": {
           "tag": "Canvas",
-          "labels": ["obsidian", "canvas"],
+          "labels": [
+            "obsidian",
+            "canvas"
+          ],
           "description": "Create and edit spatial .canvas boards for architecture and visual thinking."
         },
         "defuddle": {
           "tag": "Research",
-          "labels": ["extraction", "research"],
+          "labels": [
+            "extraction",
+            "research"
+          ],
           "description": "Extract clean markdown and YouTube transcripts from URLs without scraper bloat."
         },
         "knap": {
           "tag": "Templates",
-          "labels": ["templates"],
+          "labels": [
+            "templates"
+          ],
           "description": "Render structured JSON/CSV or Defuddle output into clean templated markdown notes."
         }
       }
@@ -776,14 +1009,20 @@
       "official": true,
       "tag": "Learning",
       "category": "Knowledge & Discovery",
-      "labels": ["learning"],
+      "labels": [
+        "learning"
+      ],
       "description": "Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading.",
-      "sync": "vendor",
-      "include": ["socratic-tutor"],
+      "sync": "index",
+      "include": "*",
       "skills": {
         "socratic-tutor": {
           "tag": "Learning",
-          "labels": ["learning", "mastery", "teach"],
+          "labels": [
+            "learning",
+            "mastery",
+            "teach"
+          ],
           "description": "Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check."
         }
       }
@@ -799,14 +1038,22 @@
       "official": true,
       "tag": "Data",
       "category": "Knowledge & Discovery",
-      "labels": ["scraping", "enrichment", "cli"],
+      "labels": [
+        "scraping",
+        "enrichment",
+        "cli"
+      ],
       "description": "Unified CLI and tool marketplace for web scraping, data enrichment, social feeds, search, and structured API access.",
-      "sync": "vendor",
-      "include": ["monid"],
+      "sync": "index",
+      "include": "*",
       "skills": {
         "monid": {
           "tag": "Data",
-          "labels": ["scraping", "enrichment", "apis"],
+          "labels": [
+            "scraping",
+            "enrichment",
+            "apis"
+          ],
           "description": "Discover and execute hundreds of scraping, enrichment, search, and API endpoints through a single CLI."
         }
       }
@@ -822,82 +1069,123 @@
       "official": true,
       "tag": "Video",
       "category": "Design & Motion",
-      "labels": ["video", "react", "motion"],
+      "labels": [
+        "video",
+        "react",
+        "motion"
+      ],
       "description": "Official Remotion skill suite for programmatic React videos: scaffolding, animations, captions, maps, elements, Studio editing, and rendering.",
-      "sync": "vendor",
+      "sync": "index",
       "include": "*",
       "skills": {
         "remotion-best-practices": {
           "tag": "Video",
-          "labels": ["video", "router"],
+          "labels": [
+            "video",
+            "router"
+          ],
           "description": "Master router across all official Remotion skills and programmatic React video patterns."
         },
         "remotion-create": {
           "tag": "Video",
-          "labels": ["scaffolding"],
+          "labels": [
+            "scaffolding"
+          ],
           "description": "Scaffold a new Remotion video project and compositions cleanly from scratch."
         },
         "remotion-markup": {
           "tag": "Motion",
-          "labels": ["animation", "effects"],
+          "labels": [
+            "animation",
+            "effects"
+          ],
           "description": "Write idiomatic Remotion React markup for animations, typography, layout, timing, and visual effects."
         },
         "remotion-studio": {
           "tag": "Video",
-          "labels": ["preview"],
+          "labels": [
+            "preview"
+          ],
           "description": "Launch and preview compositions interactively inside Remotion Studio."
         },
         "remotion-render": {
           "tag": "Video",
-          "labels": ["export", "render"],
+          "labels": [
+            "export",
+            "render"
+          ],
           "description": "Export Remotion videos, still frames, or editable OpenTimelineIO timelines via CLI."
         },
         "remotion-multimedia": {
           "tag": "Media",
-          "labels": ["audio", "video"],
+          "labels": [
+            "audio",
+            "video"
+          ],
           "description": "Handle media inspection, decoding, and asset pipelines with Mediabunny."
         },
         "remotion-captions": {
           "tag": "Video",
-          "labels": ["captions", "subtitles"],
+          "labels": [
+            "captions",
+            "subtitles"
+          ],
           "description": "Transcribe speech and display or animate timed captions in Remotion videos."
         },
         "remotion-elements": {
           "tag": "Design",
-          "labels": ["components", "elements"],
+          "labels": [
+            "components",
+            "elements"
+          ],
           "description": "Install reusable Remotion Elements (titles, backgrounds, charts, caption styles) and register libraries."
         },
         "remotion-interactivity": {
           "tag": "Video",
-          "labels": ["studio", "editing"],
+          "labels": [
+            "studio",
+            "editing"
+          ],
           "description": "Structure Remotion markup so layers, timing, and styles stay editable inside Remotion Studio."
         },
         "remotion-maps": {
           "tag": "Motion",
-          "labels": ["maps", "dataviz"],
+          "labels": [
+            "maps",
+            "dataviz"
+          ],
           "description": "Build animated geographic maps, camera routes, and marker paths in Remotion."
         },
         "remotion-docs": {
           "tag": "Docs",
-          "labels": ["docs"],
+          "labels": [
+            "docs"
+          ],
           "description": "Search official Remotion APIs and documentation directly during video builds."
         },
         "remotion-saas": {
           "tag": "Engineering",
           "category": "Engineering & Architecture",
-          "labels": ["saas", "rendering"],
+          "labels": [
+            "saas",
+            "rendering"
+          ],
           "description": "Architect production SaaS apps with server-side or cloud Remotion video rendering."
         },
         "remotion-upgrade": {
           "tag": "Maintenance",
           "category": "Engineering & Architecture",
-          "labels": ["upgrades"],
+          "labels": [
+            "upgrades"
+          ],
           "description": "Safely upgrade Remotion and its related packages across a project."
         },
         "remotion-license": {
           "tag": "Docs",
           "category": "Knowledge & Discovery",
-          "labels": ["licensing"],
+          "labels": [
+            "licensing"
+          ],
           "description": "Navigate Remotion licensing requirements, checkout setup, and team seats."
         }
       }
@@ -913,64 +1201,85 @@
       "official": true,
       "tag": "Video",
       "category": "Design & Motion",
-      "labels": ["video", "html", "motion"],
-      "description": "Official HeyGen HyperFrames suite for deterministic HTML-to-MP4 video production, 450+ visual blocks, Figma-to-video, slideshows, and Remotion porting.",
-      "sync": "vendor",
-      "include": [
-        "hyperframes",
-        "hyperframes-cli",
-        "hyperframes-registry",
-        "media-use",
-        "reverse-any-video",
-        "style-sampling",
-        "figma",
-        "slideshow",
-        "remotion-to-hyperframes"
+      "labels": [
+        "video",
+        "html",
+        "motion"
       ],
+      "description": "Official HeyGen HyperFrames suite for deterministic HTML-to-MP4 video production, 450+ visual blocks, Figma-to-video, slideshows, and Remotion porting.",
+      "sync": "index",
+      "include": "*",
       "skills": {
         "hyperframes": {
           "tag": "Video",
-          "labels": ["html-video", "contract"],
+          "labels": [
+            "html-video",
+            "contract"
+          ],
           "description": "Core HyperFrames render contract and workflow for authoring, animating, and rendering deterministic HTML-to-MP4 videos."
         },
         "hyperframes-cli": {
           "tag": "CLI",
-          "labels": ["cli", "render"],
+          "labels": [
+            "cli",
+            "render"
+          ],
           "description": "Use the HyperFrames CLI to scaffold projects, inspect frames, preview timelines, render, and recover from errors."
         },
         "hyperframes-registry": {
           "tag": "Design",
-          "labels": ["components", "blocks"],
+          "labels": [
+            "components",
+            "blocks"
+          ],
           "description": "Pull from ~450 editable HyperFrames visual blocks (titles, kinetic type, overlays, charts, maps, 3D, camera moves)."
         },
         "media-use": {
           "tag": "Media",
-          "labels": ["audio", "assets"],
+          "labels": [
+            "audio",
+            "assets"
+          ],
           "description": "Source, generate, grade, and mix music, SFX, voiceover, cutouts, and footage for HyperFrames videos."
         },
         "reverse-any-video": {
           "tag": "Video",
-          "labels": ["remake", "analysis"],
+          "labels": [
+            "remake",
+            "analysis"
+          ],
           "description": "Recreate any reference video as an editable HyperFrames project verified frame-by-frame against the original."
         },
         "style-sampling": {
           "tag": "Design",
-          "labels": ["styles", "explainer"],
+          "labels": [
+            "styles",
+            "explainer"
+          ],
           "description": "Produce a new video in a proven visual format (collage, finance, science, or 3D explainer) on any topic."
         },
         "figma": {
           "tag": "Design",
-          "labels": ["figma", "motion"],
+          "labels": [
+            "figma",
+            "motion"
+          ],
           "description": "Turn Figma frames, brand tokens, components, and storyboards into reconstructed HyperFrames motion."
         },
         "slideshow": {
           "tag": "Presentation",
-          "labels": ["decks", "slides"],
+          "labels": [
+            "decks",
+            "slides"
+          ],
           "description": "Build live interactive HyperFrames slide decks with fragment reveals, hotspots, and presenter notes."
         },
         "remotion-to-hyperframes": {
           "tag": "Migration",
-          "labels": ["migration", "remotion"],
+          "labels": [
+            "migration",
+            "remotion"
+          ],
           "description": "Port existing Remotion, Lottie, Three.js, Motion Canvas, or After Effects animations into HyperFrames."
         }
       }
@@ -985,14 +1294,20 @@
       "license": "MIT",
       "tag": "Design",
       "category": "Design & Motion",
-      "labels": ["isometric", "svg"],
+      "labels": [
+        "isometric",
+        "svg"
+      ],
       "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
-      "sync": "vendor",
-      "include": ["hairline-create"],
+      "sync": "index",
+      "include": "*",
       "skills": {
         "hairline-create": {
           "tag": "Design",
-          "labels": ["isometric", "visuals"],
+          "labels": [
+            "isometric",
+            "visuals"
+          ],
           "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement."
         }
       }
@@ -1003,21 +1318,29 @@
       "kind": "skill-repo",
       "repo": "morluto/rea",
       "branch": "main",
-      "subdir": ".agents/skills",
+      "subdir": ".cursor-plugin/skills",
       "license": "MIT",
       "tag": "RE",
       "category": "Engineering & Architecture",
-      "labels": ["reverse-engineering", "decompilation"],
+      "labels": [
+        "reverse-engineering",
+        "decompilation"
+      ],
       "description": "Reverse Engineer Anything — decompile and inspect shipped native, Electron/JS, mobile, firmware, and browser targets from runtime evidence.",
-      "sync": "vendor",
-      "include": ["reverse-engineer-anything"],
+      "sync": "index",
+      "include": "*",
       "skills": {
         "reverse-engineer-anything": {
           "tag": "RE",
-          "labels": ["reverse-engineering", "binaries", "electron"],
+          "labels": [
+            "reverse-engineering",
+            "binaries",
+            "electron"
+          ],
           "description": "Analyze shipped binaries, Electron/JS bundles, firmware, and browser apps via decompilation and passive runtime evidence."
         }
-      }
+      },
+      "installTarget": "https://github.com/morluto/rea/tree/main/.cursor-plugin"
     },
     {
       "id": "rea-video",
@@ -1029,14 +1352,22 @@
       "license": "Apache-2.0",
       "tag": "Video",
       "category": "Design & Motion",
-      "labels": ["video", "reverse-engineering", "remake"],
+      "labels": [
+        "video",
+        "reverse-engineering",
+        "remake"
+      ],
       "description": "Reverse-engineer any video shot by shot — classify filmed, AI-generated, or coded footage, break down overlays and audio, and output VIDEO.md remake plans.",
-      "sync": "vendor",
-      "include": ["rea-video"],
+      "sync": "index",
+      "include": "*",
       "skills": {
         "rea-video": {
           "tag": "Video",
-          "labels": ["video", "breakdown", "remake"],
+          "labels": [
+            "video",
+            "breakdown",
+            "remake"
+          ],
           "description": "Dissect reference videos shot by shot (filmed vs AI vs coded, overlays, SFX/BGM, lighting) and produce structured VIDEO.md remake plans."
         }
       }

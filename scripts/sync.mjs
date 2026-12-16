@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 /**
- * Sync upstream agent skills defined in manifest.json into skills/,
- * preserve cached snapshots if any upstream repo disappears,
- * and generate skills.json (machine-readable index) + README.md (human library).
+ * Index every skill from every upstream repo defined in manifest.json
+ * (without vendoring duplicate files into skills/), preserving each author's
+ * native upstream install command and generating skills.json + README.md.
  *
  * Usage:
- *   node scripts/sync.mjs              # Full upstream sync + regenerate skills.json & README.md
- *   node scripts/sync.mjs --docs-only  # Regenerate skills.json & README.md from local skills/ without network
- *   node scripts/sync.mjs --check      # Validate manifest.json, resource links, and synced skills/
- *   node scripts/sync.mjs --only <id>  # Sync only one source id, then regenerate docs
+ *   node scripts/sync.mjs              # Full upstream index sync + regenerate skills.json & README.md
+ *   node scripts/sync.mjs --docs-only  # Rebuild README.md & metadata overrides from existing skills.json without network
+ *   node scripts/sync.mjs --check      # Validate manifest.json and skills.json integrity
+ *   node scripts/sync.mjs --only <id>  # Re-index only one source id from upstream, keeping others cached
  */
 
 import fs from "node:fs";
@@ -20,10 +20,8 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const MANIFEST_PATH = path.join(ROOT, "manifest.json");
-const SKILLS_DIR = path.join(ROOT, "skills");
 const SKILLS_JSON_PATH = path.join(ROOT, "skills.json");
 const README_PATH = path.join(ROOT, "README.md");
-const MARKETPLACE_PATH = path.join(ROOT, ".claude-plugin", "marketplace.json");
 
 const args = process.argv.slice(2);
 const DOCS_ONLY = args.includes("--docs-only");
@@ -58,8 +56,18 @@ function parseFrontmatter(markdown) {
       }
       i--;
       fields[key] = block.filter(Boolean).join(" ").trim();
+    } else if (rawVal === "") {
+      // Skip nested YAML maps/lists unless needed
+      fields[key] = "";
     } else {
-      fields[key] = rawVal.replace(/^["']|["']$/g, "").trim();
+      let cleaned = rawVal;
+      if (
+        (cleaned.startsWith('"') && cleaned.endsWith('"')) ||
+        (cleaned.startsWith("'") && cleaned.endsWith("'"))
+      ) {
+        cleaned = cleaned.slice(1, -1);
+      }
+      fields[key] = cleaned.replace(/\\"/g, '"').trim();
     }
   }
 
@@ -69,115 +77,68 @@ function parseFrontmatter(markdown) {
   };
 }
 
-function findSkillDirs(baseDir) {
-  const results = new Map();
-  if (!fs.existsSync(baseDir)) return results;
+function walkForSkillDirs(baseDir) {
+  const found = [];
+  if (!fs.existsSync(baseDir)) return found;
 
   function walk(dir) {
     const entries = fs.readdirSync(dir, { withFileTypes: true });
     if (entries.some((e) => e.isFile() && e.name === "SKILL.md")) {
-      const slug = path.basename(dir);
-      if (!results.has(slug)) {
-        results.set(slug, dir);
-      }
+      found.push(dir);
       return;
     }
     for (const entry of entries) {
       if (!entry.isDirectory()) continue;
+      if (entry.name.startsWith(".") && dir === baseDir && !baseDir.includes("/.")) continue;
       if (entry.name === ".git" || entry.name === "node_modules") continue;
       walk(path.join(dir, entry.name));
     }
   }
 
   walk(baseDir);
-  return results;
+  return found.sort();
 }
 
-function copyDirClean(src, dest) {
-  fs.rmSync(dest, { recursive: true, force: true });
-  fs.mkdirSync(dest, { recursive: true });
-  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
-    if (entry.name === ".git" || entry.name === ".DS_Store") continue;
-    const s = path.join(src, entry.name);
-    const d = path.join(dest, entry.name);
-    if (entry.isDirectory()) {
-      copyDirClean(s, d);
-    } else if (entry.isFile()) {
-      fs.copyFileSync(s, d);
-    }
-  }
-}
+function cloneRepoSparse(repo, branch, subdir, tempParent) {
+  const targetDir = path.join(tempParent, repo.replace(/[^\w.-]+/g, "_"));
+  const url = `https://github.com/${repo}.git`;
+  const cloneArgs = ["clone", "--depth", "1", "--filter=blob:none", "--no-checkout", "--branch", branch, url, targetDir];
 
-function runGit(gitArgs, cwd) {
-  return execFileSync("git", gitArgs, {
-    cwd,
-    encoding: "utf8",
-    stdio: ["ignore", "pipe", "pipe"],
-  }).trim();
-}
+  execFileSync("git", cloneArgs, { stdio: "pipe" });
 
-function cloneSourceRepo(source, tempRoot) {
-  const branch = source.branch || "main";
-  const repoUrl = `https://github.com/${source.repo}.git`;
-  const targetDir = path.join(tempRoot, source.id.replace(/[^a-zA-Z0-9_-]/g, "_"));
-
-  if (source.subdir) {
-    runGit(
-      ["clone", "--depth", "1", "--filter=blob:none", "--sparse", "--branch", branch, repoUrl, targetDir],
-      tempRoot
+  if (subdir) {
+    execFileSync("git", ["-C", targetDir, "sparse-checkout", "init", "--no-cone"], { stdio: "pipe" });
+    execFileSync(
+      "git",
+      ["-C", targetDir, "sparse-checkout", "set", `/${subdir}/`, "/*LICENSE*", "/*license*"],
+      { stdio: "pipe" }
     );
-    runGit(["sparse-checkout", "set", "--cone", source.subdir], targetDir);
-  } else {
-    runGit(["clone", "--depth", "1", "--single-branch", "--branch", branch, repoUrl, targetDir], tempRoot);
   }
+  execFileSync("git", ["-C", targetDir, "checkout", branch], { stdio: "pipe" });
 
-  const commitSha = runGit(["rev-parse", "HEAD"], targetDir);
-  const commitDate = runGit(["show", "-s", "--format=%cI", "HEAD"], targetDir);
-  return { dir: targetDir, commitSha, commitDate };
+  const sha = execFileSync("git", ["-C", targetDir, "rev-parse", "HEAD"], { encoding: "utf8" }).trim();
+  const commitDate = execFileSync("git", ["-C", targetDir, "show", "-s", "--format=%cI", "HEAD"], {
+    encoding: "utf8",
+  }).trim();
+
+  return { dir: targetDir, sha, commitDate };
 }
 
-function findLicenseFile(dir) {
-  if (!fs.existsSync(dir)) return null;
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.isFile() && /^license(\..+)?$/i.test(entry.name)) {
-      return path.join(dir, entry.name);
-    }
-  }
-  return null;
+function escapeMd(text) {
+  return String(text || "").replace(/\|/g, "\\|").replace(/\r?\n/g, " ").trim();
 }
 
-function escapeMd(text = "") {
-  return String(text).replace(/\|/g, "\\|").replace(/\r?\n+/g, " ").trim();
+function uniqueStrings(arr) {
+  return [...new Set((arr || []).filter(Boolean))];
 }
 
-function uniqueStrings(arr = []) {
-  return [...new Set(arr.filter(Boolean))];
-}
-
-function validateManifest(manifest) {
-  const errors = [];
-  const sourceIds = new Set();
-  const categories = new Set(manifest.categories || []);
-
-  for (const src of manifest.sources || []) {
-    if (!src.id) errors.push("A source entry is missing an `id`.");
-    if (sourceIds.has(src.id)) errors.push(`Duplicate source id: ${src.id}`);
-    sourceIds.add(src.id);
-
-    if (!categories.has(src.category)) {
-      errors.push(`Source "${src.id}" uses undeclared category "${src.category}".`);
-    }
-    if (src.sync === "vendor" && !src.repo) {
-      errors.push(`Vendored source "${src.id}" is missing \`repo\`.`);
-    }
-    for (const [skillSlug, override] of Object.entries(src.skills || {})) {
-      if (override.category && !categories.has(override.category)) {
-        errors.push(`Skill "${skillSlug}" in "${src.id}" uses undeclared category "${override.category}".`);
-      }
-    }
-  }
-
-  return errors;
+function summarizeUpstream(text, maxLen = 200) {
+  const clean = String(text || "").replace(/\s+/g, " ").trim();
+  if (!clean) return "";
+  if (clean.length <= maxLen) return clean;
+  const firstSentence = clean.match(/^(.{40,}?[.!?])(?:\s|$)/);
+  if (firstSentence && firstSentence[1].length <= maxLen) return firstSentence[1];
+  return `${clean.slice(0, maxLen).replace(/\s+\S*$/, "")}…`;
 }
 
 function main() {
@@ -187,237 +148,141 @@ function main() {
     process.exit(1);
   }
 
-  const manifestErrors = validateManifest(manifest);
-  if (manifestErrors.length) {
-    console.error("Manifest validation errors:");
-    for (const err of manifestErrors) console.error(`  - ${err}`);
-    process.exit(1);
+  const prevIndex = readJson(SKILLS_JSON_PATH, { sources: [], skills: [] });
+  const prevSourceById = new Map((prevIndex.sources || []).map((s) => [s.id, s]));
+  const prevSkillsBySource = new Map();
+  for (const sk of prevIndex.skills || []) {
+    const arr = prevSkillsBySource.get(sk.sourceId) || [];
+    arr.push(sk);
+    prevSkillsBySource.set(sk.sourceId, arr);
   }
 
-  const previousIndex = readJson(SKILLS_JSON_PATH, { sources: [], skills: [] });
-  const prevSourceMap = new Map((previousIndex.sources || []).map((s) => [s.id, s]));
-  const prevSkillMap = new Map((previousIndex.skills || []).map((s) => [s.name, s]));
-
-  fs.mkdirSync(SKILLS_DIR, { recursive: true });
-
-  const tempRoot = !DOCS_ONLY && !CHECK_ONLY ? fs.mkdtempSync(path.join(os.tmpdir(), "tony-skills-sync-")) : null;
-  const outputSkills = [];
-  const outputSources = [];
-  const seenOutputSlugs = new Map();
+  const validCategories = new Set(manifest.categories || []);
   const warnings = [];
+  const outputSources = [];
+  const outputSkills = [];
   const nowIso = new Date().toISOString();
+
+  const tempRoot = !DOCS_ONLY && !CHECK_ONLY ? fs.mkdtempSync(path.join(os.tmpdir(), "tony-skills-index-")) : null;
 
   try {
     for (const source of manifest.sources) {
-      const repoUrl = source.url || (source.repo ? `https://github.com/${source.repo}` : null);
+      if (!validCategories.has(source.category)) {
+        warnings.push(`Source "${source.id}" has unknown category "${source.category}"`);
+      }
+
+      const prevSource = prevSourceById.get(source.id);
       const branch = source.branch || "main";
-      const prevSource = prevSourceMap.get(source.id);
+      const installTarget = source.installTarget || source.repo;
+      const repoUrl = source.url || source.installTarget || (source.repo ? `https://github.com/${source.repo}` : null);
+      const sourceInstallCommand = source.installCommand || `npx skills add ${installTarget}`;
 
-      if (source.sync === "reference") {
-        outputSources.push({
-          id: source.id,
-          name: source.name,
-          kind: source.kind,
-          sync: source.sync,
-          repo: source.repo || null,
-          branch: source.repo ? branch : null,
-          subdir: source.subdir || "",
-          url: repoUrl,
-          installCommand: source.installCommand || null,
-          license: source.license || null,
-          official: !!source.official,
-          tag: source.tag || source.category,
-          category: source.category,
-          labels: uniqueStrings(source.labels || []),
-          description: source.description || "",
-          status: "reference",
-          commitSha: null,
-          lastSynced: nowIso,
-          skillNames: [],
-        });
-        continue;
-      }
-
-      if (source.sync === "local") {
-        const requested = Array.isArray(source.include) ? source.include : [];
-        const skillNames = [];
-        for (const slug of requested) {
-          const destDir = path.join(SKILLS_DIR, slug);
-          const skillMdPath = path.join(destDir, "SKILL.md");
-          if (!fs.existsSync(skillMdPath)) {
-            warnings.push(`[MISSING LOCAL] Expected custom skill at skills/${slug}/SKILL.md`);
-            continue;
-          }
-          if (seenOutputSlugs.has(slug)) {
-            throw new Error(`Skill name collision: "${slug}" declared in both "${seenOutputSlugs.get(slug)}" and "${source.id}".`);
-          }
-          seenOutputSlugs.set(slug, source.id);
-          skillNames.push(slug);
-
-          const fm = parseFrontmatter(fs.readFileSync(skillMdPath, "utf8"));
-          const ov = (source.skills && source.skills[slug]) || {};
-          outputSkills.push({
-            name: slug,
-            frontmatterName: fm.name || slug,
-            sourceId: source.id,
-            sourceName: source.name,
-            kind: source.kind,
-            sync: "local",
-            tag: ov.tag || source.tag || source.category,
-            category: ov.category || source.category,
-            labels: uniqueStrings([...(source.labels || []), ...(ov.labels || [])]),
-            description: ov.description || source.description || "",
-            upstreamDescription: fm.description || "",
-            skillPath: `skills/${slug}/SKILL.md`,
-            repoUrl,
-            upstreamUrl: null,
-            commitSha: null,
-            license: source.license || "MIT",
-            status: "local",
-            lastSynced: nowIso,
-          });
-        }
-        outputSources.push({
-          id: source.id,
-          name: source.name,
-          kind: source.kind,
-          sync: "local",
-          repo: source.repo || null,
-          branch: null,
-          subdir: "",
-          url: repoUrl,
-          installCommand: `npx skills add ${manifest.repo} -s ${skillNames.join(" ")}`,
-          license: source.license || "MIT",
-          category: source.category,
-          labels: uniqueStrings(source.labels || []),
-          description: source.description || "",
-          status: "local",
-          commitSha: null,
-          lastSynced: nowIso,
-          skillNames,
-        });
-        continue;
-      }
-
-      // Vendored upstream source
       const shouldFetch = !DOCS_ONLY && !CHECK_ONLY && (!ONLY_SOURCE || ONLY_SOURCE === source.id);
-      let cloned = null;
-      let upstreamMap = new Map();
       let sourceStatus = prevSource?.status || "synced";
       let commitSha = prevSource?.commitSha || null;
       let commitDate = prevSource?.commitDate || null;
+      let discoveredList = null;
 
-      if (shouldFetch) {
-        process.stdout.write(`Syncing ${source.id} (${source.repo})... `);
+      if (shouldFetch && source.repo) {
+        process.stdout.write(`Indexing ${source.id} (${source.repo})... `);
         try {
-          cloned = cloneSourceRepo(source, tempRoot);
-          commitSha = cloned.commitSha;
+          const cloned = cloneRepoSparse(source.repo, branch, source.subdir || "", tempRoot);
+          commitSha = cloned.sha;
           commitDate = cloned.commitDate;
-          const searchRoot = source.subdir ? path.join(cloned.dir, source.subdir) : cloned.dir;
-          upstreamMap = findSkillDirs(searchRoot);
+          const searchBase = source.subdir ? path.join(cloned.dir, source.subdir) : cloned.dir;
+          const skillDirs = walkForSkillDirs(searchBase);
+
+          discoveredList = [];
+          const seenInSource = new Set();
+          for (const dir of skillDirs) {
+            const skillMdPath = path.join(dir, "SKILL.md");
+            const fm = parseFrontmatter(fs.readFileSync(skillMdPath, "utf8"));
+            const dirSlug = path.basename(dir);
+            const slug = fm.name || dirSlug;
+            if (seenInSource.has(slug)) continue;
+            seenInSource.add(slug);
+
+            const relRepoPath = path.relative(cloned.dir, skillMdPath).split(path.sep).join("/");
+            discoveredList.push({
+              name: slug,
+              frontmatterName: fm.name || dirSlug,
+              upstreamDescription: fm.description || "",
+              upstreamRelPath: relRepoPath,
+              upstreamSkillUrl: `https://github.com/${source.repo}/blob/${branch}/${relRepoPath}`,
+            });
+          }
+
+          discoveredList.sort((a, b) => a.name.localeCompare(b.name));
           sourceStatus = "synced";
-          console.log(`ok (${upstreamMap.size} discovered @ ${commitSha.slice(0, 7)})`);
+          console.log(`ok (${discoveredList.length} skills @ ${commitSha.slice(0, 7)})`);
         } catch (err) {
-          sourceStatus = "cached-upstream-unavailable";
-          warnings.push(`[UPSTREAM UNAVAILABLE] ${source.id} (${source.repo}): ${err.message.split("\n")[0]} — keeping cached snapshots.`);
-          console.log("FAILED (keeping cached snapshots)");
+          sourceStatus = "cached";
+          const msg = err?.stderr?.toString().trim() || err?.message || String(err);
+          warnings.push(`[UPSTREAM UNREACHABLE] ${source.id} (${source.repo}): keeping cached index. (${msg.split("\n")[0]})`);
+          console.log("cached (upstream unreachable)");
         }
       }
 
-      // Resolve selected upstream skill names
-      let selectedUpstreamNames = [];
-      if (source.include === "*") {
-        const excludeSet = new Set(source.exclude || []);
-        if (upstreamMap.size > 0) {
-          selectedUpstreamNames = [...upstreamMap.keys()].filter((k) => !excludeSet.has(k)).sort();
-        } else if (prevSource?.skillNames?.length) {
-          selectedUpstreamNames = prevSource.skillNames.filter((k) => !excludeSet.has(k));
-        }
-      } else if (Array.isArray(source.include)) {
-        const excludeSet = new Set(source.exclude || []);
-        selectedUpstreamNames = source.include.filter((k) => !excludeSet.has(k));
+      // Fall back to previously indexed skills when --docs-only, --check, --only <other>, or upstream failed
+      if (!discoveredList) {
+        const prevList = prevSkillsBySource.get(source.id) || [];
+        discoveredList = prevList.map((sk) => ({
+          name: sk.name,
+          frontmatterName: sk.frontmatterName || sk.name,
+          upstreamDescription: sk.upstreamDescription || "",
+          upstreamRelPath: sk.upstreamRelPath || sk.skillPath || "",
+          upstreamSkillUrl: sk.upstreamSkillUrl || sk.upstreamUrl || repoUrl,
+        }));
       }
 
-      const renameMap = source.rename || {};
+      const excludeSet = new Set(source.exclude || []);
+      let selected = discoveredList.filter((sk) => !excludeSet.has(sk.name));
+      if (Array.isArray(source.include)) {
+        const includeSet = new Set(source.include);
+        selected = selected.filter((sk) => includeSet.has(sk.name));
+      }
+
+      if (CHECK_ONLY && selected.length === 0) {
+        warnings.push(`Source "${source.id}" has 0 indexed skills in skills.json (run \`npm run sync\`).`);
+      }
+
+      const skillIds = [];
       const skillNames = [];
-      const rootLicensePath = cloned ? findLicenseFile(cloned.dir) : null;
-      const subdirLicensePath = cloned && source.subdir ? findLicenseFile(path.join(cloned.dir, path.dirname(source.subdir))) : null;
 
-      for (const upstreamSlug of selectedUpstreamNames) {
-        const outSlug = renameMap[upstreamSlug] || upstreamSlug;
-        if (seenOutputSlugs.has(outSlug)) {
-          throw new Error(`Skill name collision: "${outSlug}" declared in both "${seenOutputSlugs.get(outSlug)}" and "${source.id}". Use \`rename\` in manifest.json.`);
-        }
-        seenOutputSlugs.set(outSlug, source.id);
-
-        const destDir = path.join(SKILLS_DIR, outSlug);
-        const destSkillMd = path.join(destDir, "SKILL.md");
-        const prevSkill = prevSkillMap.get(outSlug);
-
-        let skillStatus = prevSkill?.status || "synced";
-        let upstreamRelPath = prevSkill?.upstreamPath || null;
-
-        if (shouldFetch && cloned) {
-          const foundDir = upstreamMap.get(upstreamSlug);
-          if (foundDir) {
-            copyDirClean(foundDir, destDir);
-            // Copy upstream LICENSE if skill folder does not already carry one
-            if (!findLicenseFile(destDir)) {
-              const lic = subdirLicensePath || rootLicensePath;
-              if (lic) {
-                fs.copyFileSync(lic, path.join(destDir, "LICENSE.upstream"));
-              }
-            }
-            upstreamRelPath = path.relative(cloned.dir, foundDir).split(path.sep).join("/");
-            skillStatus = "synced";
-          } else if (fs.existsSync(destSkillMd)) {
-            skillStatus = "cached-upstream-missing";
-            warnings.push(`[MISSING UPSTREAM SKILL] "${upstreamSlug}" no longer found in ${source.repo} — keeping cached skills/${outSlug}.`);
-          } else {
-            skillStatus = "missing";
-            warnings.push(`[NOT FOUND] "${upstreamSlug}" not found in ${source.repo} and no cached copy exists.`);
-            continue;
-          }
-        } else {
-          if (!fs.existsSync(destSkillMd)) {
-            warnings.push(`[MISSING LOCAL SNAPSHOT] skills/${outSlug}/SKILL.md missing (run \`npm run sync\`).`);
-            continue;
-          }
-          if (shouldFetch && !cloned) {
-            skillStatus = "cached-upstream-unavailable";
-          }
+      for (const sk of selected) {
+        const ov = (source.skills && source.skills[sk.name]) || {};
+        const skillCat = ov.category || source.category;
+        if (!validCategories.has(skillCat)) {
+          warnings.push(`Skill "${source.id}/${sk.name}" has unknown category "${skillCat}"`);
         }
 
-        const fm = parseFrontmatter(fs.readFileSync(destSkillMd, "utf8"));
-        const ov = (source.skills && (source.skills[outSlug] || source.skills[upstreamSlug])) || {};
-        const upstreamUrl = upstreamRelPath
-          ? `https://github.com/${source.repo}/tree/${branch}/${upstreamRelPath}`
-          : source.subdir
-            ? `https://github.com/${source.repo}/tree/${branch}/${source.subdir}`
-            : repoUrl;
+        const compositeId = `${source.id}/${sk.name}`;
+        skillIds.push(compositeId);
+        skillNames.push(sk.name);
 
-        skillNames.push(outSlug);
         outputSkills.push({
-          name: outSlug,
-          upstreamName: upstreamSlug,
-          frontmatterName: fm.name || outSlug,
+          id: compositeId,
+          name: sk.name,
+          frontmatterName: sk.frontmatterName,
           sourceId: source.id,
           sourceName: source.name,
           kind: source.kind,
-          sync: "vendor",
-          tag: ov.tag || source.tag || source.category,
-          category: ov.category || source.category,
+          sync: "index",
+          official: !!source.official,
+          tag: ov.tag || source.tag || skillCat,
+          category: skillCat,
           labels: uniqueStrings([...(source.labels || []), ...(ov.labels || [])]),
-          description: ov.description || "",
-          upstreamDescription: fm.description || "",
-          skillPath: `skills/${outSlug}/SKILL.md`,
-          upstreamPath: upstreamRelPath,
+          description: ov.description || summarizeUpstream(sk.upstreamDescription) || source.description || "",
+          upstreamDescription: sk.upstreamDescription || "",
+          upstreamRelPath: sk.upstreamRelPath,
+          upstreamSkillUrl: sk.upstreamSkillUrl,
           repoUrl,
-          upstreamUrl,
+          installTarget,
+          installCommand: `npx skills add ${installTarget} --skill ${sk.name}`,
           commitSha,
-          license: source.license || null,
-          status: skillStatus,
-          lastSynced: shouldFetch ? nowIso : prevSkill?.lastSynced || nowIso,
+          license: source.license || "MIT",
+          status: sourceStatus,
+          lastSynced: nowIso,
         });
       }
 
@@ -425,46 +290,35 @@ function main() {
         id: source.id,
         name: source.name,
         kind: source.kind,
-        sync: "vendor",
-        repo: source.repo,
-        branch,
-        subdir: source.subdir || "",
-        url: source.subdir
-          ? `https://github.com/${source.repo}/tree/${branch}/${source.subdir}`
-          : repoUrl,
-        repoUrl,
-        installCommand: `npx skills add ${manifest.repo} -s ${skillNames.join(" ")}`,
-        license: source.license || null,
+        sync: "index",
         official: !!source.official,
         tag: source.tag || source.category,
+        repo: source.repo || null,
+        branch,
+        subdir: source.subdir || "",
+        url: repoUrl,
+        repoUrl,
+        installTarget,
+        installCommand: sourceInstallCommand,
+        license: source.license || "MIT",
         category: source.category,
         labels: uniqueStrings(source.labels || []),
         description: source.description || "",
         status: sourceStatus,
         commitSha,
         commitDate,
-        lastSynced: shouldFetch ? nowIso : prevSource?.lastSynced || nowIso,
+        lastSynced: nowIso,
+        skillCount: skillNames.length,
+        skillIds,
         skillNames,
       });
     }
-
-    // Remove orphaned directories in skills/ that are no longer in manifest.json (only during full sync)
-    if (!DOCS_ONLY && !CHECK_ONLY && !ONLY_SOURCE) {
-      for (const entry of fs.readdirSync(SKILLS_DIR, { withFileTypes: true })) {
-        if (!entry.isDirectory()) continue;
-        if (!seenOutputSlugs.has(entry.name)) {
-          fs.rmSync(path.join(SKILLS_DIR, entry.name), { recursive: true, force: true });
-          console.log(`Removed unreferenced skill folder: skills/${entry.name}`);
-        }
-      }
-    }
   } finally {
-    if (tempRoot) {
+    if (tempRoot && fs.existsSync(tempRoot)) {
       fs.rmSync(tempRoot, { recursive: true, force: true });
     }
   }
 
-  // Normalize directories
   const normalizedDirectories = (manifest.directories || []).map((d) => ({
     id: d.id,
     title: d.title,
@@ -493,11 +347,12 @@ function main() {
       console.error("Missing generated skills.json or README.md. Run `npm run sync`.");
       process.exit(1);
     }
-    console.log(`Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries.`);
+    console.log(
+      `Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries.`
+    );
     return;
   }
 
-  // Build stats
   const byCategory = {};
   const byKind = {};
   for (const sk of outputSkills) {
@@ -508,12 +363,12 @@ function main() {
   }
 
   const indexData = {
-    schemaVersion: 2,
+    schemaVersion: 3,
     generatedAt: nowIso,
     owner: manifest.owner,
     repo: manifest.repo,
     repoUrl: `https://github.com/${manifest.repo}`,
-    installCommand: `npx skills add ${manifest.repo}`,
+    installCommand: `npx github:${manifest.repo}`,
     stats: {
       totalSources: outputSources.length,
       totalSkills: outputSkills.length,
@@ -531,47 +386,14 @@ function main() {
 
   fs.writeFileSync(SKILLS_JSON_PATH, `${JSON.stringify(indexData, null, 2)}\n`, "utf8");
   fs.writeFileSync(README_PATH, generateReadme(indexData), "utf8");
-  fs.mkdirSync(path.dirname(MARKETPLACE_PATH), { recursive: true });
-  fs.writeFileSync(MARKETPLACE_PATH, `${JSON.stringify(generateMarketplace(indexData), null, 2)}\n`, "utf8");
 
-  console.log(`\nGenerated skills.json, README.md, and .claude-plugin/marketplace.json (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`);
+  console.log(
+    `\nGenerated skills.json and README.md (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
+  );
   if (warnings.length) {
     console.warn("\nWarnings:");
     for (const w of warnings) console.warn(`  - ${w}`);
   }
-}
-
-function slugifyPluginName(name) {
-  return String(name || "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
-
-function generateMarketplace(data) {
-  // Multi-skill packs become named groups in `npx skills add`; single-skill sources
-  // are intentionally omitted so the CLI groups them automatically under "Other".
-  const plugins = data.sources
-    .filter((src) => Array.isArray(src.skillNames) && src.skillNames.length > 1)
-    .map((src) => ({
-      name: slugifyPluginName(src.name || src.id),
-      description: src.description || "",
-      source: "./",
-      strict: false,
-      skills: src.skillNames.map((slug) => `./skills/${slug}`),
-    }));
-
-  return {
-    name: `${data.owner}-skills`,
-    owner: {
-      name: "Tony Ethera",
-      url: "https://tony.ethera.studio",
-    },
-    metadata: {
-      description: "Curated agent skills library by Tony Ethera",
-    },
-    plugins,
-  };
 }
 
 function generateReadme(data) {
@@ -579,73 +401,47 @@ function generateReadme(data) {
   lines.push("# Tony Ethera — Agent Skills Library");
   lines.push("");
   lines.push(
-    "> Running collection of the agent skills, plugins, repos, and directories I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/)."
+    "> Running collection of the agent skills, plugins, directories, and UI libraries I use across design engineering, architecture, and shipping software — live at [tony.ethera.studio/#stack](https://tony.ethera.studio/#stack)."
   );
   lines.push("");
   lines.push(
-    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} installable skills** · **${data.stats.totalDirectories} ${data.stats.totalDirectories === 1 ? "directory" : "directories"}** · Machine-readable index: [\`skills.json\`](./skills.json)`
+    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} skills** · **${data.stats.totalDirectories} directories** · **${data.stats.totalUiLibraries} UI libraries** · Machine-readable index: [\`skills.json\`](./skills.json)`
   );
   lines.push("");
   lines.push("## Quick Install");
   lines.push("");
   lines.push("```bash");
-  lines.push("# Interactive Spacebar picker — choose only the skills this project needs");
-  lines.push(`npx skills add ${data.repo}`);
+  lines.push("# Interactive picker — Tab to expand authors, Space to toggle a pack or individual skills");
+  lines.push("# Runs each selected author's upstream install command directly");
+  lines.push(`npx github:${data.repo}`);
   lines.push("");
-  lines.push("# List available skills without installing");
-  lines.push(`npx skills add ${data.repo} -l`);
+  lines.push("# Preview commands without installing");
+  lines.push(`npx github:${data.repo} --dry-run`);
   lines.push("");
-  lines.push("# Install specific skills globally for an agent");
-  lines.push(`npx skills add ${data.repo} -s grill-me emil-design-eng supabase-postgres-best-practices -g -y`);
-  lines.push("");
-  lines.push("# Bootstrap the entire library onto a fresh machine");
-  lines.push(`npx skills add ${data.repo} --all`);
+  lines.push("# List all indexed sources and skills");
+  lines.push(`npx github:${data.repo} --list`);
   lines.push("```");
   lines.push("");
-  lines.push("> **Why vendored snapshots?** Every upstream skill in `skills/` is synced from its original open-source repo with full author attribution and license preserved. If an upstream repo is ever deleted or moved, `npm run sync` keeps the last working snapshot intact.");
+  lines.push(
+    "> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running `npx github:tonyethera/skills` lets you pick authors or individual skills, then executes each author's own `npx skills add <upstream>` command so lockfiles, plugins, and updates stay native."
+  );
   lines.push("");
 
-  // Section 1: Sources (Repos, Plugins, Standalone Skills)
-  lines.push("## Sources (Repos, Plugins & Packs)");
+  // Section 1: Sources
+  lines.push("## Sources");
   lines.push("");
   lines.push("| Title | Category | Description |");
   lines.push("| --- | --- | --- |");
 
   for (const src of data.sources) {
-    const nameCell = src.repoUrl || src.url ? `[**${escapeMd(src.name)}**](${src.repoUrl || src.url})` : `**${escapeMd(src.name)}**`;
+    const nameCell = src.repoUrl ? `[**${escapeMd(src.name)}**](${src.repoUrl})` : `**${escapeMd(src.name)}**`;
     const catCell = escapeMd(src.category);
     const descCell = escapeMd(src.description || "—");
     lines.push(`| ${nameCell} | ${catCell} | ${descCell} |`);
   }
   lines.push("");
 
-  // Section 2: Individual Skills grouped by Category
-  lines.push("## Skills by Category");
-  lines.push("");
-  lines.push("_The **Description** column reflects what I personally use each skill for (distinct from the upstream `SKILL.md` description, which is also preserved in [`skills.json`](./skills.json))._");
-  lines.push("");
-
-  for (const cat of data.categories) {
-    const catSkills = data.skills.filter((s) => s.category === cat);
-    if (!catSkills.length) continue;
-
-    lines.push(`### ${cat} (${catSkills.length})`);
-    lines.push("");
-    lines.push("| Skill | Pack | Description |");
-    lines.push("| --- | --- | --- |");
-
-    for (const sk of catSkills) {
-      const skillLink = `[**\`${sk.name}\`**](./${sk.skillPath})`;
-      const packLink = sk.upstreamUrl
-        ? `[${escapeMd(sk.sourceName)}](${sk.upstreamUrl})`
-        : escapeMd(sk.sourceName);
-      const descCell = escapeMd(sk.description || sk.upstreamDescription || "—");
-      lines.push(`| ${skillLink} | ${packLink} | ${descCell} |`);
-    }
-    lines.push("");
-  }
-
-  // Section 3: Directories
+  // Section 2: Directories
   lines.push("## Directories");
   lines.push("");
   lines.push("| Directory | Description |");
@@ -658,7 +454,7 @@ function generateReadme(data) {
   }
   lines.push("");
 
-  // Section 4: UI Libraries
+  // Section 3: UI Libraries
   if (data.uiLibraries && data.uiLibraries.length) {
     lines.push("## UI Libraries");
     lines.push("");
@@ -676,15 +472,13 @@ function generateReadme(data) {
   // Section 4: Maintenance
   lines.push("## Maintaining This Library");
   lines.push("");
-  lines.push("Edit [`manifest.json`](./manifest.json) to add repos/plugins, customize your personal `description` or `labels`, or add to `directories`, then run:");
+  lines.push("Edit [`manifest.json`](./manifest.json) to add or remove repos, descriptions, directories, or UI libraries, then run:");
   lines.push("");
   lines.push("```bash");
-  lines.push("npm run sync    # Pull latest upstream skills, keep backups if any vanish, rebuild docs");
-  lines.push("npm run build   # Fast local rebuild of skills.json & README.md after editing manifest.json");
-  lines.push("npm run check   # Validate manifest categories and synced SKILL.md files");
+  lines.push("npm run sync    # Index every skill from every upstream repo and rebuild skills.json & README.md");
+  lines.push("npm run build   # Fast local rebuild of skills.json & README.md after editing descriptions");
+  lines.push("npm run check   # Validate manifest.json and skills.json");
   lines.push("```");
-  lines.push("");
-  lines.push("To add your own custom skill, create `skills/<my-skill>/SKILL.md` and register a source with `\"sync\": \"local\"` in `manifest.json`.");
   lines.push("");
 
   return lines.join("\n");
