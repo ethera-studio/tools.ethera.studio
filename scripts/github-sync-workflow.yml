@@ -1,0 +1,41 @@
+name: Sync Upstream Skills
+
+on:
+  schedule:
+    # Weekly on Mondays at 08:00 UTC
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync upstream skills and regenerate docs
+        run: npm run sync
+
+      - name: Validate manifest and generated artifacts
+        run: npm run check
+
+      - name: Create Pull Request if skills changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(skills): sync upstream skills and regenerate index"
+          branch: chore/sync-upstream-skills
+          title: "chore(skills): sync upstream skills"
+          body: |
+            Automated weekly sync of upstream skills from `manifest.json`.
+            - Updated vendored snapshots under `skills/` (any unavailable upstreams keep their last working snapshot).
+            - Regenerated `skills.json` and `README.md`.
+          delete-branch: true

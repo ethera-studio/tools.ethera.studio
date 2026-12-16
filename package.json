@@ -1,0 +1,15 @@
+{
+  "name": "@tonyethera/skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tony Ethera's curated agent skills, plugins, and workflow library — installable via npx skills add tonyethera/skills.",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "build": "node scripts/sync.mjs --docs-only",
+    "check": "node scripts/sync.mjs --check"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

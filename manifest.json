@@ -1,0 +1,655 @@
+{
+  "$schema": "./schema/manifest.schema.json",
+  "owner": "tonyethera",
+  "repo": "tonyethera/skills",
+  "categories": [
+    "SDLC & Planning",
+    "Design & Motion",
+    "Engineering & Architecture",
+    "Verification & Review",
+    "Cloud & Data",
+    "Knowledge & Discovery"
+  ],
+  "sources": [
+    {
+      "id": "mattpocock",
+      "name": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "repo": "mattpocock/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "category": "SDLC & Planning",
+      "labels": ["big-three", "daily-driver", "upfront-alignment"],
+      "description": "Small, composable skills for getting aligned on what we are building before writing code. My go-to when a problem is fuzzy or on long-lived codebases where domain design matters.",
+      "sync": "vendor",
+      "include": [
+        "grill-me",
+        "domain-modeling",
+        "codebase-design",
+        "tdd",
+        "diagnosing-bugs",
+        "code-review",
+        "to-spec",
+        "to-tickets",
+        "implement-spec",
+        "prototype",
+        "research",
+        "pr",
+        "writing-for-agents"
+      ],
+      "skills": {
+        "grill-me": {
+          "labels": ["daily-driver", "discovery"],
+          "description": "Have the agent interrogate my plan and surface hidden decisions before touching code."
+        },
+        "domain-modeling": {
+          "category": "Engineering & Architecture",
+          "labels": ["architecture", "glossary"],
+          "description": "Sharpen shared terminology, GLOSSARY.md, and ADRs so the codebase and agents speak one language."
+        },
+        "codebase-design": {
+          "category": "Engineering & Architecture",
+          "labels": ["architecture", "deep-modules"],
+          "description": "Design deep modules and clean seams before abstracting or refactoring."
+        },
+        "tdd": {
+          "category": "Verification & Review",
+          "labels": ["daily-driver", "testing"],
+          "description": "Red-green-refactor loop for core business logic and deterministic engines."
+        },
+        "diagnosing-bugs": {
+          "category": "Verification & Review",
+          "labels": ["debugging"],
+          "description": "Structured root-cause diagnosis loop for tricky bugs and performance regressions."
+        },
+        "code-review": {
+          "category": "Verification & Review",
+          "labels": ["review"],
+          "description": "Dual-axis branch/PR review checking both repo standards and spec fidelity."
+        },
+        "to-spec": {
+          "labels": ["planning"],
+          "description": "Turn a rough idea or interview into a tight implementation spec."
+        },
+        "to-tickets": {
+          "labels": ["planning"],
+          "description": "Slice a spec into small, independently shippable vertical tickets."
+        },
+        "implement-spec": {
+          "labels": ["execution"],
+          "description": "Execute a written spec systematically against its acceptance criteria."
+        },
+        "prototype": {
+          "category": "Design & Motion",
+          "labels": ["prototyping"],
+          "description": "Spin up a fast throwaway prototype to sanity-check UI feel or state logic."
+        },
+        "research": {
+          "category": "Knowledge & Discovery",
+          "labels": ["research"],
+          "description": "Investigate APIs and primary docs thoroughly and capture findings in markdown."
+        },
+        "pr": {
+          "category": "Engineering & Architecture",
+          "labels": ["git"],
+          "description": "Write clear, scannable pull request descriptions."
+        },
+        "writing-for-agents": {
+          "category": "Knowledge & Discovery",
+          "labels": ["meta", "skills"],
+          "description": "Author and tighten my own SKILL.md, AGENTS.md, and CLAUDE.md instructions."
+        }
+      }
+    },
+    {
+      "id": "addyosmani",
+      "name": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "repo": "addyosmani/agent-skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "category": "SDLC & Planning",
+      "labels": ["big-three", "sdlc", "production"],
+      "description": "Full 6-stage SDLC (Define, Plan, Build, Verify, Review, Ship) with anti-rationalization tables and reviewer personas. Reach for this on production builds, team shipping, security hardening, and web perf.",
+      "sync": "vendor",
+      "include": [
+        "spec-driven-development",
+        "planning-and-task-breakdown",
+        "incremental-implementation",
+        "constraint-driven-development",
+        "doubt-driven-development",
+        "performance-optimization",
+        "code-simplification",
+        "security-and-hardening",
+        "shipping-and-launch"
+      ],
+      "skills": {
+        "spec-driven-development": {
+          "labels": ["sdlc", "prd"],
+          "description": "Draft a structured PRD covering objectives, boundaries, code style, and testing before building."
+        },
+        "planning-and-task-breakdown": {
+          "labels": ["sdlc", "planning"],
+          "description": "Break a PRD into atomic, verifiable tasks with clear acceptance criteria."
+        },
+        "incremental-implementation": {
+          "labels": ["sdlc", "execution"],
+          "description": "Ship one thin vertical slice at a time with test-verify-commit discipline."
+        },
+        "constraint-driven-development": {
+          "labels": ["sdlc", "quality-bar"],
+          "description": "Interview and lock in explicit quality constraints into constraints.md up front."
+        },
+        "doubt-driven-development": {
+          "category": "Verification & Review",
+          "labels": ["adversarial-review", "production"],
+          "description": "Adversarial fresh-context review (claim -> extract -> doubt -> reconcile) on high-stakes decisions."
+        },
+        "performance-optimization": {
+          "category": "Engineering & Architecture",
+          "labels": ["web-perf", "core-web-vitals"],
+          "description": "Audit and optimize frontend load speed, rendering performance, and Core Web Vitals."
+        },
+        "code-simplification": {
+          "category": "Engineering & Architecture",
+          "labels": ["refactoring"],
+          "description": "Simplify complex working code using Chesterton's fence discipline before deleting anything."
+        },
+        "security-and-hardening": {
+          "category": "Verification & Review",
+          "labels": ["security", "production"],
+          "description": "Run a pre-launch security hardening pass on auth, inputs, and irreversible paths."
+        },
+        "shipping-and-launch": {
+          "labels": ["sdlc", "release"],
+          "description": "Final pre-release checklist covering rollout, observability, and launch readiness."
+        }
+      }
+    },
+    {
+      "id": "pstack",
+      "name": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "repo": "cursor/plugins",
+      "branch": "main",
+      "subdir": "pstack/skills",
+      "license": "MIT",
+      "category": "Verification & Review",
+      "labels": ["big-three", "verification", "cursor"],
+      "description": "Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works.",
+      "sync": "vendor",
+      "include": [
+        "architect",
+        "blast-radius",
+        "interrogate",
+        "statechart",
+        "sharpen",
+        "unslop",
+        "swarm",
+        "arena",
+        "principle-prove-it-works",
+        "principle-fix-root-causes"
+      ],
+      "skills": {
+        "architect": {
+          "category": "Engineering & Architecture",
+          "labels": ["architecture"],
+          "description": "Think deeply through system boundaries and trade-offs before large structural changes."
+        },
+        "blast-radius": {
+          "labels": ["migrations", "risk"],
+          "description": "Map every caller, dependency, and risk zone before touching shared infrastructure or migrations."
+        },
+        "interrogate": {
+          "labels": ["adversarial-review", "multi-model"],
+          "description": "Adversarial multi-model stress test on a change or design where only findings proven by a real run survive."
+        },
+        "statechart": {
+          "category": "Engineering & Architecture",
+          "labels": ["formal-verification", "tla-plus"],
+          "description": "Check a TLA+ model or Lean 4 proof and render state transitions and counterexamples as Mermaid diagrams."
+        },
+        "sharpen": {
+          "category": "SDLC & Planning",
+          "labels": ["prompting", "craft"],
+          "description": "Make a task deeper rather than bigger by rewriting the prompt from a top-practitioner angle."
+        },
+        "unslop": {
+          "labels": ["daily-driver", "writing"],
+          "description": "Cut AI tells and sterile phrasing from commit messages, PR descriptions, docs, and human-facing copy."
+        },
+        "swarm": {
+          "labels": ["multi-agent"],
+          "description": "Coordinate parallel agents on complex multi-part investigations or builds."
+        },
+        "arena": {
+          "labels": ["multi-model", "review"],
+          "description": "Run multi-axis / multi-model competitive reviews when stakes are high."
+        },
+        "principle-prove-it-works": {
+          "labels": ["verification", "evidence"],
+          "description": "Require real runtime evidence against the running app rather than trusting green unit tests alone."
+        },
+        "principle-fix-root-causes": {
+          "labels": ["debugging"],
+          "description": "Enforce fixing underlying failure mechanisms instead of patching symptoms."
+        }
+      }
+    },
+    {
+      "id": "emilkowalski",
+      "name": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "repo": "emilkowalski/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "category": "Design & Motion",
+      "labels": ["daily-driver", "design-eng", "motion"],
+      "description": "Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy.",
+      "sync": "vendor",
+      "include": [
+        "emil-design-eng",
+        "animate",
+        "animate-expo",
+        "animation-performance",
+        "choreograph",
+        "gestures",
+        "apple-design",
+        "mobile-native",
+        "break-ui",
+        "pick-ui-library"
+      ],
+      "skills": {
+        "emil-design-eng": {
+          "labels": ["daily-driver", "ui"],
+          "description": "My baseline design-engineering taste and polish checklist for interactive interfaces."
+        },
+        "animate": {
+          "labels": ["motion", "web"],
+          "description": "Craft purposeful, responsive web animations with natural easing and timing."
+        },
+        "animate-expo": {
+          "labels": ["motion", "mobile", "expo"],
+          "description": "Build fluid 60fps animations in React Native / Expo apps."
+        },
+        "animation-performance": {
+          "labels": ["motion", "perf"],
+          "description": "Keep transitions compositor-friendly and jank-free across desktop and mobile."
+        },
+        "choreograph": {
+          "labels": ["motion"],
+          "description": "Sequence multi-element motion transitions so screens feel cohesive rather than noisy."
+        },
+        "gestures": {
+          "labels": ["mobile", "interaction"],
+          "description": "Tune drag, swipe, and spring gesture physics for native-feeling touch interfaces."
+        },
+        "apple-design": {
+          "labels": ["ios", "craft"],
+          "description": "Apply Apple HIG tactile conventions, spacing, and native visual hierarchy."
+        },
+        "mobile-native": {
+          "labels": ["mobile", "ios"],
+          "description": "Make mobile web and native apps feel genuinely native instead of shrunk desktop sites."
+        },
+        "break-ui": {
+          "category": "Verification & Review",
+          "labels": ["ui-qa"],
+          "description": "Stress-test UI edge cases: long strings, empty states, overflow, and rapid interaction."
+        },
+        "pick-ui-library": {
+          "labels": ["ui", "architecture"],
+          "description": "Choose the right accessible primitive and component library for a given product."
+        }
+      }
+    },
+    {
+      "id": "hairline",
+      "name": "Hairline",
+      "kind": "skill-repo",
+      "repo": "lucasmarkes/hairline",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "category": "Design & Motion",
+      "labels": ["isometric", "interactive-svg"],
+      "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
+      "sync": "vendor",
+      "include": ["hairline-create"],
+      "skills": {
+        "hairline-create": {
+          "labels": ["isometric", "visuals"],
+          "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement."
+        }
+      }
+    },
+    {
+      "id": "ui-skills",
+      "name": "UI Skills",
+      "kind": "cli",
+      "repo": "ibelick/ui-skills",
+      "url": "https://www.ui-skills.com",
+      "installCommand": "npx ui-skills",
+      "license": "MIT",
+      "category": "Design & Motion",
+      "labels": ["ui", "constraints", "tailwind"],
+      "description": "Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion.",
+      "sync": "reference"
+    },
+    {
+      "id": "rstack",
+      "name": "rstack (Michael Shimeles)",
+      "kind": "skill-repo",
+      "repo": "michaelshimeles/rstack",
+      "branch": "main",
+      "subdir": "",
+      "license": "MIT",
+      "category": "Verification & Review",
+      "labels": ["testing", "visual-diff"],
+      "description": "Pragmatic engineering loop skills focused on evidence-driven verification, before/after visual proof, and clean feature structure.",
+      "sync": "vendor",
+      "include": [
+        "before-and-after",
+        "code-structure",
+        "evidence-driven-testing",
+        "greploop",
+        "new-feature"
+      ],
+      "skills": {
+        "before-and-after": {
+          "labels": ["visual-qa"],
+          "description": "Capture verifiable before/after screenshots and evidence when shipping UI changes."
+        },
+        "code-structure": {
+          "category": "Engineering & Architecture",
+          "labels": ["architecture", "services"],
+          "description": "Separate thin orchestrating actions from shared domain services instead of duplicating operational logic."
+        },
+        "evidence-driven-testing": {
+          "labels": ["testing", "evidence"],
+          "description": "Prove behavior with concrete test and runtime evidence instead of hand-waving."
+        },
+        "greploop": {
+          "labels": ["pr-review", "greptile"],
+          "description": "Run bounded Greptile PR review-and-fix cycles until every valid review comment is resolved."
+        },
+        "new-feature": {
+          "category": "Engineering & Architecture",
+          "labels": ["git", "worktrees"],
+          "description": "Isolate every feature or fix in its own clean Git worktree and branch off latest origin/main."
+        }
+      }
+    },
+    {
+      "id": "c4-architecture",
+      "name": "C4 Architecture",
+      "kind": "skill",
+      "repo": "softaworks/agent-toolkit",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "category": "Engineering & Architecture",
+      "labels": ["diagrams", "architecture"],
+      "description": "Generate clear C4 Context, Container, Component, and Deployment Mermaid diagrams for multi-tenant systems.",
+      "sync": "vendor",
+      "include": ["c4-architecture"],
+      "skills": {
+        "c4-architecture": {
+          "labels": ["diagrams", "mermaid"],
+          "description": "Document system context, containers, and AWS/cloud boundaries cleanly using C4 Mermaid diagrams."
+        }
+      }
+    },
+    {
+      "id": "adr",
+      "name": "Architecture Decision Records",
+      "kind": "skill",
+      "repo": "wshobson/agents",
+      "branch": "main",
+      "subdir": "plugins/documentation-generation/skills",
+      "license": "MIT",
+      "category": "Engineering & Architecture",
+      "labels": ["docs", "decisions"],
+      "description": "Record high-impact technical decisions and trade-offs as clean ADRs so future me and agents know why the fence is there.",
+      "sync": "vendor",
+      "include": ["architecture-decision-records"],
+      "skills": {
+        "architecture-decision-records": {
+          "labels": ["docs", "adrs"],
+          "description": "Write concise Architecture Decision Records capturing context, alternatives, and consequences."
+        }
+      }
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase Agent Skills",
+      "kind": "skill-repo",
+      "repo": "supabase/agent-skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "category": "Cloud & Data",
+      "labels": ["daily-driver", "postgres", "rls"],
+      "description": "Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance.",
+      "sync": "vendor",
+      "include": ["supabase", "supabase-postgres-best-practices"],
+      "skills": {
+        "supabase": {
+          "labels": ["supabase", "auth", "rls"],
+          "description": "Work across Supabase Auth, SSR cookies, Edge Functions, Storage, and Realtime safely."
+        },
+        "supabase-postgres-best-practices": {
+          "labels": ["daily-driver", "postgres", "sql"],
+          "description": "Always load before altering tables, writing migrations, indexing, or auditing RLS policies."
+        }
+      }
+    },
+    {
+      "id": "railway",
+      "name": "Railway Skills",
+      "kind": "plugin",
+      "repo": "railwayapp/railway-skills",
+      "branch": "main",
+      "subdir": "plugins/railway/skills",
+      "license": "MIT",
+      "category": "Cloud & Data",
+      "labels": ["infra", "deployment"],
+      "description": "Operate Railway services, databases, buckets, domains, and deployments directly from agents.",
+      "sync": "vendor",
+      "include": ["use-railway"],
+      "skills": {
+        "use-railway": {
+          "labels": ["infra", "railway"],
+          "description": "Provision services, configure env vars, debug build failures, and inspect logs on Railway."
+        }
+      }
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Webapp Testing (Anthropic)",
+      "kind": "skill",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "Apache-2.0",
+      "category": "Verification & Review",
+      "labels": ["playwright", "browser-qa"],
+      "description": "Playwright browser verification toolkit for testing real rendered UI, console logs, and screenshots locally.",
+      "sync": "vendor",
+      "include": ["webapp-testing"],
+      "skills": {
+        "webapp-testing": {
+          "labels": ["playwright", "e2e"],
+          "description": "Drive local web apps with Playwright to verify real UI behavior and capture visual screenshots."
+        }
+      }
+    },
+    {
+      "id": "vitest",
+      "name": "Vitest Best Practices",
+      "kind": "skill",
+      "repo": "gohypergiant/agent-skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "Apache-2.0",
+      "category": "Verification & Review",
+      "labels": ["testing", "typescript"],
+      "description": "Clean Vitest patterns for AAA structure, async assertions, test doubles, and fast suites.",
+      "sync": "vendor",
+      "include": ["vitest-best-practices"],
+      "skills": {
+        "vitest-best-practices": {
+          "labels": ["vitest", "unit-tests"],
+          "description": "Keep TypeScript unit and integration test suites fast, readable, and deterministic."
+        }
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian Skills",
+      "kind": "plugin",
+      "repo": "obsidianmd/obsidian-skills",
+      "branch": "main",
+      "subdir": "plugins/obsidian/skills",
+      "license": "MIT",
+      "category": "Knowledge & Discovery",
+      "labels": ["obsidian", "pkm", "markdown"],
+      "description": "Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction.",
+      "sync": "vendor",
+      "include": [
+        "obsidian-markdown",
+        "obsidian-bases",
+        "obsidian-cli",
+        "obsidian-headless",
+        "json-canvas",
+        "defuddle",
+        "knap"
+      ],
+      "skills": {
+        "obsidian-markdown": {
+          "labels": ["obsidian", "notes"],
+          "description": "Write and edit Obsidian Flavored Markdown with wikilinks, callouts, and frontmatter."
+        },
+        "obsidian-bases": {
+          "labels": ["obsidian", "databases"],
+          "description": "Build structured .base database views, filters, and formulas inside Obsidian."
+        },
+        "obsidian-cli": {
+          "labels": ["obsidian", "cli"],
+          "description": "Search, update, and automate my Obsidian vault directly from the command line."
+        },
+        "obsidian-headless": {
+          "labels": ["obsidian", "sync"],
+          "description": "Run Obsidian Sync and Publish headlessly in CLI or CI workflows."
+        },
+        "json-canvas": {
+          "labels": ["obsidian", "canvas"],
+          "description": "Create and edit spatial .canvas boards for architecture and visual thinking."
+        },
+        "defuddle": {
+          "labels": ["extraction", "research"],
+          "description": "Extract clean markdown and YouTube transcripts from URLs without scraper bloat."
+        },
+        "knap": {
+          "labels": ["templates"],
+          "description": "Render structured JSON/CSV or Defuddle output into clean templated markdown notes."
+        }
+      }
+    },
+    {
+      "id": "find-skills",
+      "name": "Find Skills (Vercel Labs)",
+      "kind": "skill",
+      "repo": "vercel-labs/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "category": "Knowledge & Discovery",
+      "labels": ["meta", "discovery"],
+      "description": "Search and vet open-source skills from the skills.sh registry before writing new workflows from scratch.",
+      "sync": "vendor",
+      "include": ["find-skills"],
+      "skills": {
+        "find-skills": {
+          "labels": ["skills.sh", "discovery"],
+          "description": "Discover battle-tested skills by domain and vet install counts/sources before adopting."
+        }
+      }
+    }
+  ],
+  "resources": [
+    {
+      "id": "rob-shocks-pocock-pstack-osmani",
+      "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+      "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+      "author": "Rob Shocks (Switch Dimension)",
+      "linksTo": [
+        "mattpocock",
+        "addyosmani",
+        "pstack",
+        "grill-me",
+        "doubt-driven-development",
+        "performance-optimization",
+        "code-simplification",
+        "arena",
+        "swarm"
+      ],
+      "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project."
+    },
+    {
+      "id": "tip-effort-tiers",
+      "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+      "shortTitle": "3-Tier Effort Rule (Tip)",
+      "type": "tip",
+      "linksTo": [
+        "mattpocock",
+        "addyosmani",
+        "pstack",
+        "grill-me",
+        "tdd",
+        "spec-driven-development",
+        "doubt-driven-development",
+        "security-and-hardening"
+      ],
+      "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening."
+    },
+    {
+      "id": "tip-context-hygiene",
+      "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+      "shortTitle": "Treat Packs as Textbooks (Tip)",
+      "type": "tip",
+      "linksTo": [
+        "addyosmani",
+        "mattpocock",
+        "pstack",
+        "writing-for-agents"
+      ],
+      "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up."
+    },
+    {
+      "id": "skills-sh-directory",
+      "title": "skills.sh — Open Agent Skills Directory & CLI",
+      "shortTitle": "skills.sh Directory",
+      "type": "docs",
+      "url": "https://skills.sh/",
+      "author": "Vercel Labs",
+      "linksTo": ["find-skills"],
+      "tip": "Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity."
+    },
+    {
+      "id": "emil-animations-dev",
+      "title": "Emil Kowalski — Design Engineering & Motion Reference",
+      "shortTitle": "Emil Kowalski Skills Repo",
+      "type": "repo",
+      "url": "https://github.com/emilkowalski/skills",
+      "author": "Emil Kowalski",
+      "linksTo": ["emilkowalski", "emil-design-eng", "animate", "gestures", "mobile-native"],
+      "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces."
+    }
+  ]
+}

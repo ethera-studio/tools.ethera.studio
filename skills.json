@@ -1,0 +1,3388 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-16T12:46:42.711Z",
+  "owner": "tonyethera",
+  "repo": "tonyethera/skills",
+  "repoUrl": "https://github.com/tonyethera/skills",
+  "installCommand": "npx skills add tonyethera/skills",
+  "stats": {
+    "totalSources": 15,
+    "totalSkills": 63,
+    "totalResources": 5,
+    "byCategory": {
+      "SDLC & Planning": 10,
+      "Engineering & Architecture": 11,
+      "Verification & Review": 18,
+      "Design & Motion": 11,
+      "Knowledge & Discovery": 10,
+      "Cloud & Data": 3
+    },
+    "byKind": {
+      "skill-repo": 6,
+      "plugin": 3,
+      "cli": 1,
+      "skill": 5
+    }
+  },
+  "categories": [
+    "SDLC & Planning",
+    "Design & Motion",
+    "Engineering & Architecture",
+    "Verification & Review",
+    "Cloud & Data",
+    "Knowledge & Discovery"
+  ],
+  "sources": [
+    {
+      "id": "mattpocock",
+      "name": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "mattpocock/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/mattpocock/skills/tree/main/skills",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "installCommand": "npx skills add tonyethera/skills -s grill-me domain-modeling codebase-design tdd diagnosing-bugs code-review to-spec to-tickets implement-spec prototype research pr writing-for-agents",
+      "license": "MIT",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment"
+      ],
+      "description": "Small, composable skills for getting aligned on what we are building before writing code. My go-to when a problem is fuzzy or on long-lived codebases where domain design matters.",
+      "status": "synced",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commitDate": "2026-12-16T08:07:20Z",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "grill-me",
+        "domain-modeling",
+        "codebase-design",
+        "tdd",
+        "diagnosing-bugs",
+        "code-review",
+        "to-spec",
+        "to-tickets",
+        "implement-spec",
+        "prototype",
+        "research",
+        "pr",
+        "writing-for-agents"
+      ],
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project."
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening."
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up."
+        }
+      ]
+    },
+    {
+      "id": "addyosmani",
+      "name": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "addyosmani/agent-skills",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/addyosmani/agent-skills/tree/main/skills",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "installCommand": "npx skills add tonyethera/skills -s spec-driven-development planning-and-task-breakdown incremental-implementation constraint-driven-development doubt-driven-development performance-optimization code-simplification security-and-hardening shipping-and-launch",
+      "license": "MIT",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production"
+      ],
+      "description": "Full 6-stage SDLC (Define, Plan, Build, Verify, Review, Ship) with anti-rationalization tables and reviewer personas. Reach for this on production builds, team shipping, security hardening, and web perf.",
+      "status": "synced",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "commitDate": "2026-12-02T21:46:18-08:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "spec-driven-development",
+        "planning-and-task-breakdown",
+        "incremental-implementation",
+        "constraint-driven-development",
+        "doubt-driven-development",
+        "performance-optimization",
+        "code-simplification",
+        "security-and-hardening",
+        "shipping-and-launch"
+      ],
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project."
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening."
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up."
+        }
+      ]
+    },
+    {
+      "id": "pstack",
+      "name": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "repo": "cursor/plugins",
+      "branch": "main",
+      "subdir": "pstack/skills",
+      "url": "https://github.com/cursor/plugins/tree/main/pstack/skills",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "installCommand": "npx skills add tonyethera/skills -s architect blast-radius interrogate statechart sharpen unslop swarm arena principle-prove-it-works principle-fix-root-causes",
+      "license": "MIT",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor"
+      ],
+      "description": "Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works.",
+      "status": "synced",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "commitDate": "2026-12-15T23:33:19-08:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "architect",
+        "blast-radius",
+        "interrogate",
+        "statechart",
+        "sharpen",
+        "unslop",
+        "swarm",
+        "arena",
+        "principle-prove-it-works",
+        "principle-fix-root-causes"
+      ],
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project."
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening."
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up."
+        }
+      ]
+    },
+    {
+      "id": "emilkowalski",
+      "name": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "emilkowalski/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add tonyethera/skills -s emil-design-eng animate animate-expo animation-performance choreograph gestures apple-design mobile-native break-ui pick-ui-library",
+      "license": "MIT",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion"
+      ],
+      "description": "Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy.",
+      "status": "synced",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "commitDate": "2026-12-13T13:40:03+01:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "emil-design-eng",
+        "animate",
+        "animate-expo",
+        "animation-performance",
+        "choreograph",
+        "gestures",
+        "apple-design",
+        "mobile-native",
+        "break-ui",
+        "pick-ui-library"
+      ],
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces."
+        }
+      ]
+    },
+    {
+      "id": "hairline",
+      "name": "Hairline",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "lucasmarkes/hairline",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/lucasmarkes/hairline/tree/main/skills",
+      "repoUrl": "https://github.com/lucasmarkes/hairline",
+      "installCommand": "npx skills add tonyethera/skills -s hairline-create",
+      "license": "MIT",
+      "category": "Design & Motion",
+      "labels": [
+        "isometric",
+        "interactive-svg"
+      ],
+      "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
+      "status": "synced",
+      "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
+      "commitDate": "2026-11-13T17:50:35-03:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "hairline-create"
+      ],
+      "resources": []
+    },
+    {
+      "id": "ui-skills",
+      "name": "UI Skills",
+      "kind": "cli",
+      "sync": "reference",
+      "repo": "ibelick/ui-skills",
+      "branch": "main",
+      "subdir": "",
+      "url": "https://www.ui-skills.com",
+      "installCommand": "npx ui-skills",
+      "license": "MIT",
+      "category": "Design & Motion",
+      "labels": [
+        "ui",
+        "constraints",
+        "tailwind"
+      ],
+      "description": "Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion.",
+      "status": "reference",
+      "commitSha": null,
+      "lastSynced": "2026-12-16T12:46:42.711Z",
+      "skillNames": [],
+      "resources": []
+    },
+    {
+      "id": "rstack",
+      "name": "rstack (Michael Shimeles)",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "michaelshimeles/rstack",
+      "branch": "main",
+      "subdir": "",
+      "url": "https://github.com/michaelshimeles/rstack",
+      "repoUrl": "https://github.com/michaelshimeles/rstack",
+      "installCommand": "npx skills add tonyethera/skills -s before-and-after code-structure evidence-driven-testing greploop new-feature",
+      "license": "MIT",
+      "category": "Verification & Review",
+      "labels": [
+        "testing",
+        "visual-diff"
+      ],
+      "description": "Pragmatic engineering loop skills focused on evidence-driven verification, before/after visual proof, and clean feature structure.",
+      "status": "synced",
+      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
+      "commitDate": "2026-12-07T20:52:22-05:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "before-and-after",
+        "code-structure",
+        "evidence-driven-testing",
+        "greploop",
+        "new-feature"
+      ],
+      "resources": []
+    },
+    {
+      "id": "c4-architecture",
+      "name": "C4 Architecture",
+      "kind": "skill",
+      "sync": "vendor",
+      "repo": "softaworks/agent-toolkit",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/softaworks/agent-toolkit/tree/main/skills",
+      "repoUrl": "https://github.com/softaworks/agent-toolkit",
+      "installCommand": "npx skills add tonyethera/skills -s c4-architecture",
+      "license": "MIT",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "diagrams",
+        "architecture"
+      ],
+      "description": "Generate clear C4 Context, Container, Component, and Deployment Mermaid diagrams for multi-tenant systems.",
+      "status": "synced",
+      "commitSha": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+      "commitDate": "2026-03-05T13:46:24-03:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "c4-architecture"
+      ],
+      "resources": []
+    },
+    {
+      "id": "adr",
+      "name": "Architecture Decision Records",
+      "kind": "skill",
+      "sync": "vendor",
+      "repo": "wshobson/agents",
+      "branch": "main",
+      "subdir": "plugins/documentation-generation/skills",
+      "url": "https://github.com/wshobson/agents/tree/main/plugins/documentation-generation/skills",
+      "repoUrl": "https://github.com/wshobson/agents",
+      "installCommand": "npx skills add tonyethera/skills -s architecture-decision-records",
+      "license": "MIT",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "docs",
+        "decisions"
+      ],
+      "description": "Record high-impact technical decisions and trade-offs as clean ADRs so future me and agents know why the fence is there.",
+      "status": "synced",
+      "commitSha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "commitDate": "2026-12-14T12:34:46-05:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "architecture-decision-records"
+      ],
+      "resources": []
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "repo": "supabase/agent-skills",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/supabase/agent-skills/tree/main/skills",
+      "repoUrl": "https://github.com/supabase/agent-skills",
+      "installCommand": "npx skills add tonyethera/skills -s supabase supabase-postgres-best-practices",
+      "license": "MIT",
+      "category": "Cloud & Data",
+      "labels": [
+        "daily-driver",
+        "postgres",
+        "rls"
+      ],
+      "description": "Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance.",
+      "status": "synced",
+      "commitSha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "commitDate": "2026-10-02T14:34:48+02:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "supabase",
+        "supabase-postgres-best-practices"
+      ],
+      "resources": []
+    },
+    {
+      "id": "railway",
+      "name": "Railway Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "repo": "railwayapp/railway-skills",
+      "branch": "main",
+      "subdir": "plugins/railway/skills",
+      "url": "https://github.com/railwayapp/railway-skills/tree/main/plugins/railway/skills",
+      "repoUrl": "https://github.com/railwayapp/railway-skills",
+      "installCommand": "npx skills add tonyethera/skills -s use-railway",
+      "license": "MIT",
+      "category": "Cloud & Data",
+      "labels": [
+        "infra",
+        "deployment"
+      ],
+      "description": "Operate Railway services, databases, buckets, domains, and deployments directly from agents.",
+      "status": "synced",
+      "commitSha": "38dc49f8f6dbc5c9fe808be05f6e619001ab6dfc",
+      "commitDate": "2026-12-09T11:07:19+02:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "use-railway"
+      ],
+      "resources": []
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Webapp Testing (Anthropic)",
+      "kind": "skill",
+      "sync": "vendor",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/anthropics/skills/tree/main/skills",
+      "repoUrl": "https://github.com/anthropics/skills",
+      "installCommand": "npx skills add tonyethera/skills -s webapp-testing",
+      "license": "Apache-2.0",
+      "category": "Verification & Review",
+      "labels": [
+        "playwright",
+        "browser-qa"
+      ],
+      "description": "Playwright browser verification toolkit for testing real rendered UI, console logs, and screenshots locally.",
+      "status": "synced",
+      "commitSha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commitDate": "2026-12-04T09:28:56-08:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "webapp-testing"
+      ],
+      "resources": []
+    },
+    {
+      "id": "vitest",
+      "name": "Vitest Best Practices",
+      "kind": "skill",
+      "sync": "vendor",
+      "repo": "gohypergiant/agent-skills",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/gohypergiant/agent-skills/tree/main/skills",
+      "repoUrl": "https://github.com/gohypergiant/agent-skills",
+      "installCommand": "npx skills add tonyethera/skills -s vitest-best-practices",
+      "license": "Apache-2.0",
+      "category": "Verification & Review",
+      "labels": [
+        "testing",
+        "typescript"
+      ],
+      "description": "Clean Vitest patterns for AAA structure, async assertions, test doubles, and fast suites.",
+      "status": "synced",
+      "commitSha": "032bbbeadd2f5a42680f08a4d08271cbe7ef40a8",
+      "commitDate": "2026-12-03T11:27:02-05:00",
+      "lastSynced": "2026-12-16T12:45:49.354Z",
+      "skillNames": [
+        "vitest-best-practices"
+      ],
+      "resources": []
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "repo": "obsidianmd/obsidian-skills",
+      "branch": "main",
+      "subdir": "plugins/obsidian/skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills",
+      "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
+      "installCommand": "npx skills add tonyethera/skills -s obsidian-markdown obsidian-bases obsidian-cli obsidian-headless json-canvas defuddle knap",
+      "license": "MIT",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "obsidian",
+        "pkm",
+        "markdown"
+      ],
+      "description": "Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction.",
+      "status": "synced",
+      "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "commitDate": "2026-12-14T09:50:54-08:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "obsidian-markdown",
+        "obsidian-bases",
+        "obsidian-cli",
+        "obsidian-headless",
+        "json-canvas",
+        "defuddle",
+        "knap"
+      ],
+      "resources": []
+    },
+    {
+      "id": "find-skills",
+      "name": "Find Skills (Vercel Labs)",
+      "kind": "skill",
+      "sync": "vendor",
+      "repo": "vercel-labs/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "url": "https://github.com/vercel-labs/skills/tree/main/skills",
+      "repoUrl": "https://github.com/vercel-labs/skills",
+      "installCommand": "npx skills add tonyethera/skills -s find-skills",
+      "license": "MIT",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "meta",
+        "discovery"
+      ],
+      "description": "Search and vet open-source skills from the skills.sh registry before writing new workflows from scratch.",
+      "status": "synced",
+      "commitSha": "aa68c188ed117887708f51c7cc051a837e2f955f",
+      "commitDate": "2026-12-16T13:44:03+09:00",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "skillNames": [
+        "find-skills"
+      ],
+      "resources": [
+        {
+          "id": "skills-sh-directory",
+          "title": "skills.sh — Open Agent Skills Directory & CLI",
+          "shortTitle": "skills.sh Directory",
+          "type": "docs",
+          "url": "https://skills.sh/",
+          "tip": "Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "grill-me",
+      "upstreamName": "grill-me",
+      "frontmatterName": "grill-me",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "discovery"
+      ],
+      "description": "Have the agent interrogate my plan and surface hidden decisions before touching code.",
+      "upstreamDescription": "A relentless interview to sharpen a plan or design.",
+      "skillPath": "skills/grill-me/SKILL.md",
+      "upstreamPath": "skills/productivity/grill-me",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": false
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": false
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "domain-modeling",
+      "upstreamName": "domain-modeling",
+      "frontmatterName": "domain-modeling",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "architecture",
+        "glossary"
+      ],
+      "description": "Sharpen shared terminology, GLOSSARY.md, and ADRs so the codebase and agents speak one language.",
+      "upstreamDescription": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+      "skillPath": "skills/domain-modeling/SKILL.md",
+      "upstreamPath": "skills/engineering/domain-modeling",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "codebase-design",
+      "upstreamName": "codebase-design",
+      "frontmatterName": "codebase-design",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "architecture",
+        "deep-modules"
+      ],
+      "description": "Design deep modules and clean seams before abstracting or refactoring.",
+      "upstreamDescription": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+      "skillPath": "skills/codebase-design/SKILL.md",
+      "upstreamPath": "skills/engineering/codebase-design",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "tdd",
+      "upstreamName": "tdd",
+      "frontmatterName": "tdd",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "testing"
+      ],
+      "description": "Red-green-refactor loop for core business logic and deterministic engines.",
+      "upstreamDescription": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+      "skillPath": "skills/tdd/SKILL.md",
+      "upstreamPath": "skills/engineering/tdd",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": false
+        },
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "diagnosing-bugs",
+      "upstreamName": "diagnosing-bugs",
+      "frontmatterName": "diagnosing-bugs",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "debugging"
+      ],
+      "description": "Structured root-cause diagnosis loop for tricky bugs and performance regressions.",
+      "upstreamDescription": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+      "skillPath": "skills/diagnosing-bugs/SKILL.md",
+      "upstreamPath": "skills/engineering/diagnosing-bugs",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "code-review",
+      "upstreamName": "code-review",
+      "frontmatterName": "code-review",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "review"
+      ],
+      "description": "Dual-axis branch/PR review checking both repo standards and spec fidelity.",
+      "upstreamDescription": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\\"review since X\\\".",
+      "skillPath": "skills/code-review/SKILL.md",
+      "upstreamPath": "skills/engineering/code-review",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "to-spec",
+      "upstreamName": "to-spec",
+      "frontmatterName": "to-spec",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "planning"
+      ],
+      "description": "Turn a rough idea or interview into a tight implementation spec.",
+      "upstreamDescription": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+      "skillPath": "skills/to-spec/SKILL.md",
+      "upstreamPath": "skills/engineering/to-spec",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/to-spec",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "to-tickets",
+      "upstreamName": "to-tickets",
+      "frontmatterName": "to-tickets",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "planning"
+      ],
+      "description": "Slice a spec into small, independently shippable vertical tickets.",
+      "upstreamDescription": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+      "skillPath": "skills/to-tickets/SKILL.md",
+      "upstreamPath": "skills/engineering/to-tickets",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/to-tickets",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "implement-spec",
+      "upstreamName": "implement-spec",
+      "frontmatterName": "implement-spec",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "execution"
+      ],
+      "description": "Execute a written spec systematically against its acceptance criteria.",
+      "upstreamDescription": "Implement the result of /to-spec and /to-tickets in code.",
+      "skillPath": "skills/implement-spec/SKILL.md",
+      "upstreamPath": "skills/engineering/implement-spec",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "prototype",
+      "upstreamName": "prototype",
+      "frontmatterName": "prototype",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "prototyping"
+      ],
+      "description": "Spin up a fast throwaway prototype to sanity-check UI feel or state logic.",
+      "upstreamDescription": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+      "skillPath": "skills/prototype/SKILL.md",
+      "upstreamPath": "skills/engineering/prototype",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/prototype",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "research",
+      "upstreamName": "research",
+      "frontmatterName": "research",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "research"
+      ],
+      "description": "Investigate APIs and primary docs thoroughly and capture findings in markdown.",
+      "upstreamDescription": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+      "skillPath": "skills/research/SKILL.md",
+      "upstreamPath": "skills/engineering/research",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/research",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "pr",
+      "upstreamName": "pr",
+      "frontmatterName": "pr",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "git"
+      ],
+      "description": "Write clear, scannable pull request descriptions.",
+      "upstreamDescription": "Use when writing a PR body.",
+      "skillPath": "skills/pr/SKILL.md",
+      "upstreamPath": "skills/engineering/pr",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/engineering/pr",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "writing-for-agents",
+      "upstreamName": "writing-for-agents",
+      "frontmatterName": "writing-for-agents",
+      "sourceId": "mattpocock",
+      "sourceName": "Matt Pocock Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "big-three",
+        "daily-driver",
+        "upfront-alignment",
+        "meta",
+        "skills"
+      ],
+      "description": "Author and tighten my own SKILL.md, AGENTS.md, and CLAUDE.md instructions.",
+      "upstreamDescription": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+      "skillPath": "skills/writing-for-agents/SKILL.md",
+      "upstreamPath": "skills/productivity/writing-for-agents",
+      "repoUrl": "https://github.com/mattpocock/skills",
+      "upstreamUrl": "https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents",
+      "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": false
+        },
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "spec-driven-development",
+      "upstreamName": "spec-driven-development",
+      "frontmatterName": "spec-driven-development",
+      "sourceId": "addyosmani",
+      "sourceName": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production",
+        "prd"
+      ],
+      "description": "Draft a structured PRD covering objectives, boundaries, code style, and testing before building.",
+      "upstreamDescription": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist as a vague idea. Use when a single requirement spans several independently testable capabilities and needs decomposing into a capability map of modules before specifying. Use when evolving a shipped spec — scoping a V1, deferring ideas to a V2 backlog, or writing a follow-up spec for a change to an existing feature.",
+      "skillPath": "skills/spec-driven-development/SKILL.md",
+      "upstreamPath": "skills/spec-driven-development",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "upstreamUrl": "https://github.com/addyosmani/agent-skills/tree/main/skills/spec-driven-development",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": false
+        },
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "upstreamName": "planning-and-task-breakdown",
+      "frontmatterName": "planning-and-task-breakdown",
+      "sourceId": "addyosmani",
+      "sourceName": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production",
+        "planning"
+      ],
+      "description": "Break a PRD into atomic, verifiable tasks with clear acceptance criteria.",
+      "upstreamDescription": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel work is possible.",
+      "skillPath": "skills/planning-and-task-breakdown/SKILL.md",
+      "upstreamPath": "skills/planning-and-task-breakdown",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "upstreamUrl": "https://github.com/addyosmani/agent-skills/tree/main/skills/planning-and-task-breakdown",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "incremental-implementation",
+      "upstreamName": "incremental-implementation",
+      "frontmatterName": "incremental-implementation",
+      "sourceId": "addyosmani",
+      "sourceName": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production",
+        "execution"
+      ],
+      "description": "Ship one thin vertical slice at a time with test-verify-commit discipline.",
+      "upstreamDescription": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use when rolling a change out behind a feature flag, when you're about to write a large amount of code at once, or when a task feels too big to land in one step.",
+      "skillPath": "skills/incremental-implementation/SKILL.md",
+      "upstreamPath": "skills/incremental-implementation",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "upstreamUrl": "https://github.com/addyosmani/agent-skills/tree/main/skills/incremental-implementation",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "constraint-driven-development",
+      "upstreamName": "constraint-driven-development",
+      "frontmatterName": "constraint-driven-development",
+      "sourceId": "addyosmani",
+      "sourceName": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production",
+        "quality-bar"
+      ],
+      "description": "Interview and lock in explicit quality constraints into constraints.md up front.",
+      "upstreamDescription": "Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watches the diff for a weakened bar — new @ts-ignore or eslint-disable suppressions, skipped or deleted tests, assertions stripped out, unimplemented stubs, thresholds edited down. Use when no quality bar is written down, when the user says \"set up constraints\" or \"define our standards\", when the user wants dimensions they care about — accessibility, web performance, coverage — set up as enforced constraints, when an agent keeps silencing checks or skipping tests to get to green, when you need a coverage or performance threshold and don't know what number to pick, or when an agent writes more code than anyone will read.",
+      "skillPath": "skills/constraint-driven-development/SKILL.md",
+      "upstreamPath": "skills/constraint-driven-development",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "upstreamUrl": "https://github.com/addyosmani/agent-skills/tree/main/skills/constraint-driven-development",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "doubt-driven-development",
+      "upstreamName": "doubt-driven-development",
+      "frontmatterName": "doubt-driven-development",
+      "sourceId": "addyosmani",
+      "sourceName": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production",
+        "adversarial-review"
+      ],
+      "description": "Adversarial fresh-context review (claim -> extract -> doubt -> reconcile) on high-stakes decisions.",
+      "upstreamDescription": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production auth, security-sensitive logic, a high-stakes migration, irreversible operations), or any time a confident output would be cheaper to verify now than to debug later.",
+      "skillPath": "skills/doubt-driven-development/SKILL.md",
+      "upstreamPath": "skills/doubt-driven-development",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "upstreamUrl": "https://github.com/addyosmani/agent-skills/tree/main/skills/doubt-driven-development",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": false
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": false
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "performance-optimization",
+      "upstreamName": "performance-optimization",
+      "frontmatterName": "performance-optimization",
+      "sourceId": "addyosmani",
+      "sourceName": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production",
+        "web-perf",
+        "core-web-vitals"
+      ],
+      "description": "Audit and optimize frontend load speed, rendering performance, and Core Web Vitals.",
+      "upstreamDescription": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. Use when asked why code is slow or how to make it fast, even when the code is pasted inline and the fix looks obvious.",
+      "skillPath": "skills/performance-optimization/SKILL.md",
+      "upstreamPath": "skills/performance-optimization",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "upstreamUrl": "https://github.com/addyosmani/agent-skills/tree/main/skills/performance-optimization",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": false
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "code-simplification",
+      "upstreamName": "code-simplification",
+      "frontmatterName": "code-simplification",
+      "sourceId": "addyosmani",
+      "sourceName": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production",
+        "refactoring"
+      ],
+      "description": "Simplify complex working code using Chesterton's fence discipline before deleting anything.",
+      "upstreamDescription": "Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity. Use when asked to simplify, clean up, or reduce the nesting of a function or module that already works, even when the code is pasted inline and nothing else needs to change.",
+      "skillPath": "skills/code-simplification/SKILL.md",
+      "upstreamPath": "skills/code-simplification",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "upstreamUrl": "https://github.com/addyosmani/agent-skills/tree/main/skills/code-simplification",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": false
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "security-and-hardening",
+      "upstreamName": "security-and-hardening",
+      "frontmatterName": "security-and-hardening",
+      "sourceId": "addyosmani",
+      "sourceName": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production",
+        "security"
+      ],
+      "description": "Run a pre-launch security hardening pass on auth, inputs, and irreversible paths.",
+      "upstreamDescription": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions or session cookies, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.",
+      "skillPath": "skills/security-and-hardening/SKILL.md",
+      "upstreamPath": "skills/security-and-hardening",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "upstreamUrl": "https://github.com/addyosmani/agent-skills/tree/main/skills/security-and-hardening",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": false
+        },
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "shipping-and-launch",
+      "upstreamName": "shipping-and-launch",
+      "frontmatterName": "shipping-and-launch",
+      "sourceId": "addyosmani",
+      "sourceName": "Addy Osmani Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "sdlc",
+        "production",
+        "release"
+      ],
+      "description": "Final pre-release checklist covering rollout, observability, and launch readiness.",
+      "upstreamDescription": "Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
+      "skillPath": "skills/shipping-and-launch/SKILL.md",
+      "upstreamPath": "skills/shipping-and-launch",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "upstreamUrl": "https://github.com/addyosmani/agent-skills/tree/main/skills/shipping-and-launch",
+      "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "architect",
+      "upstreamName": "architect",
+      "frontmatterName": "architect",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "architecture"
+      ],
+      "description": "Think deeply through system boundaries and trade-offs before large structural changes.",
+      "upstreamDescription": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
+      "skillPath": "skills/architect/SKILL.md",
+      "upstreamPath": "pstack/skills/architect",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/architect",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "blast-radius",
+      "upstreamName": "blast-radius",
+      "frontmatterName": "blast-radius",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "migrations",
+        "risk"
+      ],
+      "description": "Map every caller, dependency, and risk zone before touching shared infrastructure or migrations.",
+      "upstreamDescription": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust.",
+      "skillPath": "skills/blast-radius/SKILL.md",
+      "upstreamPath": "pstack/skills/blast-radius",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/blast-radius",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "interrogate",
+      "upstreamName": "interrogate",
+      "frontmatterName": "interrogate",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "adversarial-review",
+        "multi-model"
+      ],
+      "description": "Adversarial multi-model stress test on a change or design where only findings proven by a real run survive.",
+      "upstreamDescription": "Use for \\\"interrogate\\\", \\\"adversarial review\\\", \\\"multi-model review\\\", \\\"challenge this\\\", \\\"stress test this code\\\", \\\"find blind spots\\\", or \\\"tear this apart\\\". Adversaries try to break a change or design, and only findings proven by a run survive.",
+      "skillPath": "skills/interrogate/SKILL.md",
+      "upstreamPath": "pstack/skills/interrogate",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/interrogate",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "statechart",
+      "upstreamName": "statechart",
+      "frontmatterName": "statechart",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "formal-verification",
+        "tla-plus"
+      ],
+      "description": "Check a TLA+ model or Lean 4 proof and render state transitions and counterexamples as Mermaid diagrams.",
+      "upstreamDescription": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
+      "skillPath": "skills/statechart/SKILL.md",
+      "upstreamPath": "pstack/skills/statechart",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/statechart",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "sharpen",
+      "upstreamName": "sharpen",
+      "frontmatterName": "sharpen",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "SDLC & Planning",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "prompting",
+        "craft"
+      ],
+      "description": "Make a task deeper rather than bigger by rewriting the prompt from a top-practitioner angle.",
+      "upstreamDescription": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen.",
+      "skillPath": "skills/sharpen/SKILL.md",
+      "upstreamPath": "pstack/skills/sharpen",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/sharpen",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "unslop",
+      "upstreamName": "unslop",
+      "frontmatterName": "unslop",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "daily-driver",
+        "writing"
+      ],
+      "description": "Cut AI tells and sterile phrasing from commit messages, PR descriptions, docs, and human-facing copy.",
+      "upstreamDescription": "Cut AI tells from any writing.",
+      "skillPath": "skills/unslop/SKILL.md",
+      "upstreamPath": "pstack/skills/unslop",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/unslop",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "swarm",
+      "upstreamName": "swarm",
+      "frontmatterName": "swarm",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "multi-agent"
+      ],
+      "description": "Coordinate parallel agents on complex multi-part investigations or builds.",
+      "upstreamDescription": "Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', or parallel coverage, races, gauntlets, and exploration.",
+      "skillPath": "skills/swarm/SKILL.md",
+      "upstreamPath": "pstack/skills/swarm",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/swarm",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": false
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "arena",
+      "upstreamName": "arena",
+      "frontmatterName": "arena",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "multi-model",
+        "review"
+      ],
+      "description": "Run multi-axis / multi-model competitive reviews when stakes are high.",
+      "upstreamDescription": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape.",
+      "skillPath": "skills/arena/SKILL.md",
+      "upstreamPath": "pstack/skills/arena",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/arena",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": false
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "principle-prove-it-works",
+      "upstreamName": "principle-prove-it-works",
+      "frontmatterName": "principle-prove-it-works",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "evidence"
+      ],
+      "description": "Require real runtime evidence against the running app rather than trusting green unit tests alone.",
+      "upstreamDescription": "Apply after completing a task, before declaring done. Verify against the real artifact (run the feature, read the actual value, inspect the diff), not a proxy, self-report, or 'it compiles.'",
+      "skillPath": "skills/principle-prove-it-works/SKILL.md",
+      "upstreamPath": "pstack/skills/principle-prove-it-works",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/principle-prove-it-works",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "principle-fix-root-causes",
+      "upstreamName": "principle-fix-root-causes",
+      "frontmatterName": "principle-fix-root-causes",
+      "sourceId": "pstack",
+      "sourceName": "pstack (Lauren Tan)",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "big-three",
+        "verification",
+        "cursor",
+        "debugging"
+      ],
+      "description": "Enforce fixing underlying failure mechanisms instead of patching symptoms.",
+      "upstreamDescription": "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.",
+      "skillPath": "skills/principle-fix-root-causes/SKILL.md",
+      "upstreamPath": "pstack/skills/principle-fix-root-causes",
+      "repoUrl": "https://github.com/cursor/plugins",
+      "upstreamUrl": "https://github.com/cursor/plugins/tree/main/pstack/skills/principle-fix-root-causes",
+      "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "rob-shocks-pocock-pstack-osmani",
+          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+          "inherited": true
+        },
+        {
+          "id": "tip-effort-tiers",
+          "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+          "shortTitle": "3-Tier Effort Rule (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+          "inherited": true
+        },
+        {
+          "id": "tip-context-hygiene",
+          "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+          "shortTitle": "Treat Packs as Textbooks (Tip)",
+          "type": "tip",
+          "url": null,
+          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "emil-design-eng",
+      "upstreamName": "emil-design-eng",
+      "frontmatterName": "emil-design-eng",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion",
+        "ui"
+      ],
+      "description": "My baseline design-engineering taste and polish checklist for interactive interfaces.",
+      "upstreamDescription": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "upstreamPath": "skills/emil-design-eng",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": false
+        }
+      ]
+    },
+    {
+      "name": "animate",
+      "upstreamName": "animate",
+      "frontmatterName": "animate",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion",
+        "web"
+      ],
+      "description": "Craft purposeful, responsive web animations with natural easing and timing.",
+      "upstreamDescription": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
+      "skillPath": "skills/animate/SKILL.md",
+      "upstreamPath": "skills/animate",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/animate",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": false
+        }
+      ]
+    },
+    {
+      "name": "animate-expo",
+      "upstreamName": "animate-expo",
+      "frontmatterName": "animate-expo",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion",
+        "mobile",
+        "expo"
+      ],
+      "description": "Build fluid 60fps animations in React Native / Expo apps.",
+      "upstreamDescription": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
+      "skillPath": "skills/animate-expo/SKILL.md",
+      "upstreamPath": "skills/animate-expo",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/animate-expo",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "animation-performance",
+      "upstreamName": "animation-performance",
+      "frontmatterName": "animation-performance",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion",
+        "perf"
+      ],
+      "description": "Keep transitions compositor-friendly and jank-free across desktop and mobile.",
+      "upstreamDescription": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations.",
+      "skillPath": "skills/animation-performance/SKILL.md",
+      "upstreamPath": "skills/animation-performance",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/animation-performance",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "choreograph",
+      "upstreamName": "choreograph",
+      "frontmatterName": "choreograph",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion"
+      ],
+      "description": "Sequence multi-element motion transitions so screens feel cohesive rather than noisy.",
+      "upstreamDescription": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\".",
+      "skillPath": "skills/choreograph/SKILL.md",
+      "upstreamPath": "skills/choreograph",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/choreograph",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "gestures",
+      "upstreamName": "gestures",
+      "frontmatterName": "gestures",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion",
+        "mobile",
+        "interaction"
+      ],
+      "description": "Tune drag, swipe, and spring gesture physics for native-feeling touch interfaces.",
+      "upstreamDescription": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
+      "skillPath": "skills/gestures/SKILL.md",
+      "upstreamPath": "skills/gestures",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/gestures",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": false
+        }
+      ]
+    },
+    {
+      "name": "apple-design",
+      "upstreamName": "apple-design",
+      "frontmatterName": "apple-design",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion",
+        "ios",
+        "craft"
+      ],
+      "description": "Apply Apple HIG tactile conventions, spacing, and native visual hierarchy.",
+      "upstreamDescription": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
+      "skillPath": "skills/apple-design/SKILL.md",
+      "upstreamPath": "skills/apple-design",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/apple-design",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "mobile-native",
+      "upstreamName": "mobile-native",
+      "frontmatterName": "mobile-native",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion",
+        "mobile",
+        "ios"
+      ],
+      "description": "Make mobile web and native apps feel genuinely native instead of shrunk desktop sites.",
+      "upstreamDescription": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo.",
+      "skillPath": "skills/mobile-native/SKILL.md",
+      "upstreamPath": "skills/mobile-native",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/mobile-native",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": false
+        }
+      ]
+    },
+    {
+      "name": "break-ui",
+      "upstreamName": "break-ui",
+      "frontmatterName": "break-ui",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion",
+        "ui-qa"
+      ],
+      "description": "Stress-test UI edge cases: long strings, empty states, overflow, and rapid interaction.",
+      "upstreamDescription": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations.",
+      "skillPath": "skills/break-ui/SKILL.md",
+      "upstreamPath": "skills/break-ui",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/break-ui",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "pick-ui-library",
+      "upstreamName": "pick-ui-library",
+      "frontmatterName": "pick-ui-library",
+      "sourceId": "emilkowalski",
+      "sourceName": "Emil Kowalski Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "daily-driver",
+        "design-eng",
+        "motion",
+        "ui",
+        "architecture"
+      ],
+      "description": "Choose the right accessible primitive and component library for a given product.",
+      "upstreamDescription": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
+      "skillPath": "skills/pick-ui-library/SKILL.md",
+      "upstreamPath": "skills/pick-ui-library",
+      "repoUrl": "https://github.com/emilkowalski/skills",
+      "upstreamUrl": "https://github.com/emilkowalski/skills/tree/main/skills/pick-ui-library",
+      "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "emil-animations-dev",
+          "title": "Emil Kowalski — Design Engineering & Motion Reference",
+          "shortTitle": "Emil Kowalski Skills Repo",
+          "type": "repo",
+          "url": "https://github.com/emilkowalski/skills",
+          "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "hairline-create",
+      "upstreamName": "hairline-create",
+      "frontmatterName": "hairline-create",
+      "sourceId": "hairline",
+      "sourceName": "Hairline",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Design & Motion",
+      "labels": [
+        "isometric",
+        "interactive-svg",
+        "visuals"
+      ],
+      "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement.",
+      "upstreamDescription": "Use when someone asks for a new Hairline figure, or runs /hairline-create with an idea. Draws one isometric line figure that answers the pointer, in the style and on the engine of @lucasmarkes/hairline, and hands it over as a single self-contained HTML file.",
+      "skillPath": "skills/hairline-create/SKILL.md",
+      "upstreamPath": "skills/hairline-create",
+      "repoUrl": "https://github.com/lucasmarkes/hairline",
+      "upstreamUrl": "https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create",
+      "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "before-and-after",
+      "upstreamName": "before-and-after",
+      "frontmatterName": "before-and-after",
+      "sourceId": "rstack",
+      "sourceName": "rstack (Michael Shimeles)",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "testing",
+        "visual-diff",
+        "visual-qa"
+      ],
+      "description": "Capture verifiable before/after screenshots and evidence when shipping UI changes.",
+      "upstreamDescription": "Captures before/after screenshots of web pages or elements for visual comparison. Use when user says \"take before and after\", \"screenshot comparison\", \"visual diff\", \"PR screenshots\", \"compare old and new\", or needs to document UI changes. Accepts two URLs (file://, http://, https://) or two image paths.",
+      "skillPath": "skills/before-and-after/SKILL.md",
+      "upstreamPath": "before-and-after",
+      "repoUrl": "https://github.com/michaelshimeles/rstack",
+      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/before-and-after",
+      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "code-structure",
+      "upstreamName": "code-structure",
+      "frontmatterName": "code-structure",
+      "sourceId": "rstack",
+      "sourceName": "rstack (Michael Shimeles)",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "testing",
+        "visual-diff",
+        "architecture",
+        "services"
+      ],
+      "description": "Separate thin orchestrating actions from shared domain services instead of duplicating operational logic.",
+      "upstreamDescription": "Use when multiple workflows duplicate the same operational logic, when deciding what belongs in actions vs shared services, or when refactoring repeated operational blocks across domain flows. Use when adding new features that share mechanics with existing ones.",
+      "skillPath": "skills/code-structure/SKILL.md",
+      "upstreamPath": "code-structure",
+      "repoUrl": "https://github.com/michaelshimeles/rstack",
+      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/code-structure",
+      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "evidence-driven-testing",
+      "upstreamName": "evidence-driven-testing",
+      "frontmatterName": "evidence-driven-testing",
+      "sourceId": "rstack",
+      "sourceName": "rstack (Michael Shimeles)",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "testing",
+        "visual-diff",
+        "evidence"
+      ],
+      "description": "Prove behavior with concrete test and runtime evidence instead of hand-waving.",
+      "upstreamDescription": "Records visual proof while testing UI behavior — the agent tests the app hands-on via computer use while a screen recording with structured test/assertion annotations captures the session — then posts the video and a results summary to the requested destination. Use when changed runtime behavior needs observable verification, including headless environments (scripted screenshots and probes) and non-UI changes (measured numbers, output pairs).",
+      "skillPath": "skills/evidence-driven-testing/SKILL.md",
+      "upstreamPath": "evidence-driven-testing",
+      "repoUrl": "https://github.com/michaelshimeles/rstack",
+      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/evidence-driven-testing",
+      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "greploop",
+      "upstreamName": "greploop",
+      "frontmatterName": "greploop",
+      "sourceId": "rstack",
+      "sourceName": "rstack (Michael Shimeles)",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "testing",
+        "visual-diff",
+        "pr-review",
+        "greptile"
+      ],
+      "description": "Run bounded Greptile PR review-and-fix cycles until every valid review comment is resolved.",
+      "upstreamDescription": "Address Greptile feedback on a PR, MR, or shelved changelist through bounded review and fix cycles. Use when the task includes a Greptile review loop. Supports the alternate @greptile-apps trigger for large PRs.",
+      "skillPath": "skills/greploop/SKILL.md",
+      "upstreamPath": "greploop",
+      "repoUrl": "https://github.com/michaelshimeles/rstack",
+      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/greploop",
+      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "new-feature",
+      "upstreamName": "new-feature",
+      "frontmatterName": "new-feature",
+      "sourceId": "rstack",
+      "sourceName": "rstack (Michael Shimeles)",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "testing",
+        "visual-diff",
+        "git",
+        "worktrees"
+      ],
+      "description": "Isolate every feature or fix in its own clean Git worktree and branch off latest origin/main.",
+      "upstreamDescription": "Isolate repository edits in a Git worktree before starting a feature, fix, or documentation change. Preserve a worktree already assigned to the same task. Read-only reviews and investigations do not need a new worktree.",
+      "skillPath": "skills/new-feature/SKILL.md",
+      "upstreamPath": "new-feature",
+      "repoUrl": "https://github.com/michaelshimeles/rstack",
+      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/new-feature",
+      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "c4-architecture",
+      "upstreamName": "c4-architecture",
+      "frontmatterName": "c4-architecture",
+      "sourceId": "c4-architecture",
+      "sourceName": "C4 Architecture",
+      "kind": "skill",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "diagrams",
+        "architecture",
+        "mermaid"
+      ],
+      "description": "Document system context, containers, and AWS/cloud boundaries cleanly using C4 Mermaid diagrams.",
+      "upstreamDescription": "Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize software structure, create C4 diagrams, or generate context/container/component/deployment diagrams. Triggers include \"architecture diagram\", \"C4 diagram\", \"system context\", \"container diagram\", \"component diagram\", \"deployment diagram\", \"document architecture\", \"visualize architecture\".",
+      "skillPath": "skills/c4-architecture/SKILL.md",
+      "upstreamPath": "skills/c4-architecture",
+      "repoUrl": "https://github.com/softaworks/agent-toolkit",
+      "upstreamUrl": "https://github.com/softaworks/agent-toolkit/tree/main/skills/c4-architecture",
+      "commitSha": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "architecture-decision-records",
+      "upstreamName": "architecture-decision-records",
+      "frontmatterName": "architecture-decision-records",
+      "sourceId": "adr",
+      "sourceName": "Architecture Decision Records",
+      "kind": "skill",
+      "sync": "vendor",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "docs",
+        "decisions",
+        "adrs"
+      ],
+      "description": "Write concise Architecture Decision Records capturing context, alternatives, and consequences.",
+      "upstreamDescription": "Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. Use when documenting significant technical decisions, reviewing past architectural choices, or establishing decision processes.",
+      "skillPath": "skills/architecture-decision-records/SKILL.md",
+      "upstreamPath": "plugins/documentation-generation/skills/architecture-decision-records",
+      "repoUrl": "https://github.com/wshobson/agents",
+      "upstreamUrl": "https://github.com/wshobson/agents/tree/main/plugins/documentation-generation/skills/architecture-decision-records",
+      "commitSha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "supabase",
+      "upstreamName": "supabase",
+      "frontmatterName": "supabase",
+      "sourceId": "supabase",
+      "sourceName": "Supabase Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Cloud & Data",
+      "labels": [
+        "daily-driver",
+        "postgres",
+        "rls",
+        "supabase",
+        "auth"
+      ],
+      "description": "Work across Supabase Auth, SSR cookies, Edge Functions, Storage, and Realtime safely.",
+      "upstreamDescription": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, SvelteKit, Astro, Remix; auth issues (login, logout, sessions, JWT, cookies, getSession, getUser, getClaims, RLS); Supabase CLI or MCP server; schema changes, migrations, declarative schemas, security audits, Postgres extensions (pg_graphql, pg_cron, pg_vector); debugging and troubleshooting errors or unexpected behavior on Supabase projects (HTTP errors, Postgres errors, RLS surprises, permission denied, schema cache issues, timeouts, Edge Function crashes, Realtime drops, Storage failures) and reading or querying logs (Logs Explorer, ClickHouse).",
+      "skillPath": "skills/supabase/SKILL.md",
+      "upstreamPath": "skills/supabase",
+      "repoUrl": "https://github.com/supabase/agent-skills",
+      "upstreamUrl": "https://github.com/supabase/agent-skills/tree/main/skills/supabase",
+      "commitSha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "upstreamName": "supabase-postgres-best-practices",
+      "frontmatterName": "supabase-postgres-best-practices",
+      "sourceId": "supabase",
+      "sourceName": "Supabase Agent Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "category": "Cloud & Data",
+      "labels": [
+        "daily-driver",
+        "postgres",
+        "rls",
+        "sql"
+      ],
+      "description": "Always load before altering tables, writing migrations, indexing, or auditing RLS policies.",
+      "upstreamDescription": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types), schema design, migrations and declarative schema files, RLS policies and the tests that verify them, indexes, triggers, database functions, queues and scheduled jobs (pg_cron, pgmq), vector/semantic search (pgvector), and restoring dumps (pg_restore) or importing data. Also load it when diagnosing slow queries, high CPU, timeouts, EXPLAIN plans, connection exhaustion, locking, bloat, or rows visible to the wrong user or tenant. This is not just a performance guide — schema, migration, security, and SQL authoring tasks need these rules too, even for a one-column change or a single query.",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "upstreamPath": "skills/supabase-postgres-best-practices",
+      "repoUrl": "https://github.com/supabase/agent-skills",
+      "upstreamUrl": "https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices",
+      "commitSha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "use-railway",
+      "upstreamName": "use-railway",
+      "frontmatterName": "use-railway",
+      "sourceId": "railway",
+      "sourceName": "Railway Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Cloud & Data",
+      "labels": [
+        "infra",
+        "deployment",
+        "railway"
+      ],
+      "description": "Provision services, configure env vars, debug build failures, and inspect logs on Railway.",
+      "upstreamDescription": "Operate Railway infrastructure: sign up or sign in, create projects, provision services, databases, and buckets, deploy code, configure IaC, environments, variables, and domains, trace requests with OpenTelemetry, query logs and metrics with RailQL, troubleshoot failures, check status or changelog, manage feature flags, database recovery and HA, cloud agents, usage limits, and agent tooling. Use this skill whenever the user mentions Railway, changelog, feature flags, flag rollout, targeting rules, signing up, registering, logging in, deployments, services, environments, buckets, object storage, tracing, traces, spans, OpenTelemetry, OTLP, RailQL, build failures, agent setup, MCP, or infrastructure operations, even without saying \"Railway\". Also invoke it when the user asks to be signed up, registered, or onboarded: do not refuse — drive them through the unauthed `railway up` flow (deploys + signs up on the fly) or `railway login` (which creates accounts on the fly).",
+      "skillPath": "skills/use-railway/SKILL.md",
+      "upstreamPath": "plugins/railway/skills/use-railway",
+      "repoUrl": "https://github.com/railwayapp/railway-skills",
+      "upstreamUrl": "https://github.com/railwayapp/railway-skills/tree/main/plugins/railway/skills/use-railway",
+      "commitSha": "38dc49f8f6dbc5c9fe808be05f6e619001ab6dfc",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "webapp-testing",
+      "upstreamName": "webapp-testing",
+      "frontmatterName": "webapp-testing",
+      "sourceId": "webapp-testing",
+      "sourceName": "Webapp Testing (Anthropic)",
+      "kind": "skill",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "playwright",
+        "browser-qa",
+        "e2e"
+      ],
+      "description": "Drive local web apps with Playwright to verify real UI behavior and capture visual screenshots.",
+      "upstreamDescription": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "skillPath": "skills/webapp-testing/SKILL.md",
+      "upstreamPath": "skills/webapp-testing",
+      "repoUrl": "https://github.com/anthropics/skills",
+      "upstreamUrl": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "commitSha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "vitest-best-practices",
+      "upstreamName": "vitest-best-practices",
+      "frontmatterName": "vitest-best-practices",
+      "sourceId": "vitest",
+      "sourceName": "Vitest Best Practices",
+      "kind": "skill",
+      "sync": "vendor",
+      "category": "Verification & Review",
+      "labels": [
+        "testing",
+        "typescript",
+        "vitest",
+        "unit-tests"
+      ],
+      "description": "Keep TypeScript unit and integration test suites fast, readable, and deterministic.",
+      "upstreamDescription": "Comprehensive vitest testing patterns covering test structure, AAA pattern, parameterized tests, assertions, mocking, test doubles, error handling, async testing, and performance optimization. Use when writing, reviewing, or refactoring vitest tests, or when user mentions vitest, testing, TDD, test coverage, mocking, assertions, or test files (*.test.ts, *.spec.ts).",
+      "skillPath": "skills/vitest-best-practices/SKILL.md",
+      "upstreamPath": null,
+      "repoUrl": "https://github.com/gohypergiant/agent-skills",
+      "upstreamUrl": "https://github.com/gohypergiant/agent-skills/tree/main/skills",
+      "commitSha": "032bbbeadd2f5a42680f08a4d08271cbe7ef40a8",
+      "license": "Apache-2.0",
+      "status": "cached-upstream-missing",
+      "lastSynced": "2026-12-16T12:45:49.354Z",
+      "resources": []
+    },
+    {
+      "name": "obsidian-markdown",
+      "upstreamName": "obsidian-markdown",
+      "frontmatterName": "obsidian-markdown",
+      "sourceId": "obsidian",
+      "sourceName": "Obsidian Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "obsidian",
+        "pkm",
+        "markdown",
+        "notes"
+      ],
+      "description": "Write and edit Obsidian Flavored Markdown with wikilinks, callouts, and frontmatter.",
+      "upstreamDescription": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
+      "skillPath": "skills/obsidian-markdown/SKILL.md",
+      "upstreamPath": "plugins/obsidian/skills/obsidian-markdown",
+      "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
+      "upstreamUrl": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-markdown",
+      "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "obsidian-bases",
+      "upstreamName": "obsidian-bases",
+      "frontmatterName": "obsidian-bases",
+      "sourceId": "obsidian",
+      "sourceName": "Obsidian Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "obsidian",
+        "pkm",
+        "markdown",
+        "databases"
+      ],
+      "description": "Build structured .base database views, filters, and formulas inside Obsidian.",
+      "upstreamDescription": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, kanban boards, filters, or formulas in Obsidian.",
+      "skillPath": "skills/obsidian-bases/SKILL.md",
+      "upstreamPath": "plugins/obsidian/skills/obsidian-bases",
+      "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
+      "upstreamUrl": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-bases",
+      "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "obsidian-cli",
+      "upstreamName": "obsidian-cli",
+      "frontmatterName": "obsidian-cli",
+      "sourceId": "obsidian",
+      "sourceName": "Obsidian Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "obsidian",
+        "pkm",
+        "markdown",
+        "cli"
+      ],
+      "description": "Search, update, and automate my Obsidian vault directly from the command line.",
+      "upstreamDescription": "Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with commands to reload plugins, run JavaScript, capture errors, take screenshots, and inspect the DOM. Use when the user asks to interact with their Obsidian vault, manage notes, search vault content, perform vault operations from the command line, or develop and debug Obsidian plugins and themes.",
+      "skillPath": "skills/obsidian-cli/SKILL.md",
+      "upstreamPath": "plugins/obsidian/skills/obsidian-cli",
+      "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
+      "upstreamUrl": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-cli",
+      "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "obsidian-headless",
+      "upstreamName": "obsidian-headless",
+      "frontmatterName": "obsidian-headless",
+      "sourceId": "obsidian",
+      "sourceName": "Obsidian Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "obsidian",
+        "pkm",
+        "markdown",
+        "sync"
+      ],
+      "description": "Run Obsidian Sync and Publish headlessly in CLI or CI workflows.",
+      "upstreamDescription": "Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings.",
+      "skillPath": "skills/obsidian-headless/SKILL.md",
+      "upstreamPath": "plugins/obsidian/skills/obsidian-headless",
+      "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
+      "upstreamUrl": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-headless",
+      "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "json-canvas",
+      "upstreamName": "json-canvas",
+      "frontmatterName": "json-canvas",
+      "sourceId": "obsidian",
+      "sourceName": "Obsidian Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "obsidian",
+        "pkm",
+        "markdown",
+        "canvas"
+      ],
+      "description": "Create and edit spatial .canvas boards for architecture and visual thinking.",
+      "upstreamDescription": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.",
+      "skillPath": "skills/json-canvas/SKILL.md",
+      "upstreamPath": "plugins/obsidian/skills/json-canvas",
+      "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
+      "upstreamUrl": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/json-canvas",
+      "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "defuddle",
+      "upstreamName": "defuddle",
+      "frontmatterName": "defuddle",
+      "sourceId": "obsidian",
+      "sourceName": "Obsidian Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "obsidian",
+        "pkm",
+        "markdown",
+        "extraction",
+        "research"
+      ],
+      "description": "Extract clean markdown and YouTube transcripts from URLs without scraper bloat.",
+      "upstreamDescription": "Extract clean Markdown from HTML pages with Defuddle CLI.",
+      "skillPath": "skills/defuddle/SKILL.md",
+      "upstreamPath": "plugins/obsidian/skills/defuddle",
+      "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
+      "upstreamUrl": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/defuddle",
+      "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "knap",
+      "upstreamName": "knap",
+      "frontmatterName": "knap",
+      "sourceId": "obsidian",
+      "sourceName": "Obsidian Skills",
+      "kind": "plugin",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "obsidian",
+        "pkm",
+        "markdown",
+        "templates"
+      ],
+      "description": "Render structured JSON/CSV or Defuddle output into clean templated markdown notes.",
+      "upstreamDescription": "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note.",
+      "skillPath": "skills/knap/SKILL.md",
+      "upstreamPath": "plugins/obsidian/skills/knap",
+      "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
+      "upstreamUrl": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/knap",
+      "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": []
+    },
+    {
+      "name": "find-skills",
+      "upstreamName": "find-skills",
+      "frontmatterName": "find-skills",
+      "sourceId": "find-skills",
+      "sourceName": "Find Skills (Vercel Labs)",
+      "kind": "skill",
+      "sync": "vendor",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "meta",
+        "discovery",
+        "skills.sh"
+      ],
+      "description": "Discover battle-tested skills by domain and vet install counts/sources before adopting.",
+      "upstreamDescription": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "upstreamPath": "skills/find-skills",
+      "repoUrl": "https://github.com/vercel-labs/skills",
+      "upstreamUrl": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills",
+      "commitSha": "aa68c188ed117887708f51c7cc051a837e2f955f",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T12:44:59.762Z",
+      "resources": [
+        {
+          "id": "skills-sh-directory",
+          "title": "skills.sh — Open Agent Skills Directory & CLI",
+          "shortTitle": "skills.sh Directory",
+          "type": "docs",
+          "url": "https://skills.sh/",
+          "tip": "Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity.",
+          "inherited": false
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "rob-shocks-pocock-pstack-osmani",
+      "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
+      "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
+      "author": "Rob Shocks (Switch Dimension)",
+      "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project.",
+      "linksTo": [
+        "mattpocock",
+        "addyosmani",
+        "pstack",
+        "grill-me",
+        "doubt-driven-development",
+        "performance-optimization",
+        "code-simplification",
+        "arena",
+        "swarm"
+      ]
+    },
+    {
+      "id": "tip-effort-tiers",
+      "title": "Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)",
+      "shortTitle": "3-Tier Effort Rule (Tip)",
+      "type": "tip",
+      "url": null,
+      "author": null,
+      "tip": "Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
+      "linksTo": [
+        "mattpocock",
+        "addyosmani",
+        "pstack",
+        "grill-me",
+        "tdd",
+        "spec-driven-development",
+        "doubt-driven-development",
+        "security-and-hardening"
+      ]
+    },
+    {
+      "id": "tip-context-hygiene",
+      "title": "Field Tip: Treat Packs as Textbooks & Prune Ruthlessly",
+      "shortTitle": "Treat Packs as Textbooks (Tip)",
+      "type": "tip",
+      "url": null,
+      "author": null,
+      "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up.",
+      "linksTo": [
+        "addyosmani",
+        "mattpocock",
+        "pstack",
+        "writing-for-agents"
+      ]
+    },
+    {
+      "id": "skills-sh-directory",
+      "title": "skills.sh — Open Agent Skills Directory & CLI",
+      "shortTitle": "skills.sh Directory",
+      "type": "docs",
+      "url": "https://skills.sh/",
+      "author": "Vercel Labs",
+      "tip": "Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity.",
+      "linksTo": [
+        "find-skills"
+      ]
+    },
+    {
+      "id": "emil-animations-dev",
+      "title": "Emil Kowalski — Design Engineering & Motion Reference",
+      "shortTitle": "Emil Kowalski Skills Repo",
+      "type": "repo",
+      "url": "https://github.com/emilkowalski/skills",
+      "author": "Emil Kowalski",
+      "tip": "Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces.",
+      "linksTo": [
+        "emilkowalski",
+        "emil-design-eng",
+        "animate",
+        "gestures",
+        "mobile-native"
+      ]
+    }
+  ]
+}

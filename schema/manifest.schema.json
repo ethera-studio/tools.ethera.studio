@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tony Ethera Skills Manifest",
+  "type": "object",
+  "required": ["owner", "repo", "categories", "sources", "resources"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "owner": { "type": "string" },
+    "repo": { "type": "string" },
+    "categories": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind", "category", "description", "sync"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "kind": {
+            "type": "string",
+            "enum": ["skill-repo", "plugin", "skill", "cli", "custom"]
+          },
+          "repo": { "type": "string" },
+          "branch": { "type": "string" },
+          "subdir": { "type": "string" },
+          "url": { "type": "string" },
+          "installCommand": { "type": "string" },
+          "license": { "type": "string" },
+          "category": { "type": "string" },
+          "labels": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "description": {
+            "type": "string",
+            "description": "Tony's personal description of what this pack/source is used for."
+          },
+          "sync": {
+            "type": "string",
+            "enum": ["vendor", "local", "reference"]
+          },
+          "include": {
+            "oneOf": [
+              { "const": "*" },
+              { "type": "array", "items": { "type": "string" } }
+            ]
+          },
+          "exclude": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "rename": {
+            "type": "object",
+            "additionalProperties": { "type": "string" }
+          },
+          "skills": {
+            "type": "object",
+            "description": "Per-skill personal metadata (description, labels, category override).",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "description": { "type": "string" },
+                "labels": {
+                  "type": "array",
+                  "items": { "type": "string" }
+                },
+                "category": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "type", "linksTo"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "shortTitle": { "type": "string" },
+          "type": {
+            "type": "string",
+            "enum": ["video", "article", "docs", "repo", "tip"]
+          },
+          "url": { "type": "string" },
+          "author": { "type": "string" },
+          "tip": { "type": "string" },
+          "linksTo": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Source IDs and/or skill slugs this resource applies to."
+          }
+        }
+      }
+    }
+  }
+}
