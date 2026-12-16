@@ -240,6 +240,7 @@ function main() {
           url: repoUrl,
           installCommand: source.installCommand || null,
           license: source.license || null,
+          official: !!source.official,
           category: source.category,
           labels: uniqueStrings(source.labels || []),
           description: source.description || "",
@@ -446,6 +447,7 @@ function main() {
         repoUrl,
         installCommand: `npx skills add ${manifest.repo} -s ${skillNames.join(" ")}`,
         license: source.license || null,
+        official: !!source.official,
         category: source.category,
         labels: uniqueStrings(source.labels || []),
         description: source.description || "",
@@ -620,7 +622,10 @@ function generateReadme(data) {
     const nameCell = src.url ? `[**${escapeMd(src.name)}**](${src.url})` : `**${escapeMd(src.name)}**`;
     const typeCell = `\`${src.kind}\``;
     const catCell = escapeMd(src.category);
-    const labelCell = formatLabels(src.labels);
+    const labelCell = formatLabels([
+      ...(src.official ? ["official"] : []),
+      ...(src.labels || []),
+    ]);
     const descCell = escapeMd(src.description || "—");
     const resCell = formatResourceRefs(src.resources);
     const countCell =

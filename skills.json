@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:35:59.783Z",
+  "generatedAt": "2026-12-16T18:52:05.079Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
@@ -44,11 +44,11 @@
       "repoUrl": "https://github.com/mattpocock/skills",
       "installCommand": "npx skills add tonyethera/skills -s grill-me domain-modeling codebase-design tdd diagnosing-bugs code-review to-spec to-tickets implement-spec prototype research pr writing-for-agents",
       "license": "MIT",
+      "official": false,
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment"
+        "planning"
       ],
       "description": "Small, composable skills for getting aligned on what we are building before writing code. My go-to when a problem is fuzzy or on long-lived codebases where domain design matters.",
       "status": "synced",
@@ -109,9 +109,9 @@
       "repoUrl": "https://github.com/addyosmani/agent-skills",
       "installCommand": "npx skills add tonyethera/skills -s spec-driven-development planning-and-task-breakdown incremental-implementation constraint-driven-development doubt-driven-development performance-optimization code-simplification security-and-hardening shipping-and-launch",
       "license": "MIT",
+      "official": false,
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "sdlc",
         "production"
       ],
@@ -170,11 +170,11 @@
       "repoUrl": "https://github.com/cursor/plugins",
       "installCommand": "npx skills add tonyethera/skills -s architect blast-radius interrogate statechart sharpen unslop swarm arena principle-prove-it-works principle-fix-root-causes",
       "license": "MIT",
+      "official": true,
       "category": "Verification & Review",
       "labels": [
-        "big-three",
-        "verification",
-        "cursor"
+        "cursor",
+        "verification"
       ],
       "description": "Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works.",
       "status": "synced",
@@ -232,10 +232,10 @@
       "repoUrl": "https://github.com/emilkowalski/skills",
       "installCommand": "npx skills add tonyethera/skills -s emil-design-eng animate animate-expo animation-performance choreograph gestures apple-design mobile-native break-ui pick-ui-library",
       "license": "MIT",
+      "official": false,
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion"
       ],
       "description": "Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy.",
@@ -278,10 +278,11 @@
       "repoUrl": "https://github.com/lucasmarkes/hairline",
       "installCommand": "npx skills add tonyethera/skills -s hairline-create",
       "license": "MIT",
+      "official": false,
       "category": "Design & Motion",
       "labels": [
         "isometric",
-        "interactive-svg"
+        "svg"
       ],
       "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
       "status": "synced",
@@ -305,11 +306,11 @@
       "repoUrl": "https://github.com/ibelick/skills",
       "installCommand": "npx skills add tonyethera/skills -s extract-taste",
       "license": "MIT",
+      "official": false,
       "category": "Design & Motion",
       "labels": [
         "taste",
-        "design-eng",
-        "visual-reference"
+        "design-eng"
       ],
       "description": "Design-engineering and visual taste workflows from Julien Thibeaut (ibelick) for extracting real code references and refining interfaces.",
       "status": "synced",
@@ -349,16 +350,16 @@
       "url": "https://www.ui-skills.com",
       "installCommand": "npx ui-skills",
       "license": "MIT",
+      "official": false,
       "category": "Design & Motion",
       "labels": [
-        "ui",
         "constraints",
         "tailwind"
       ],
       "description": "Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion.",
       "status": "reference",
       "commitSha": null,
-      "lastSynced": "2026-12-16T18:35:59.783Z",
+      "lastSynced": "2026-12-16T18:52:05.079Z",
       "skillNames": [],
       "resources": []
     },
@@ -374,11 +375,11 @@
       "repoUrl": "https://github.com/supabase/agent-skills",
       "installCommand": "npx skills add tonyethera/skills -s supabase supabase-postgres-best-practices",
       "license": "MIT",
+      "official": true,
       "category": "Cloud & Data",
       "labels": [
         "daily-driver",
-        "postgres",
-        "rls"
+        "postgres"
       ],
       "description": "Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance.",
       "status": "synced",
@@ -403,10 +404,11 @@
       "repoUrl": "https://github.com/railwayapp/railway-skills",
       "installCommand": "npx skills add tonyethera/skills -s use-railway",
       "license": "MIT",
+      "official": true,
       "category": "Cloud & Data",
       "labels": [
         "infra",
-        "deployment"
+        "deploy"
       ],
       "description": "Operate Railway services, databases, buckets, domains, and deployments directly from agents.",
       "status": "synced",
@@ -430,11 +432,11 @@
       "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
       "installCommand": "npx skills add tonyethera/skills -s obsidian-markdown obsidian-bases obsidian-cli obsidian-headless json-canvas defuddle knap",
       "license": "MIT",
+      "official": true,
       "category": "Knowledge & Discovery",
       "labels": [
-        "obsidian",
-        "pkm",
-        "markdown"
+        "vaults",
+        "cli"
       ],
       "description": "Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction.",
       "status": "synced",
@@ -464,11 +466,10 @@
       "repoUrl": "https://github.com/janestreet/agent_skills",
       "installCommand": "npx skills add tonyethera/skills -s socratic-tutor",
       "license": "MIT",
+      "official": true,
       "category": "Knowledge & Discovery",
       "labels": [
-        "learning",
-        "tutoring",
-        "socratic"
+        "learning"
       ],
       "description": "Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading.",
       "status": "synced",
@@ -492,9 +493,8 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "discovery"
       ],
       "description": "Have the agent interrogate my plan and surface hidden decisions before touching code.",
@@ -547,9 +547,8 @@
       "sync": "vendor",
       "category": "Engineering & Architecture",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "architecture",
         "glossary"
       ],
@@ -603,9 +602,8 @@
       "sync": "vendor",
       "category": "Engineering & Architecture",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "architecture",
         "deep-modules"
       ],
@@ -659,9 +657,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "testing"
       ],
       "description": "Red-green-refactor loop for core business logic and deterministic engines.",
@@ -714,9 +711,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "debugging"
       ],
       "description": "Structured root-cause diagnosis loop for tricky bugs and performance regressions.",
@@ -769,9 +765,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "review"
       ],
       "description": "Dual-axis branch/PR review checking both repo standards and spec fidelity.",
@@ -824,9 +819,7 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
         "planning"
       ],
       "description": "Turn a rough idea or interview into a tight implementation spec.",
@@ -879,9 +872,7 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
         "planning"
       ],
       "description": "Slice a spec into small, independently shippable vertical tickets.",
@@ -934,9 +925,8 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "execution"
       ],
       "description": "Execute a written spec systematically against its acceptance criteria.",
@@ -989,9 +979,8 @@
       "sync": "vendor",
       "category": "Design & Motion",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "prototyping"
       ],
       "description": "Spin up a fast throwaway prototype to sanity-check UI feel or state logic.",
@@ -1044,9 +1033,8 @@
       "sync": "vendor",
       "category": "Knowledge & Discovery",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "research"
       ],
       "description": "Investigate APIs and primary docs thoroughly and capture findings in markdown.",
@@ -1099,9 +1087,8 @@
       "sync": "vendor",
       "category": "Engineering & Architecture",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "git"
       ],
       "description": "Write clear, scannable pull request descriptions.",
@@ -1154,9 +1141,8 @@
       "sync": "vendor",
       "category": "Knowledge & Discovery",
       "labels": [
-        "big-three",
         "daily-driver",
-        "upfront-alignment",
+        "planning",
         "meta",
         "skills"
       ],
@@ -1210,7 +1196,6 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "sdlc",
         "production",
         "prd"
@@ -1265,7 +1250,6 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "sdlc",
         "production",
         "planning"
@@ -1320,7 +1304,6 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "sdlc",
         "production",
         "execution"
@@ -1375,7 +1358,6 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "sdlc",
         "production",
         "quality-bar"
@@ -1430,7 +1412,6 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
         "sdlc",
         "production",
         "adversarial-review"
@@ -1485,7 +1466,6 @@
       "sync": "vendor",
       "category": "Engineering & Architecture",
       "labels": [
-        "big-three",
         "sdlc",
         "production",
         "web-perf",
@@ -1541,7 +1521,6 @@
       "sync": "vendor",
       "category": "Engineering & Architecture",
       "labels": [
-        "big-three",
         "sdlc",
         "production",
         "refactoring"
@@ -1596,7 +1575,6 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
         "sdlc",
         "production",
         "security"
@@ -1651,7 +1629,6 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
         "sdlc",
         "production",
         "release"
@@ -1706,9 +1683,8 @@
       "sync": "vendor",
       "category": "Engineering & Architecture",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "architecture"
       ],
       "description": "Think deeply through system boundaries and trade-offs before large structural changes.",
@@ -1761,9 +1737,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "migrations",
         "risk"
       ],
@@ -1817,9 +1792,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "adversarial-review",
         "multi-model"
       ],
@@ -1873,9 +1847,8 @@
       "sync": "vendor",
       "category": "Engineering & Architecture",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "formal-verification",
         "tla-plus"
       ],
@@ -1929,9 +1902,8 @@
       "sync": "vendor",
       "category": "SDLC & Planning",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "prompting",
         "craft"
       ],
@@ -1985,9 +1957,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "daily-driver",
         "writing"
       ],
@@ -2041,9 +2012,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "multi-agent"
       ],
       "description": "Coordinate parallel agents on complex multi-part investigations or builds.",
@@ -2096,9 +2066,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "multi-model",
         "review"
       ],
@@ -2152,9 +2121,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "evidence"
       ],
       "description": "Require real runtime evidence against the running app rather than trusting green unit tests alone.",
@@ -2207,9 +2175,8 @@
       "sync": "vendor",
       "category": "Verification & Review",
       "labels": [
-        "big-three",
-        "verification",
         "cursor",
+        "verification",
         "debugging"
       ],
       "description": "Enforce fixing underlying failure mechanisms instead of patching symptoms.",
@@ -2263,7 +2230,6 @@
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion",
         "ui"
       ],
@@ -2300,7 +2266,6 @@
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion",
         "web"
       ],
@@ -2337,7 +2302,6 @@
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion",
         "mobile",
         "expo"
@@ -2375,7 +2339,6 @@
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion",
         "perf"
       ],
@@ -2412,7 +2375,6 @@
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion"
       ],
       "description": "Sequence multi-element motion transitions so screens feel cohesive rather than noisy.",
@@ -2448,7 +2410,6 @@
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion",
         "mobile",
         "interaction"
@@ -2486,7 +2447,6 @@
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion",
         "ios",
         "craft"
@@ -2524,7 +2484,6 @@
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion",
         "mobile",
         "ios"
@@ -2562,7 +2521,6 @@
       "category": "Verification & Review",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion",
         "ui-qa"
       ],
@@ -2599,7 +2557,6 @@
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
-        "design-eng",
         "motion",
         "ui",
         "architecture"
@@ -2637,7 +2594,7 @@
       "category": "Design & Motion",
       "labels": [
         "isometric",
-        "interactive-svg",
+        "svg",
         "visuals"
       ],
       "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement.",
@@ -2664,8 +2621,8 @@
       "labels": [
         "taste",
         "design-eng",
-        "visual-reference",
-        "canvas"
+        "canvas",
+        "visual-reference"
       ],
       "description": "Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements.",
       "upstreamDescription": "Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, signature moment and key elements, for an agent to build from. Use when asked to extract, capture or study a style, to build \"in the style of\" something, or when building with a canvas already in taste/.",
@@ -2710,9 +2667,9 @@
       "labels": [
         "daily-driver",
         "postgres",
-        "rls",
         "supabase",
-        "auth"
+        "auth",
+        "rls"
       ],
       "description": "Work across Supabase Auth, SSR cookies, Edge Functions, Storage, and Realtime safely.",
       "upstreamDescription": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, SvelteKit, Astro, Remix; auth issues (login, logout, sessions, JWT, cookies, getSession, getUser, getClaims, RLS); Supabase CLI or MCP server; schema changes, migrations, declarative schemas, security audits, Postgres extensions (pg_graphql, pg_cron, pg_vector); debugging and troubleshooting errors or unexpected behavior on Supabase projects (HTTP errors, Postgres errors, RLS surprises, permission denied, schema cache issues, timeouts, Edge Function crashes, Realtime drops, Storage failures) and reading or querying logs (Logs Explorer, ClickHouse).",
@@ -2738,7 +2695,6 @@
       "labels": [
         "daily-driver",
         "postgres",
-        "rls",
         "sql"
       ],
       "description": "Always load before altering tables, writing migrations, indexing, or auditing RLS policies.",
@@ -2764,7 +2720,7 @@
       "category": "Cloud & Data",
       "labels": [
         "infra",
-        "deployment",
+        "deploy",
         "railway"
       ],
       "description": "Provision services, configure env vars, debug build failures, and inspect logs on Railway.",
@@ -2789,9 +2745,9 @@
       "sync": "vendor",
       "category": "Knowledge & Discovery",
       "labels": [
+        "vaults",
+        "cli",
         "obsidian",
-        "pkm",
-        "markdown",
         "notes"
       ],
       "description": "Write and edit Obsidian Flavored Markdown with wikilinks, callouts, and frontmatter.",
@@ -2816,9 +2772,9 @@
       "sync": "vendor",
       "category": "Knowledge & Discovery",
       "labels": [
+        "vaults",
+        "cli",
         "obsidian",
-        "pkm",
-        "markdown",
         "databases"
       ],
       "description": "Build structured .base database views, filters, and formulas inside Obsidian.",
@@ -2843,10 +2799,9 @@
       "sync": "vendor",
       "category": "Knowledge & Discovery",
       "labels": [
-        "obsidian",
-        "pkm",
-        "markdown",
-        "cli"
+        "vaults",
+        "cli",
+        "obsidian"
       ],
       "description": "Search, update, and automate my Obsidian vault directly from the command line.",
       "upstreamDescription": "Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with commands to reload plugins, run JavaScript, capture errors, take screenshots, and inspect the DOM. Use when the user asks to interact with their Obsidian vault, manage notes, search vault content, perform vault operations from the command line, or develop and debug Obsidian plugins and themes.",
@@ -2870,9 +2825,9 @@
       "sync": "vendor",
       "category": "Knowledge & Discovery",
       "labels": [
+        "vaults",
+        "cli",
         "obsidian",
-        "pkm",
-        "markdown",
         "sync"
       ],
       "description": "Run Obsidian Sync and Publish headlessly in CLI or CI workflows.",
@@ -2897,9 +2852,9 @@
       "sync": "vendor",
       "category": "Knowledge & Discovery",
       "labels": [
+        "vaults",
+        "cli",
         "obsidian",
-        "pkm",
-        "markdown",
         "canvas"
       ],
       "description": "Create and edit spatial .canvas boards for architecture and visual thinking.",
@@ -2924,9 +2879,8 @@
       "sync": "vendor",
       "category": "Knowledge & Discovery",
       "labels": [
-        "obsidian",
-        "pkm",
-        "markdown",
+        "vaults",
+        "cli",
         "extraction",
         "research"
       ],
@@ -2952,9 +2906,8 @@
       "sync": "vendor",
       "category": "Knowledge & Discovery",
       "labels": [
-        "obsidian",
-        "pkm",
-        "markdown",
+        "vaults",
+        "cli",
         "templates"
       ],
       "description": "Render structured JSON/CSV or Defuddle output into clean templated markdown notes.",
@@ -2980,8 +2933,6 @@
       "category": "Knowledge & Discovery",
       "labels": [
         "learning",
-        "tutoring",
-        "socratic",
         "mastery",
         "teach"
       ],

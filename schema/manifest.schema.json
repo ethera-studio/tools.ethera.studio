@@ -29,6 +29,10 @@
           "url": { "type": "string" },
           "installCommand": { "type": "string" },
           "license": { "type": "string" },
+          "official": {
+            "type": "boolean",
+            "description": "True when the upstream repository is maintained by an official company/organization."
+          },
           "category": { "type": "string" },
           "labels": {
             "type": "array",
