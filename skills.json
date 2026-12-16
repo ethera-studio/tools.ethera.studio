@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:24:48.930Z",
+  "generatedAt": "2026-12-16T19:32:42.411Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
   "installCommand": "npx skills add tonyethera/skills",
   "stats": {
     "totalSources": 11,
-    "totalSkills": 55,
+    "totalSkills": 69,
     "totalResources": 7,
     "byCategory": {
       "SDLC & Planning": 10,
-      "Engineering & Architecture": 7,
-      "Verification & Review": 13,
-      "Design & Motion": 12,
+      "Engineering & Architecture": 8,
+      "Verification & Review": 15,
+      "Design & Motion": 23,
       "Knowledge & Discovery": 10,
       "Cloud & Data": 3
     },
@@ -309,7 +309,7 @@
       "subdir": "skills",
       "url": "https://github.com/ibelick/skills/tree/main/skills",
       "repoUrl": "https://github.com/ibelick/skills",
-      "installCommand": "npx skills add tonyethera/skills -s extract-taste",
+      "installCommand": "npx skills add tonyethera/skills -s baseline-ui component-canvas create-canvas create-design-md device-frames extract-taste filming-software fixing-accessibility fixing-metadata fixing-motion-performance improve-ui photographing-software refine-taste session-reels ui-skills-root",
       "license": "MIT",
       "official": false,
       "tag": "Design",
@@ -318,13 +318,27 @@
         "taste",
         "design-eng"
       ],
-      "description": "Design-engineering and visual taste workflows from Julien Thibeaut (ibelick) for extracting real code references and refining interfaces.",
+      "description": "Full design-engineering toolkit from Julien Thibeaut (ibelick): taste extraction and refinement, UI audits, spatial canvases, product photography/film, accessibility, metadata, and motion perf.",
       "status": "synced",
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "commitDate": "2026-12-11T09:53:32+01:00",
-      "lastSynced": "2026-12-16T12:50:55.968Z",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
       "skillNames": [
-        "extract-taste"
+        "baseline-ui",
+        "component-canvas",
+        "create-canvas",
+        "create-design-md",
+        "device-frames",
+        "extract-taste",
+        "filming-software",
+        "fixing-accessibility",
+        "fixing-metadata",
+        "fixing-motion-performance",
+        "improve-ui",
+        "photographing-software",
+        "refine-taste",
+        "session-reels",
+        "ui-skills-root"
       ],
       "resources": [
         {
@@ -366,7 +380,7 @@
       "description": "Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion.",
       "status": "reference",
       "commitSha": null,
-      "lastSynced": "2026-12-16T19:24:48.930Z",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
       "skillNames": [],
       "resources": []
     },
@@ -2664,6 +2678,241 @@
       "resources": []
     },
     {
+      "name": "baseline-ui",
+      "upstreamName": "baseline-ui",
+      "frontmatterName": "baseline-ui",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Polish",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "ui",
+        "cleanup"
+      ],
+      "description": "Fast deslop pass on UI code fixing spacing, hierarchy, typography, and small layout issues.",
+      "upstreamDescription": "Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass.",
+      "skillPath": "skills/baseline-ui/SKILL.md",
+      "upstreamPath": "skills/baseline-ui",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/baseline-ui",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "component-canvas",
+      "upstreamName": "component-canvas",
+      "frontmatterName": "component-canvas",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "canvas",
+        "components"
+      ],
+      "description": "Build a full-screen pan-and-zoom canvas to inspect existing UI components and their variants side by side.",
+      "upstreamDescription": "Build a full-screen, interactive canvas to explore existing UI components and their variants with pan and zoom.",
+      "skillPath": "skills/component-canvas/SKILL.md",
+      "upstreamPath": "skills/component-canvas",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/component-canvas",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "create-canvas",
+      "upstreamName": "create-canvas",
+      "frontmatterName": "create-canvas",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "canvas",
+        "exploration"
+      ],
+      "description": "Build a freeform interactive canvas to explore, compare, and iterate on visual or product concepts.",
+      "upstreamDescription": "Build a freeform canvas to explore, compare, and iterate on anything.",
+      "skillPath": "skills/create-canvas/SKILL.md",
+      "upstreamPath": "skills/create-canvas",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/create-canvas",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "create-design-md",
+      "upstreamName": "create-design-md",
+      "frontmatterName": "create-design-md",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "design-system",
+        "tokens"
+      ],
+      "description": "Reconstruct a repo or site's visual system, design tokens, and UI guidance into a persistent DESIGN.md for agents.",
+      "upstreamDescription": "Create or update a DESIGN.md from an existing product repository or public website. Use when asked to document an interface's design language, reconstruct its visual system, extract design tokens and guidance from current evidence, or give coding agents persistent UI context. Do not modify product source or promote accidental implementation patterns into design decisions.",
+      "skillPath": "skills/create-design-md/SKILL.md",
+      "upstreamPath": "skills/create-design-md",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/create-design-md",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "device-frames",
+      "upstreamName": "device-frames",
+      "frontmatterName": "device-frames",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Media",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "mockups",
+        "launch"
+      ],
+      "description": "Place screenshots, recordings, or live UI inside realistic phone, tablet, laptop, monitor, or browser frames.",
+      "upstreamDescription": "Create device-framed screenshots, product images, videos, or live UI mockups. Use when placing an image, recording, webpage, or component inside a phone, foldable, tablet, watch, laptop, monitor, or browser frame, including App Store-style visuals and launch videos.",
+      "skillPath": "skills/device-frames/SKILL.md",
+      "upstreamPath": "skills/device-frames",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/device-frames",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
       "name": "extract-taste",
       "upstreamName": "extract-taste",
       "frontmatterName": "extract-taste",
@@ -2676,8 +2925,7 @@
       "labels": [
         "taste",
         "design-eng",
-        "canvas",
-        "visual-reference"
+        "canvas"
       ],
       "description": "Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements.",
       "upstreamDescription": "Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, signature moment and key elements, for an agent to build from. Use when asked to extract, capture or study a style, to build \"in the style of\" something, or when building with a canvas already in taste/.",
@@ -2688,7 +2936,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:50:55.968Z",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
       "resources": [
         {
           "id": "ui-skills-extract-taste",
@@ -2707,6 +2955,428 @@
           "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
           "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
           "inherited": false
+        }
+      ]
+    },
+    {
+      "name": "filming-software",
+      "upstreamName": "filming-software",
+      "frontmatterName": "filming-software",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Motion",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "video",
+        "launch"
+      ],
+      "description": "Shoot product films and launch loops of software on real screens through a moving lens, rendered frame by frame to MP4.",
+      "upstreamDescription": "Make a product film of software — a website or app filmed on a real screen through a real lens, as a sequence of moving shots joined by hard cuts, rendered frame by frame to MP4. Use for launch videos, product films, feature trailers, hero loops, teasers and social clips that should look filmed rather than screen-recorded or animated, including scrolling pages, push-ins, slides, rack focus, multi-page tours and screen recordings played on a device.",
+      "skillPath": "skills/filming-software/SKILL.md",
+      "upstreamPath": "skills/filming-software",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/filming-software",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "fixing-accessibility",
+      "upstreamName": "fixing-accessibility",
+      "frontmatterName": "fixing-accessibility",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "A11y",
+      "category": "Verification & Review",
+      "labels": [
+        "taste",
+        "design-eng",
+        "accessibility",
+        "wcag"
+      ],
+      "description": "Audit and fix ARIA labels, keyboard navigation, focus management, contrast, and WCAG issues.",
+      "upstreamDescription": "Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding interactive controls, forms, dialogs, or reviewing WCAG compliance.",
+      "skillPath": "skills/fixing-accessibility/SKILL.md",
+      "upstreamPath": "skills/fixing-accessibility",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/fixing-accessibility",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "fixing-metadata",
+      "upstreamName": "fixing-metadata",
+      "frontmatterName": "fixing-metadata",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "SEO",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "taste",
+        "design-eng",
+        "metadata",
+        "og"
+      ],
+      "description": "Audit and fix page titles, meta descriptions, canonicals, Open Graph tags, Twitter cards, favicons, and JSON-LD.",
+      "upstreamDescription": "Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and robots directives. Use when adding SEO metadata, fixing social share previews, reviewing Open Graph tags, setting up canonical URLs, or shipping new pages that need correct meta tags.",
+      "skillPath": "skills/fixing-metadata/SKILL.md",
+      "upstreamPath": "skills/fixing-metadata",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/fixing-metadata",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "fixing-motion-performance",
+      "upstreamName": "fixing-motion-performance",
+      "frontmatterName": "fixing-motion-performance",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Perf",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "motion",
+        "perf"
+      ],
+      "description": "Audit and fix layout thrashing, non-composited animations, scroll-linked jank, and expensive blur effects.",
+      "upstreamDescription": "Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutter, transitions jank, or reviewing CSS/JS animation performance.",
+      "skillPath": "skills/fixing-motion-performance/SKILL.md",
+      "upstreamPath": "skills/fixing-motion-performance",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/fixing-motion-performance",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "improve-ui",
+      "upstreamName": "improve-ui",
+      "frontmatterName": "improve-ui",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Review",
+      "category": "Verification & Review",
+      "labels": [
+        "taste",
+        "design-eng",
+        "ui-audit",
+        "design-system"
+      ],
+      "description": "Read-only UI audit against a product's own design evidence producing self-contained improvement plans without losing identity.",
+      "upstreamDescription": "Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contained implementation plans for another agent. Strictly read-only on product source. Use when asked to review, refine, improve, or clean up an interface without replacing its identity; investigate design-system drift; or prepare a design handoff.",
+      "skillPath": "skills/improve-ui/SKILL.md",
+      "upstreamPath": "skills/improve-ui",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/improve-ui",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "photographing-software",
+      "upstreamName": "photographing-software",
+      "frontmatterName": "photographing-software",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Media",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "photography",
+        "launch"
+      ],
+      "description": "Create photographic images of software on real devices with camera depth of field, room light, and film finish.",
+      "upstreamDescription": "Create photographic images of software — a website or app shown on a real-looking laptop, display, tablet or phone, shot through a camera with depth of field, room light and film finish. Use for product photos, launch visuals, hero images and social posts that should look photographed rather than mocked up, including close-ups of UI text, three-quarter desk shots and full-device shots.",
+      "skillPath": "skills/photographing-software/SKILL.md",
+      "upstreamPath": "skills/photographing-software",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/photographing-software",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "refine-taste",
+      "upstreamName": "refine-taste",
+      "frontmatterName": "refine-taste",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "iteration"
+      ],
+      "description": "Iterate a taste canvas closer to its source (v2, v3...) by comparing pieces against the original and steering from canvas comments.",
+      "upstreamDescription": "Bring a taste canvas closer to its source, one version at a time: each run compares every piece with the original, fixes what differs most, and saves it as v2, v3 … Comments on the canvas steer the next version. Use when asked to refine, improve, iterate on or remix a taste canvas in taste/.",
+      "skillPath": "skills/refine-taste/SKILL.md",
+      "upstreamPath": "skills/refine-taste",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/refine-taste",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "session-reels",
+      "upstreamName": "session-reels",
+      "frontmatterName": "session-reels",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Media",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "recap",
+        "video"
+      ],
+      "description": "Turn past coding-agent sessions into a swipeable local web feed of short visual build reels exportable to MP4.",
+      "upstreamDescription": "Turn past coding-agent sessions into a swipeable web feed of short visual reels, one session = one reel, showing everything you've built. Opens a local page to swipe, replay and export each reel as MP4. Use when someone wants to see, browse or show what they built, a visual history of their work, a recap or highlight reel of sessions, \"what did I build this week\", or a clip to post.",
+      "skillPath": "skills/session-reels/SKILL.md",
+      "upstreamPath": "skills/session-reels",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/session-reels",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
+        }
+      ]
+    },
+    {
+      "name": "ui-skills-root",
+      "upstreamName": "ui-skills-root",
+      "frontmatterName": "ui-skills-root",
+      "sourceId": "ibelick",
+      "sourceName": "ibelick Skills",
+      "kind": "skill-repo",
+      "sync": "vendor",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "taste",
+        "design-eng",
+        "constraints",
+        "cli"
+      ],
+      "description": "Select the smallest useful UI Skills context through the ui-skills CLI before starting UI work.",
+      "upstreamDescription": "Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI.",
+      "skillPath": "skills/ui-skills-root/SKILL.md",
+      "upstreamPath": "skills/ui-skills-root",
+      "repoUrl": "https://github.com/ibelick/skills",
+      "upstreamUrl": "https://github.com/ibelick/skills/tree/main/skills/ui-skills-root",
+      "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-16T19:32:42.411Z",
+      "resources": [
+        {
+          "id": "ui-skills-extract-taste",
+          "title": "ui-skills — extract-taste (ibelick)",
+          "shortTitle": "extract-taste on ui-skills.com",
+          "type": "docs",
+          "url": "https://www.ui-skills.com/skills/ibelick/extract-taste",
+          "tip": "Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components.",
+          "inherited": true
+        },
+        {
+          "id": "ras-mic-ui-design-solved",
+          "title": "UI Design Is Solved",
+          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
+          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages.",
+          "inherited": true
         }
       ]
     },

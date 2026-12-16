@@ -386,14 +386,87 @@
       "tag": "Design",
       "category": "Design & Motion",
       "labels": ["taste", "design-eng"],
-      "description": "Design-engineering and visual taste workflows from Julien Thibeaut (ibelick) for extracting real code references and refining interfaces.",
+      "description": "Full design-engineering toolkit from Julien Thibeaut (ibelick): taste extraction and refinement, UI audits, spatial canvases, product photography/film, accessibility, metadata, and motion perf.",
       "sync": "vendor",
-      "include": ["extract-taste"],
+      "include": "*",
       "skills": {
         "extract-taste": {
           "tag": "Design",
-          "labels": ["taste", "canvas", "visual-reference"],
+          "labels": ["taste", "canvas"],
           "description": "Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements."
+        },
+        "refine-taste": {
+          "tag": "Design",
+          "labels": ["taste", "iteration"],
+          "description": "Iterate a taste canvas closer to its source (v2, v3...) by comparing pieces against the original and steering from canvas comments."
+        },
+        "baseline-ui": {
+          "tag": "Polish",
+          "labels": ["ui", "cleanup"],
+          "description": "Fast deslop pass on UI code fixing spacing, hierarchy, typography, and small layout issues."
+        },
+        "improve-ui": {
+          "tag": "Review",
+          "category": "Verification & Review",
+          "labels": ["ui-audit", "design-system"],
+          "description": "Read-only UI audit against a product's own design evidence producing self-contained improvement plans without losing identity."
+        },
+        "create-design-md": {
+          "tag": "Design",
+          "labels": ["design-system", "tokens"],
+          "description": "Reconstruct a repo or site's visual system, design tokens, and UI guidance into a persistent DESIGN.md for agents."
+        },
+        "component-canvas": {
+          "tag": "Design",
+          "labels": ["canvas", "components"],
+          "description": "Build a full-screen pan-and-zoom canvas to inspect existing UI components and their variants side by side."
+        },
+        "create-canvas": {
+          "tag": "Design",
+          "labels": ["canvas", "exploration"],
+          "description": "Build a freeform interactive canvas to explore, compare, and iterate on visual or product concepts."
+        },
+        "device-frames": {
+          "tag": "Media",
+          "labels": ["mockups", "launch"],
+          "description": "Place screenshots, recordings, or live UI inside realistic phone, tablet, laptop, monitor, or browser frames."
+        },
+        "photographing-software": {
+          "tag": "Media",
+          "labels": ["photography", "launch"],
+          "description": "Create photographic images of software on real devices with camera depth of field, room light, and film finish."
+        },
+        "filming-software": {
+          "tag": "Motion",
+          "labels": ["video", "launch"],
+          "description": "Shoot product films and launch loops of software on real screens through a moving lens, rendered frame by frame to MP4."
+        },
+        "session-reels": {
+          "tag": "Media",
+          "labels": ["recap", "video"],
+          "description": "Turn past coding-agent sessions into a swipeable local web feed of short visual build reels exportable to MP4."
+        },
+        "fixing-accessibility": {
+          "tag": "A11y",
+          "category": "Verification & Review",
+          "labels": ["accessibility", "wcag"],
+          "description": "Audit and fix ARIA labels, keyboard navigation, focus management, contrast, and WCAG issues."
+        },
+        "fixing-metadata": {
+          "tag": "SEO",
+          "category": "Engineering & Architecture",
+          "labels": ["metadata", "og"],
+          "description": "Audit and fix page titles, meta descriptions, canonicals, Open Graph tags, Twitter cards, favicons, and JSON-LD."
+        },
+        "fixing-motion-performance": {
+          "tag": "Perf",
+          "labels": ["motion", "perf"],
+          "description": "Audit and fix layout thrashing, non-composited animations, scroll-linked jank, and expensive blur effects."
+        },
+        "ui-skills-root": {
+          "tag": "Design",
+          "labels": ["constraints", "cli"],
+          "description": "Select the smallest useful UI Skills context through the ui-skills CLI before starting UI work."
         }
       }
     },
