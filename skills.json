@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T20:24:33.561Z",
+  "generatedAt": "2026-12-16T20:33:35.426Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
@@ -8,7 +8,7 @@
   "stats": {
     "totalSources": 10,
     "totalSkills": 69,
-    "totalDirectories": 1,
+    "totalDirectories": 9,
     "byCategory": {
       "SDLC & Planning": 10,
       "Engineering & Architecture": 8,
@@ -2206,6 +2206,70 @@
       "url": "https://www.ui-skills.com",
       "author": "Julien Thibeaut (ibelick)",
       "description": "Curated design-engineering skills directory, npx ui-skills CLI, MCP server, and UI Playbook."
+    },
+    {
+      "id": "skills-sh",
+      "title": "skills.sh",
+      "shortTitle": "skills.sh",
+      "url": "https://skills.sh",
+      "author": "Vercel Labs",
+      "description": "Open agent skills directory and leaderboard powering the npx skills add ecosystem."
+    },
+    {
+      "id": "agentskills-io",
+      "title": "Agent Skills",
+      "shortTitle": "agentskills.io",
+      "url": "https://agentskills.io",
+      "author": "Agent Skills",
+      "description": "Open SKILL.md specification and standard adopted across Claude Code, Codex, Cursor, and Gemini CLI."
+    },
+    {
+      "id": "getdesign-md",
+      "title": "getdesign.md",
+      "shortTitle": "getdesign.md",
+      "url": "https://getdesign.md",
+      "author": "getdesign.md",
+      "description": "Curated collection of DESIGN.md design-system breakdowns from top sites to drop into coding agents."
+    },
+    {
+      "id": "21st-dev",
+      "title": "21st.dev",
+      "shortTitle": "21st.dev",
+      "url": "https://21st.dev",
+      "author": "21st.dev",
+      "description": "Production React and Tailwind component registry with MCP and agent skills built for design engineers."
+    },
+    {
+      "id": "context7",
+      "title": "Context7",
+      "shortTitle": "context7.com",
+      "url": "https://context7.com",
+      "author": "Upstash",
+      "description": "Live, version-specific library documentation directory and MCP server for coding agents."
+    },
+    {
+      "id": "smithery",
+      "title": "Smithery",
+      "shortTitle": "smithery.ai",
+      "url": "https://smithery.ai",
+      "author": "Smithery",
+      "description": "Public registry, hosting platform, and CLI installer for Model Context Protocol (MCP) servers."
+    },
+    {
+      "id": "cursor-directory",
+      "title": "Cursor Directory",
+      "shortTitle": "cursor.directory",
+      "url": "https://cursor.directory",
+      "author": "Cursor Directory",
+      "description": "Community directory of stack-specific coding rules, prompts, and MCP setups."
+    },
+    {
+      "id": "mcp-so",
+      "title": "MCP.so",
+      "shortTitle": "mcp.so",
+      "url": "https://mcp.so",
+      "author": "MCP.so",
+      "description": "Searchable directory of official and community Model Context Protocol (MCP) servers."
     }
   ]
 }
