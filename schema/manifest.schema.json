@@ -33,6 +33,10 @@
             "type": "boolean",
             "description": "True when the upstream repository is maintained by an official company/organization."
           },
+          "tag": {
+            "type": "string",
+            "description": "Primary short display tag for the source row (e.g., SDLC, Design, Motion, Data, Infra)."
+          },
           "category": { "type": "string" },
           "labels": {
             "type": "array",
@@ -66,6 +70,7 @@
             "additionalProperties": {
               "type": "object",
               "properties": {
+                "tag": { "type": "string" },
                 "description": { "type": "string" },
                 "labels": {
                   "type": "array",

@@ -19,6 +19,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
+      "tag": "SDLC",
       "category": "SDLC & Planning",
       "labels": ["daily-driver", "planning"],
       "description": "Small, composable skills for getting aligned on what we are building before writing code. My go-to when a problem is fuzzy or on long-lived codebases where domain design matters.",
@@ -40,62 +41,75 @@
       ],
       "skills": {
         "grill-me": {
+          "tag": "Planning",
           "labels": ["daily-driver", "discovery"],
           "description": "Have the agent interrogate my plan and surface hidden decisions before touching code."
         },
         "domain-modeling": {
+          "tag": "Architecture",
           "category": "Engineering & Architecture",
           "labels": ["architecture", "glossary"],
           "description": "Sharpen shared terminology, GLOSSARY.md, and ADRs so the codebase and agents speak one language."
         },
         "codebase-design": {
+          "tag": "Architecture",
           "category": "Engineering & Architecture",
           "labels": ["architecture", "deep-modules"],
           "description": "Design deep modules and clean seams before abstracting or refactoring."
         },
         "tdd": {
+          "tag": "Testing",
           "category": "Verification & Review",
           "labels": ["daily-driver", "testing"],
           "description": "Red-green-refactor loop for core business logic and deterministic engines."
         },
         "diagnosing-bugs": {
+          "tag": "Debugging",
           "category": "Verification & Review",
           "labels": ["debugging"],
           "description": "Structured root-cause diagnosis loop for tricky bugs and performance regressions."
         },
         "code-review": {
+          "tag": "Review",
           "category": "Verification & Review",
           "labels": ["review"],
           "description": "Dual-axis branch/PR review checking both repo standards and spec fidelity."
         },
         "to-spec": {
+          "tag": "Planning",
           "labels": ["planning"],
           "description": "Turn a rough idea or interview into a tight implementation spec."
         },
         "to-tickets": {
+          "tag": "Planning",
           "labels": ["planning"],
           "description": "Slice a spec into small, independently shippable vertical tickets."
         },
         "implement-spec": {
+          "tag": "Build",
           "labels": ["execution"],
           "description": "Execute a written spec systematically against its acceptance criteria."
         },
         "prototype": {
+          "tag": "Design",
           "category": "Design & Motion",
           "labels": ["prototyping"],
           "description": "Spin up a fast throwaway prototype to sanity-check UI feel or state logic."
         },
         "research": {
+          "tag": "Research",
           "category": "Knowledge & Discovery",
           "labels": ["research"],
           "description": "Investigate APIs and primary docs thoroughly and capture findings in markdown."
         },
         "pr": {
+          "tag": "Shipping",
           "category": "Engineering & Architecture",
           "labels": ["git"],
           "description": "Write clear, scannable pull request descriptions."
         },
         "writing-for-agents": {
+          "tag": "Agents",
           "category": "Knowledge & Discovery",
           "labels": ["meta", "skills"],
           "description": "Author and tighten my own SKILL.md, AGENTS.md, and CLAUDE.md instructions."
@@ -110,6 +124,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
+      "tag": "SDLC",
       "category": "SDLC & Planning",
       "labels": ["sdlc", "production"],
       "description": "Full 6-stage SDLC (Define, Plan, Build, Verify, Review, Ship) with anti-rationalization tables and reviewer personas. Reach for this on production builds, team shipping, security hardening, and web perf.",
@@ -127,42 +142,51 @@
       ],
       "skills": {
         "spec-driven-development": {
+          "tag": "Planning",
           "labels": ["sdlc", "prd"],
           "description": "Draft a structured PRD covering objectives, boundaries, code style, and testing before building."
         },
         "planning-and-task-breakdown": {
+          "tag": "Planning",
           "labels": ["sdlc", "planning"],
           "description": "Break a PRD into atomic, verifiable tasks with clear acceptance criteria."
         },
         "incremental-implementation": {
+          "tag": "Build",
           "labels": ["sdlc", "execution"],
           "description": "Ship one thin vertical slice at a time with test-verify-commit discipline."
         },
         "constraint-driven-development": {
+          "tag": "Planning",
           "labels": ["sdlc", "quality-bar"],
           "description": "Interview and lock in explicit quality constraints into constraints.md up front."
         },
         "doubt-driven-development": {
+          "tag": "Review",
           "category": "Verification & Review",
           "labels": ["adversarial-review", "production"],
           "description": "Adversarial fresh-context review (claim -> extract -> doubt -> reconcile) on high-stakes decisions."
         },
         "performance-optimization": {
+          "tag": "Perf",
           "category": "Engineering & Architecture",
           "labels": ["web-perf", "core-web-vitals"],
           "description": "Audit and optimize frontend load speed, rendering performance, and Core Web Vitals."
         },
         "code-simplification": {
+          "tag": "Refactor",
           "category": "Engineering & Architecture",
           "labels": ["refactoring"],
           "description": "Simplify complex working code using Chesterton's fence discipline before deleting anything."
         },
         "security-and-hardening": {
+          "tag": "Security",
           "category": "Verification & Review",
           "labels": ["security", "production"],
           "description": "Run a pre-launch security hardening pass on auth, inputs, and irreversible paths."
         },
         "shipping-and-launch": {
+          "tag": "Shipping",
           "labels": ["sdlc", "release"],
           "description": "Final pre-release checklist covering rollout, observability, and launch readiness."
         }
@@ -177,6 +201,7 @@
       "subdir": "pstack/skills",
       "license": "MIT",
       "official": true,
+      "tag": "SDLC",
       "category": "Verification & Review",
       "labels": ["cursor", "verification"],
       "description": "Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works.",
@@ -195,45 +220,55 @@
       ],
       "skills": {
         "architect": {
+          "tag": "Architecture",
           "category": "Engineering & Architecture",
           "labels": ["architecture"],
           "description": "Think deeply through system boundaries and trade-offs before large structural changes."
         },
         "blast-radius": {
+          "tag": "Review",
           "labels": ["migrations", "risk"],
           "description": "Map every caller, dependency, and risk zone before touching shared infrastructure or migrations."
         },
         "interrogate": {
+          "tag": "Review",
           "labels": ["adversarial-review", "multi-model"],
           "description": "Adversarial multi-model stress test on a change or design where only findings proven by a real run survive."
         },
         "statechart": {
+          "tag": "Verification",
           "category": "Engineering & Architecture",
           "labels": ["formal-verification", "tla-plus"],
           "description": "Check a TLA+ model or Lean 4 proof and render state transitions and counterexamples as Mermaid diagrams."
         },
         "sharpen": {
+          "tag": "Planning",
           "category": "SDLC & Planning",
           "labels": ["prompting", "craft"],
           "description": "Make a task deeper rather than bigger by rewriting the prompt from a top-practitioner angle."
         },
         "unslop": {
+          "tag": "Writing",
           "labels": ["daily-driver", "writing"],
           "description": "Cut AI tells and sterile phrasing from commit messages, PR descriptions, docs, and human-facing copy."
         },
         "swarm": {
+          "tag": "Agents",
           "labels": ["multi-agent"],
           "description": "Coordinate parallel agents on complex multi-part investigations or builds."
         },
         "arena": {
+          "tag": "Review",
           "labels": ["multi-model", "review"],
           "description": "Run multi-axis / multi-model competitive reviews when stakes are high."
         },
         "principle-prove-it-works": {
+          "tag": "Verification",
           "labels": ["verification", "evidence"],
           "description": "Require real runtime evidence against the running app rather than trusting green unit tests alone."
         },
         "principle-fix-root-causes": {
+          "tag": "Debugging",
           "labels": ["debugging"],
           "description": "Enforce fixing underlying failure mechanisms instead of patching symptoms."
         }
@@ -247,6 +282,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
+      "tag": "Motion",
       "category": "Design & Motion",
       "labels": ["daily-driver", "motion"],
       "description": "Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy.",
@@ -265,43 +301,53 @@
       ],
       "skills": {
         "emil-design-eng": {
+          "tag": "Design",
           "labels": ["daily-driver", "ui"],
           "description": "My baseline design-engineering taste and polish checklist for interactive interfaces."
         },
         "animate": {
+          "tag": "Motion",
           "labels": ["motion", "web"],
           "description": "Craft purposeful, responsive web animations with natural easing and timing."
         },
         "animate-expo": {
+          "tag": "Motion",
           "labels": ["motion", "mobile", "expo"],
           "description": "Build fluid 60fps animations in React Native / Expo apps."
         },
         "animation-performance": {
+          "tag": "Perf",
           "labels": ["motion", "perf"],
           "description": "Keep transitions compositor-friendly and jank-free across desktop and mobile."
         },
         "choreograph": {
+          "tag": "Motion",
           "labels": ["motion"],
           "description": "Sequence multi-element motion transitions so screens feel cohesive rather than noisy."
         },
         "gestures": {
+          "tag": "Interaction",
           "labels": ["mobile", "interaction"],
           "description": "Tune drag, swipe, and spring gesture physics for native-feeling touch interfaces."
         },
         "apple-design": {
+          "tag": "Design",
           "labels": ["ios", "craft"],
           "description": "Apply Apple HIG tactile conventions, spacing, and native visual hierarchy."
         },
         "mobile-native": {
+          "tag": "Mobile",
           "labels": ["mobile", "ios"],
           "description": "Make mobile web and native apps feel genuinely native instead of shrunk desktop sites."
         },
         "break-ui": {
+          "tag": "Testing",
           "category": "Verification & Review",
           "labels": ["ui-qa"],
           "description": "Stress-test UI edge cases: long strings, empty states, overflow, and rapid interaction."
         },
         "pick-ui-library": {
+          "tag": "Design",
           "labels": ["ui", "architecture"],
           "description": "Choose the right accessible primitive and component library for a given product."
         }
@@ -315,6 +361,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": ["isometric", "svg"],
       "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
@@ -322,6 +369,7 @@
       "include": ["hairline-create"],
       "skills": {
         "hairline-create": {
+          "tag": "Design",
           "labels": ["isometric", "visuals"],
           "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement."
         }
@@ -335,6 +383,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": ["taste", "design-eng"],
       "description": "Design-engineering and visual taste workflows from Julien Thibeaut (ibelick) for extracting real code references and refining interfaces.",
@@ -342,6 +391,7 @@
       "include": ["extract-taste"],
       "skills": {
         "extract-taste": {
+          "tag": "Design",
           "labels": ["taste", "canvas", "visual-reference"],
           "description": "Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements."
         }
@@ -355,6 +405,7 @@
       "url": "https://www.ui-skills.com",
       "installCommand": "npx ui-skills",
       "license": "MIT",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": ["constraints", "tailwind"],
       "description": "Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion.",
@@ -369,6 +420,7 @@
       "subdir": "skills",
       "license": "MIT",
       "official": true,
+      "tag": "Data",
       "category": "Cloud & Data",
       "labels": ["daily-driver", "postgres"],
       "description": "Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance.",
@@ -376,10 +428,12 @@
       "include": ["supabase", "supabase-postgres-best-practices"],
       "skills": {
         "supabase": {
+          "tag": "Data",
           "labels": ["supabase", "auth", "rls"],
           "description": "Work across Supabase Auth, SSR cookies, Edge Functions, Storage, and Realtime safely."
         },
         "supabase-postgres-best-practices": {
+          "tag": "Data",
           "labels": ["daily-driver", "postgres", "sql"],
           "description": "Always load before altering tables, writing migrations, indexing, or auditing RLS policies."
         }
@@ -394,6 +448,7 @@
       "subdir": "plugins/railway/skills",
       "license": "MIT",
       "official": true,
+      "tag": "Infra",
       "category": "Cloud & Data",
       "labels": ["infra", "deploy"],
       "description": "Operate Railway services, databases, buckets, domains, and deployments directly from agents.",
@@ -401,6 +456,7 @@
       "include": ["use-railway"],
       "skills": {
         "use-railway": {
+          "tag": "Infra",
           "labels": ["infra", "railway"],
           "description": "Provision services, configure env vars, debug build failures, and inspect logs on Railway."
         }
@@ -415,6 +471,7 @@
       "subdir": "plugins/obsidian/skills",
       "license": "MIT",
       "official": true,
+      "tag": "Knowledge",
       "category": "Knowledge & Discovery",
       "labels": ["vaults", "cli"],
       "description": "Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction.",
@@ -430,30 +487,37 @@
       ],
       "skills": {
         "obsidian-markdown": {
+          "tag": "Notes",
           "labels": ["obsidian", "notes"],
           "description": "Write and edit Obsidian Flavored Markdown with wikilinks, callouts, and frontmatter."
         },
         "obsidian-bases": {
+          "tag": "Data",
           "labels": ["obsidian", "databases"],
           "description": "Build structured .base database views, filters, and formulas inside Obsidian."
         },
         "obsidian-cli": {
+          "tag": "CLI",
           "labels": ["obsidian", "cli"],
           "description": "Search, update, and automate my Obsidian vault directly from the command line."
         },
         "obsidian-headless": {
+          "tag": "Sync",
           "labels": ["obsidian", "sync"],
           "description": "Run Obsidian Sync and Publish headlessly in CLI or CI workflows."
         },
         "json-canvas": {
+          "tag": "Canvas",
           "labels": ["obsidian", "canvas"],
           "description": "Create and edit spatial .canvas boards for architecture and visual thinking."
         },
         "defuddle": {
+          "tag": "Research",
           "labels": ["extraction", "research"],
           "description": "Extract clean markdown and YouTube transcripts from URLs without scraper bloat."
         },
         "knap": {
+          "tag": "Templates",
           "labels": ["templates"],
           "description": "Render structured JSON/CSV or Defuddle output into clean templated markdown notes."
         }
@@ -468,6 +532,7 @@
       "subdir": "",
       "license": "MIT",
       "official": true,
+      "tag": "Learning",
       "category": "Knowledge & Discovery",
       "labels": ["learning"],
       "description": "Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading.",
@@ -475,6 +540,7 @@
       "include": ["socratic-tutor"],
       "skills": {
         "socratic-tutor": {
+          "tag": "Learning",
           "labels": ["learning", "mastery", "teach"],
           "description": "Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check."
         }

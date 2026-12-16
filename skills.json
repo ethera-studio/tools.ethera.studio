@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:52:05.079Z",
+  "generatedAt": "2026-12-16T19:24:48.930Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
@@ -45,6 +45,7 @@
       "installCommand": "npx skills add tonyethera/skills -s grill-me domain-modeling codebase-design tdd diagnosing-bugs code-review to-spec to-tickets implement-spec prototype research pr writing-for-agents",
       "license": "MIT",
       "official": false,
+      "tag": "SDLC",
       "category": "SDLC & Planning",
       "labels": [
         "daily-driver",
@@ -110,6 +111,7 @@
       "installCommand": "npx skills add tonyethera/skills -s spec-driven-development planning-and-task-breakdown incremental-implementation constraint-driven-development doubt-driven-development performance-optimization code-simplification security-and-hardening shipping-and-launch",
       "license": "MIT",
       "official": false,
+      "tag": "SDLC",
       "category": "SDLC & Planning",
       "labels": [
         "sdlc",
@@ -171,6 +173,7 @@
       "installCommand": "npx skills add tonyethera/skills -s architect blast-radius interrogate statechart sharpen unslop swarm arena principle-prove-it-works principle-fix-root-causes",
       "license": "MIT",
       "official": true,
+      "tag": "SDLC",
       "category": "Verification & Review",
       "labels": [
         "cursor",
@@ -233,6 +236,7 @@
       "installCommand": "npx skills add tonyethera/skills -s emil-design-eng animate animate-expo animation-performance choreograph gestures apple-design mobile-native break-ui pick-ui-library",
       "license": "MIT",
       "official": false,
+      "tag": "Motion",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -279,6 +283,7 @@
       "installCommand": "npx skills add tonyethera/skills -s hairline-create",
       "license": "MIT",
       "official": false,
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "isometric",
@@ -307,6 +312,7 @@
       "installCommand": "npx skills add tonyethera/skills -s extract-taste",
       "license": "MIT",
       "official": false,
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "taste",
@@ -351,6 +357,7 @@
       "installCommand": "npx ui-skills",
       "license": "MIT",
       "official": false,
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "constraints",
@@ -359,7 +366,7 @@
       "description": "Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion.",
       "status": "reference",
       "commitSha": null,
-      "lastSynced": "2026-12-16T18:52:05.079Z",
+      "lastSynced": "2026-12-16T19:24:48.930Z",
       "skillNames": [],
       "resources": []
     },
@@ -376,6 +383,7 @@
       "installCommand": "npx skills add tonyethera/skills -s supabase supabase-postgres-best-practices",
       "license": "MIT",
       "official": true,
+      "tag": "Data",
       "category": "Cloud & Data",
       "labels": [
         "daily-driver",
@@ -405,6 +413,7 @@
       "installCommand": "npx skills add tonyethera/skills -s use-railway",
       "license": "MIT",
       "official": true,
+      "tag": "Infra",
       "category": "Cloud & Data",
       "labels": [
         "infra",
@@ -433,6 +442,7 @@
       "installCommand": "npx skills add tonyethera/skills -s obsidian-markdown obsidian-bases obsidian-cli obsidian-headless json-canvas defuddle knap",
       "license": "MIT",
       "official": true,
+      "tag": "Knowledge",
       "category": "Knowledge & Discovery",
       "labels": [
         "vaults",
@@ -467,6 +477,7 @@
       "installCommand": "npx skills add tonyethera/skills -s socratic-tutor",
       "license": "MIT",
       "official": true,
+      "tag": "Learning",
       "category": "Knowledge & Discovery",
       "labels": [
         "learning"
@@ -491,6 +502,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Planning",
       "category": "SDLC & Planning",
       "labels": [
         "daily-driver",
@@ -545,6 +557,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Architecture",
       "category": "Engineering & Architecture",
       "labels": [
         "daily-driver",
@@ -600,6 +613,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Architecture",
       "category": "Engineering & Architecture",
       "labels": [
         "daily-driver",
@@ -655,6 +669,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Testing",
       "category": "Verification & Review",
       "labels": [
         "daily-driver",
@@ -709,6 +724,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Debugging",
       "category": "Verification & Review",
       "labels": [
         "daily-driver",
@@ -763,6 +779,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Review",
       "category": "Verification & Review",
       "labels": [
         "daily-driver",
@@ -817,6 +834,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Planning",
       "category": "SDLC & Planning",
       "labels": [
         "daily-driver",
@@ -870,6 +888,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Planning",
       "category": "SDLC & Planning",
       "labels": [
         "daily-driver",
@@ -923,6 +942,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Build",
       "category": "SDLC & Planning",
       "labels": [
         "daily-driver",
@@ -977,6 +997,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -1031,6 +1052,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Research",
       "category": "Knowledge & Discovery",
       "labels": [
         "daily-driver",
@@ -1085,6 +1107,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Shipping",
       "category": "Engineering & Architecture",
       "labels": [
         "daily-driver",
@@ -1139,6 +1162,7 @@
       "sourceName": "Matt Pocock Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Agents",
       "category": "Knowledge & Discovery",
       "labels": [
         "daily-driver",
@@ -1194,6 +1218,7 @@
       "sourceName": "Addy Osmani Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Planning",
       "category": "SDLC & Planning",
       "labels": [
         "sdlc",
@@ -1248,6 +1273,7 @@
       "sourceName": "Addy Osmani Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Planning",
       "category": "SDLC & Planning",
       "labels": [
         "sdlc",
@@ -1302,6 +1328,7 @@
       "sourceName": "Addy Osmani Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Build",
       "category": "SDLC & Planning",
       "labels": [
         "sdlc",
@@ -1356,6 +1383,7 @@
       "sourceName": "Addy Osmani Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Planning",
       "category": "SDLC & Planning",
       "labels": [
         "sdlc",
@@ -1410,6 +1438,7 @@
       "sourceName": "Addy Osmani Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Review",
       "category": "Verification & Review",
       "labels": [
         "sdlc",
@@ -1464,6 +1493,7 @@
       "sourceName": "Addy Osmani Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Perf",
       "category": "Engineering & Architecture",
       "labels": [
         "sdlc",
@@ -1519,6 +1549,7 @@
       "sourceName": "Addy Osmani Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Refactor",
       "category": "Engineering & Architecture",
       "labels": [
         "sdlc",
@@ -1573,6 +1604,7 @@
       "sourceName": "Addy Osmani Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Security",
       "category": "Verification & Review",
       "labels": [
         "sdlc",
@@ -1627,6 +1659,7 @@
       "sourceName": "Addy Osmani Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Shipping",
       "category": "SDLC & Planning",
       "labels": [
         "sdlc",
@@ -1681,6 +1714,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Architecture",
       "category": "Engineering & Architecture",
       "labels": [
         "cursor",
@@ -1735,6 +1769,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Review",
       "category": "Verification & Review",
       "labels": [
         "cursor",
@@ -1790,6 +1825,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Review",
       "category": "Verification & Review",
       "labels": [
         "cursor",
@@ -1845,6 +1881,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Verification",
       "category": "Engineering & Architecture",
       "labels": [
         "cursor",
@@ -1900,6 +1937,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Planning",
       "category": "SDLC & Planning",
       "labels": [
         "cursor",
@@ -1955,6 +1993,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Writing",
       "category": "Verification & Review",
       "labels": [
         "cursor",
@@ -2010,6 +2049,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Agents",
       "category": "Verification & Review",
       "labels": [
         "cursor",
@@ -2064,6 +2104,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Review",
       "category": "Verification & Review",
       "labels": [
         "cursor",
@@ -2119,6 +2160,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Verification",
       "category": "Verification & Review",
       "labels": [
         "cursor",
@@ -2173,6 +2215,7 @@
       "sourceName": "pstack (Lauren Tan)",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Debugging",
       "category": "Verification & Review",
       "labels": [
         "cursor",
@@ -2227,6 +2270,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -2263,6 +2307,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Motion",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -2299,6 +2344,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Motion",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -2336,6 +2382,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Perf",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -2372,6 +2419,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Motion",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -2407,6 +2455,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Interaction",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -2444,6 +2493,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -2481,6 +2531,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Mobile",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -2518,6 +2569,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Testing",
       "category": "Verification & Review",
       "labels": [
         "daily-driver",
@@ -2554,6 +2606,7 @@
       "sourceName": "Emil Kowalski Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -2591,6 +2644,7 @@
       "sourceName": "Hairline",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "isometric",
@@ -2617,6 +2671,7 @@
       "sourceName": "ibelick Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "taste",
@@ -2663,6 +2718,7 @@
       "sourceName": "Supabase Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Data",
       "category": "Cloud & Data",
       "labels": [
         "daily-driver",
@@ -2691,6 +2747,7 @@
       "sourceName": "Supabase Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Data",
       "category": "Cloud & Data",
       "labels": [
         "daily-driver",
@@ -2717,6 +2774,7 @@
       "sourceName": "Railway Skills",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Infra",
       "category": "Cloud & Data",
       "labels": [
         "infra",
@@ -2743,6 +2801,7 @@
       "sourceName": "Obsidian Skills",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Notes",
       "category": "Knowledge & Discovery",
       "labels": [
         "vaults",
@@ -2770,6 +2829,7 @@
       "sourceName": "Obsidian Skills",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Data",
       "category": "Knowledge & Discovery",
       "labels": [
         "vaults",
@@ -2797,6 +2857,7 @@
       "sourceName": "Obsidian Skills",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "CLI",
       "category": "Knowledge & Discovery",
       "labels": [
         "vaults",
@@ -2823,6 +2884,7 @@
       "sourceName": "Obsidian Skills",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Sync",
       "category": "Knowledge & Discovery",
       "labels": [
         "vaults",
@@ -2850,6 +2912,7 @@
       "sourceName": "Obsidian Skills",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Canvas",
       "category": "Knowledge & Discovery",
       "labels": [
         "vaults",
@@ -2877,6 +2940,7 @@
       "sourceName": "Obsidian Skills",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Research",
       "category": "Knowledge & Discovery",
       "labels": [
         "vaults",
@@ -2904,6 +2968,7 @@
       "sourceName": "Obsidian Skills",
       "kind": "plugin",
       "sync": "vendor",
+      "tag": "Templates",
       "category": "Knowledge & Discovery",
       "labels": [
         "vaults",
@@ -2930,6 +2995,7 @@
       "sourceName": "Jane Street Agent Skills",
       "kind": "skill-repo",
       "sync": "vendor",
+      "tag": "Learning",
       "category": "Knowledge & Discovery",
       "labels": [
         "learning",
