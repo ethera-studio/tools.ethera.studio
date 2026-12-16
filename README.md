@@ -215,6 +215,29 @@ _The **Description** column reflects what I personally use each skill for (disti
 | --- | --- |
 | [**shadcn/ui**](https://ui.shadcn.com) _(shadcn)_ | Open-code React and Tailwind component system built on accessible primitives you own in your repo. |
 | [**21st.dev**](https://21st.dev) _(21st.dev)_ | Production React and Tailwind component registry with MCP and agent skills built for design engineers. |
+| [**Base UI**](https://base-ui.com) _(MUI / Base UI)_ | Unstyled, accessible React component primitives for building custom design systems. |
+| [**Radix UI**](https://www.radix-ui.com) _(WorkOS)_ | Unstyled, accessible React primitives for dialogs, popovers, tabs, dropdowns, and menus. |
+| [**React Aria**](https://react-spectrum.adobe.com/react-aria/) _(Adobe)_ | Extensive accessible React hooks and primitives covering date pickers, tables, trees, drag-and-drop, and color pickers. |
+| [**Ark UI**](https://ark-ui.com) _(Chakra Systems)_ | Headless state-machine component suite (Zag.js) across React, Vue, Solid, and Svelte. |
+| [**coss ui**](https://coss.com/ui) _(coss)_ | Copy-paste React and Tailwind product UI library built natively on Base UI. |
+| [**Origin UI**](https://originui.com) _(Origin UI)_ | Minimal copy-paste Tailwind and React UI building blocks for inputs, tables, calendars, and navigation. |
+| [**Untitled UI React**](https://www.untitledui.com/react) _(Untitled UI)_ | Broad B2B SaaS React and Tailwind component library built on React Aria for dashboards, settings, and tables. |
+| [**HeroUI**](https://www.heroui.com) _(HeroUI)_ | Full general-purpose React, Tailwind, and React Aria UI library with polished defaults out of the box. |
+| [**Mantine**](https://mantine.dev) _(Mantine)_ | Batteries-included React suite with 120+ components, 70+ hooks, forms, dates, charts, spotlight, and rich text. |
+| [**Chakra UI**](https://chakra-ui.com) _(Chakra Systems)_ | Full modular React design-system library (v3 on Ark UI) with clean theming and broad component coverage. |
+| [**MUI**](https://mui.com) _(MUI)_ | Enterprise React UI suite with Material UI and MUI X DataGrid, Tree View, Date Pickers, and Charts. |
+| [**Ant Design**](https://ant.design) _(Ant Group)_ | Enterprise B2B React component system built for dense data tables, admin panels, and complex forms. |
+| [**Motion Primitives**](https://motion-primitives.com) _(Julien Thibeaut (ibelick))_ | Open-source React and Tailwind motion component kit for restrained product micro-interactions. |
+| [**Animate UI**](https://animate-ui.com) _(Animate UI)_ | Animated shadcn and Base UI primitives, interactive components, and motion icons for React. |
+| [**Magic UI**](https://magicui.design) _(Magic UI)_ | Animated React and Tailwind components built for landing pages and product launches. |
+| [**React Bits**](https://reactbits.dev) _(David Haz)_ | Open-source collection of interactive React components, text animations, and shader backgrounds. |
+| [**Aceternity UI**](https://ui.aceternity.com) _(Aceternity)_ | Copy-paste animated hero, card, and visual marketing components for Tailwind CSS and Motion. |
+| [**Cult UI**](https://www.cult-ui.com) _(Cult UI)_ | Crafted shadcn-compatible React components and interactive product UI patterns. |
+| [**prompt-kit**](https://www.prompt-kit.com) _(Julien Thibeaut (ibelick))_ | shadcn-based UI component kit for AI chat threads, reasoning steps, prompts, and agent interfaces. |
+| [**AI Elements**](https://ai-sdk.dev/elements) _(Vercel)_ | Vercel's shadcn-based UI components for AI SDK apps covering streaming messages, tool calls, and citations. |
+| [**Tamagui**](https://tamagui.dev) _(Tamagui)_ | Universal React Native and Web UI kit with an optimizing style compiler for cross-platform apps. |
+| [**React Native Reusables**](https://reactnativereusables.com) _(React Native Reusables)_ | shadcn/ui port for React Native and Expo built with NativeWind and accessible RN primitives. |
+| [**gluestack-ui**](https://gluestack.io) _(gluestack)_ | Copy-paste universal React Native and Next.js component library styled with NativeWind. |
 
 ## Maintaining This Library
 

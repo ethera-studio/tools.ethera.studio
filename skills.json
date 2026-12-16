@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T22:16:36.842Z",
+  "generatedAt": "2026-12-16T22:39:37.039Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
@@ -9,7 +9,7 @@
     "totalSources": 17,
     "totalSkills": 121,
     "totalDirectories": 5,
-    "totalUiLibraries": 2,
+    "totalUiLibraries": 25,
     "byCategory": {
       "SDLC & Planning": 10,
       "Engineering & Architecture": 16,
@@ -3933,6 +3933,190 @@
       "url": "https://21st.dev",
       "author": "21st.dev",
       "description": "Production React and Tailwind component registry with MCP and agent skills built for design engineers."
+    },
+    {
+      "id": "base-ui",
+      "title": "Base UI",
+      "shortTitle": "base-ui.com",
+      "url": "https://base-ui.com",
+      "author": "MUI / Base UI",
+      "description": "Unstyled, accessible React component primitives for building custom design systems."
+    },
+    {
+      "id": "radix-ui",
+      "title": "Radix UI",
+      "shortTitle": "radix-ui.com",
+      "url": "https://www.radix-ui.com",
+      "author": "WorkOS",
+      "description": "Unstyled, accessible React primitives for dialogs, popovers, tabs, dropdowns, and menus."
+    },
+    {
+      "id": "react-aria",
+      "title": "React Aria",
+      "shortTitle": "react-spectrum.adobe.com/react-aria",
+      "url": "https://react-spectrum.adobe.com/react-aria/",
+      "author": "Adobe",
+      "description": "Extensive accessible React hooks and primitives covering date pickers, tables, trees, drag-and-drop, and color pickers."
+    },
+    {
+      "id": "ark-ui",
+      "title": "Ark UI",
+      "shortTitle": "ark-ui.com",
+      "url": "https://ark-ui.com",
+      "author": "Chakra Systems",
+      "description": "Headless state-machine component suite (Zag.js) across React, Vue, Solid, and Svelte."
+    },
+    {
+      "id": "coss-ui",
+      "title": "coss ui",
+      "shortTitle": "coss.com/ui",
+      "url": "https://coss.com/ui",
+      "author": "coss",
+      "description": "Copy-paste React and Tailwind product UI library built natively on Base UI."
+    },
+    {
+      "id": "origin-ui",
+      "title": "Origin UI",
+      "shortTitle": "originui.com",
+      "url": "https://originui.com",
+      "author": "Origin UI",
+      "description": "Minimal copy-paste Tailwind and React UI building blocks for inputs, tables, calendars, and navigation."
+    },
+    {
+      "id": "untitled-ui-react",
+      "title": "Untitled UI React",
+      "shortTitle": "untitledui.com/react",
+      "url": "https://www.untitledui.com/react",
+      "author": "Untitled UI",
+      "description": "Broad B2B SaaS React and Tailwind component library built on React Aria for dashboards, settings, and tables."
+    },
+    {
+      "id": "heroui",
+      "title": "HeroUI",
+      "shortTitle": "heroui.com",
+      "url": "https://www.heroui.com",
+      "author": "HeroUI",
+      "description": "Full general-purpose React, Tailwind, and React Aria UI library with polished defaults out of the box."
+    },
+    {
+      "id": "mantine",
+      "title": "Mantine",
+      "shortTitle": "mantine.dev",
+      "url": "https://mantine.dev",
+      "author": "Mantine",
+      "description": "Batteries-included React suite with 120+ components, 70+ hooks, forms, dates, charts, spotlight, and rich text."
+    },
+    {
+      "id": "chakra-ui",
+      "title": "Chakra UI",
+      "shortTitle": "chakra-ui.com",
+      "url": "https://chakra-ui.com",
+      "author": "Chakra Systems",
+      "description": "Full modular React design-system library (v3 on Ark UI) with clean theming and broad component coverage."
+    },
+    {
+      "id": "mui",
+      "title": "MUI",
+      "shortTitle": "mui.com",
+      "url": "https://mui.com",
+      "author": "MUI",
+      "description": "Enterprise React UI suite with Material UI and MUI X DataGrid, Tree View, Date Pickers, and Charts."
+    },
+    {
+      "id": "ant-design",
+      "title": "Ant Design",
+      "shortTitle": "ant.design",
+      "url": "https://ant.design",
+      "author": "Ant Group",
+      "description": "Enterprise B2B React component system built for dense data tables, admin panels, and complex forms."
+    },
+    {
+      "id": "motion-primitives",
+      "title": "Motion Primitives",
+      "shortTitle": "motion-primitives.com",
+      "url": "https://motion-primitives.com",
+      "author": "Julien Thibeaut (ibelick)",
+      "description": "Open-source React and Tailwind motion component kit for restrained product micro-interactions."
+    },
+    {
+      "id": "animate-ui",
+      "title": "Animate UI",
+      "shortTitle": "animate-ui.com",
+      "url": "https://animate-ui.com",
+      "author": "Animate UI",
+      "description": "Animated shadcn and Base UI primitives, interactive components, and motion icons for React."
+    },
+    {
+      "id": "magic-ui",
+      "title": "Magic UI",
+      "shortTitle": "magicui.design",
+      "url": "https://magicui.design",
+      "author": "Magic UI",
+      "description": "Animated React and Tailwind components built for landing pages and product launches."
+    },
+    {
+      "id": "react-bits",
+      "title": "React Bits",
+      "shortTitle": "reactbits.dev",
+      "url": "https://reactbits.dev",
+      "author": "David Haz",
+      "description": "Open-source collection of interactive React components, text animations, and shader backgrounds."
+    },
+    {
+      "id": "aceternity-ui",
+      "title": "Aceternity UI",
+      "shortTitle": "ui.aceternity.com",
+      "url": "https://ui.aceternity.com",
+      "author": "Aceternity",
+      "description": "Copy-paste animated hero, card, and visual marketing components for Tailwind CSS and Motion."
+    },
+    {
+      "id": "cult-ui",
+      "title": "Cult UI",
+      "shortTitle": "cult-ui.com",
+      "url": "https://www.cult-ui.com",
+      "author": "Cult UI",
+      "description": "Crafted shadcn-compatible React components and interactive product UI patterns."
+    },
+    {
+      "id": "prompt-kit",
+      "title": "prompt-kit",
+      "shortTitle": "prompt-kit.com",
+      "url": "https://www.prompt-kit.com",
+      "author": "Julien Thibeaut (ibelick)",
+      "description": "shadcn-based UI component kit for AI chat threads, reasoning steps, prompts, and agent interfaces."
+    },
+    {
+      "id": "ai-elements",
+      "title": "AI Elements",
+      "shortTitle": "ai-sdk.dev/elements",
+      "url": "https://ai-sdk.dev/elements",
+      "author": "Vercel",
+      "description": "Vercel's shadcn-based UI components for AI SDK apps covering streaming messages, tool calls, and citations."
+    },
+    {
+      "id": "tamagui",
+      "title": "Tamagui",
+      "shortTitle": "tamagui.dev",
+      "url": "https://tamagui.dev",
+      "author": "Tamagui",
+      "description": "Universal React Native and Web UI kit with an optimizing style compiler for cross-platform apps."
+    },
+    {
+      "id": "react-native-reusables",
+      "title": "React Native Reusables",
+      "shortTitle": "reactnativereusables.com",
+      "url": "https://reactnativereusables.com",
+      "author": "React Native Reusables",
+      "description": "shadcn/ui port for React Native and Expo built with NativeWind and accessible RN primitives."
+    },
+    {
+      "id": "gluestack-ui",
+      "title": "gluestack-ui",
+      "shortTitle": "gluestack.io",
+      "url": "https://gluestack.io",
+      "author": "gluestack",
+      "description": "Copy-paste universal React Native and Next.js component library styled with NativeWind."
     }
   ]
 }
