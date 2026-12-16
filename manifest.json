@@ -404,46 +404,6 @@
       }
     },
     {
-      "id": "c4-architecture",
-      "name": "C4 Architecture",
-      "kind": "skill",
-      "repo": "softaworks/agent-toolkit",
-      "branch": "main",
-      "subdir": "skills",
-      "license": "MIT",
-      "category": "Engineering & Architecture",
-      "labels": ["diagrams", "architecture"],
-      "description": "Generate clear C4 Context, Container, Component, and Deployment Mermaid diagrams for multi-tenant systems.",
-      "sync": "vendor",
-      "include": ["c4-architecture"],
-      "skills": {
-        "c4-architecture": {
-          "labels": ["diagrams", "mermaid"],
-          "description": "Document system context, containers, and AWS/cloud boundaries cleanly using C4 Mermaid diagrams."
-        }
-      }
-    },
-    {
-      "id": "adr",
-      "name": "Architecture Decision Records",
-      "kind": "skill",
-      "repo": "wshobson/agents",
-      "branch": "main",
-      "subdir": "plugins/documentation-generation/skills",
-      "license": "MIT",
-      "category": "Engineering & Architecture",
-      "labels": ["docs", "decisions"],
-      "description": "Record high-impact technical decisions and trade-offs as clean ADRs so future me and agents know why the fence is there.",
-      "sync": "vendor",
-      "include": ["architecture-decision-records"],
-      "skills": {
-        "architecture-decision-records": {
-          "labels": ["docs", "adrs"],
-          "description": "Write concise Architecture Decision Records capturing context, alternatives, and consequences."
-        }
-      }
-    },
-    {
       "id": "supabase",
       "name": "Supabase Agent Skills",
       "kind": "skill-repo",

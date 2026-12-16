@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, repos, and field notes I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/).
 
-**17 sources** · **65 installable skills** · **7 resources & tips** · Machine-readable index: [`skills.json`](./skills.json)
+**15 sources** · **63 installable skills** · **7 resources & tips** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -34,8 +34,6 @@ npx skills add tonyethera/skills --all
 | [**ibelick Skills**](https://github.com/ibelick/skills/tree/main/skills) | `skill-repo` | Design & Motion | `taste` `design-eng` `visual-reference` | Design-engineering and visual taste workflows from Julien Thibeaut (ibelick) for extracting real code references and refining interfaces. | [extract-taste on ui-skills.com](https://www.ui-skills.com/skills/ibelick/extract-taste)<br>[UI Design Is Solved (Ras Mic Video)](https://www.youtube.com/watch?v=9Wwi9zzH5kA) | 1 |
 | [**UI Skills**](https://www.ui-skills.com) | `cli` | Design & Motion | `ui` `constraints` `tailwind` | Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion. | — | `npx ui-skills` |
 | [**rstack (Michael Shimeles)**](https://github.com/michaelshimeles/rstack) | `skill-repo` | Verification & Review | `testing` `visual-diff` | Pragmatic engineering loop skills focused on evidence-driven verification, before/after visual proof, and clean feature structure. | — | 5 |
-| [**C4 Architecture**](https://github.com/softaworks/agent-toolkit/tree/main/skills) | `skill` | Engineering & Architecture | `diagrams` `architecture` | Generate clear C4 Context, Container, Component, and Deployment Mermaid diagrams for multi-tenant systems. | — | 1 |
-| [**Architecture Decision Records**](https://github.com/wshobson/agents/tree/main/plugins/documentation-generation/skills) | `skill` | Engineering & Architecture | `docs` `decisions` | Record high-impact technical decisions and trade-offs as clean ADRs so future me and agents know why the fence is there. | — | 1 |
 | [**Supabase Agent Skills**](https://github.com/supabase/agent-skills/tree/main/skills) | `skill-repo` | Cloud & Data | `daily-driver` `postgres` `rls` | Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance. | — | 2 |
 | [**Railway Skills**](https://github.com/railwayapp/railway-skills/tree/main/plugins/railway/skills) | `plugin` | Cloud & Data | `infra` `deployment` | Operate Railway services, databases, buckets, domains, and deployments directly from agents. | — | 1 |
 | [**Webapp Testing (Anthropic)**](https://github.com/anthropics/skills/tree/main/skills) | `skill` | Verification & Review | `playwright` `browser-qa` | Playwright browser verification toolkit for testing real rendered UI, console logs, and screenshots locally. | — | 1 |
@@ -80,7 +78,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`hairline-create`**](./skills/hairline-create/SKILL.md) | [Hairline](https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create) | `skill-repo` | `isometric` `interactive-svg` `visuals` | Generate self-contained interactive isometric hairline figures that respond to cursor movement. | — |
 | [**`extract-taste`**](./skills/extract-taste/SKILL.md) | [ibelick Skills](https://github.com/ibelick/skills/tree/main/skills/extract-taste) | `skill-repo` | `taste` `design-eng` `visual-reference` `canvas` | Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements. | [extract-taste on ui-skills.com](https://www.ui-skills.com/skills/ibelick/extract-taste)<br>[UI Design Is Solved (Ras Mic Video)](https://www.youtube.com/watch?v=9Wwi9zzH5kA) |
 
-### Engineering & Architecture (11)
+### Engineering & Architecture (9)
 
 | Skill | Pack | Type | Labels | Description | Resources |
 | --- | --- | --- | --- | --- | --- |
@@ -93,8 +91,6 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`statechart`**](./skills/statechart/SKILL.md) | [pstack (Lauren Tan)](https://github.com/cursor/plugins/tree/main/pstack/skills/statechart) | `plugin` | `big-three` `verification` `cursor` `formal-verification` `tla-plus` | Check a TLA+ model or Lean 4 proof and render state transitions and counterexamples as Mermaid diagrams. | [Pocock vs Pstack vs Osmani (Video)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)<br>[3-Tier Effort Rule (Tip)](#resources--field-notes) |
 | [**`code-structure`**](./skills/code-structure/SKILL.md) | [rstack (Michael Shimeles)](https://github.com/michaelshimeles/rstack/tree/main/code-structure) | `skill-repo` | `testing` `visual-diff` `architecture` `services` | Separate thin orchestrating actions from shared domain services instead of duplicating operational logic. | — |
 | [**`new-feature`**](./skills/new-feature/SKILL.md) | [rstack (Michael Shimeles)](https://github.com/michaelshimeles/rstack/tree/main/new-feature) | `skill-repo` | `testing` `visual-diff` `git` `worktrees` | Isolate every feature or fix in its own clean Git worktree and branch off latest origin/main. | — |
-| [**`c4-architecture`**](./skills/c4-architecture/SKILL.md) | [C4 Architecture](https://github.com/softaworks/agent-toolkit/tree/main/skills/c4-architecture) | `skill` | `diagrams` `architecture` `mermaid` | Document system context, containers, and AWS/cloud boundaries cleanly using C4 Mermaid diagrams. | — |
-| [**`architecture-decision-records`**](./skills/architecture-decision-records/SKILL.md) | [Architecture Decision Records](https://github.com/wshobson/agents/tree/main/plugins/documentation-generation/skills/architecture-decision-records) | `skill` | `docs` `decisions` `adrs` | Write concise Architecture Decision Records capturing context, alternatives, and consequences. | — |
 
 ### Verification & Review (18)
 

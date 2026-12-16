@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:54:53.633Z",
+  "generatedAt": "2026-12-16T18:17:32.632Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
   "installCommand": "npx skills add tonyethera/skills",
   "stats": {
-    "totalSources": 17,
-    "totalSkills": 65,
+    "totalSources": 15,
+    "totalSkills": 63,
     "totalResources": 7,
     "byCategory": {
       "SDLC & Planning": 10,
-      "Engineering & Architecture": 11,
+      "Engineering & Architecture": 9,
       "Verification & Review": 18,
       "Design & Motion": 12,
       "Knowledge & Discovery": 11,
@@ -21,7 +21,7 @@
       "skill-repo": 8,
       "plugin": 3,
       "cli": 1,
-      "skill": 5
+      "skill": 3
     }
   },
   "categories": [
@@ -359,7 +359,7 @@
       "description": "Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion.",
       "status": "reference",
       "commitSha": null,
-      "lastSynced": "2026-12-16T12:54:53.633Z",
+      "lastSynced": "2026-12-16T18:17:32.632Z",
       "skillNames": [],
       "resources": []
     },
@@ -391,60 +391,6 @@
         "evidence-driven-testing",
         "greploop",
         "new-feature"
-      ],
-      "resources": []
-    },
-    {
-      "id": "c4-architecture",
-      "name": "C4 Architecture",
-      "kind": "skill",
-      "sync": "vendor",
-      "repo": "softaworks/agent-toolkit",
-      "branch": "main",
-      "subdir": "skills",
-      "url": "https://github.com/softaworks/agent-toolkit/tree/main/skills",
-      "repoUrl": "https://github.com/softaworks/agent-toolkit",
-      "installCommand": "npx skills add tonyethera/skills -s c4-architecture",
-      "license": "MIT",
-      "category": "Engineering & Architecture",
-      "labels": [
-        "diagrams",
-        "architecture"
-      ],
-      "description": "Generate clear C4 Context, Container, Component, and Deployment Mermaid diagrams for multi-tenant systems.",
-      "status": "synced",
-      "commitSha": "3027f20f3181758385a1bb8c022d4041dfb4de84",
-      "commitDate": "2026-03-05T13:46:24-03:00",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "skillNames": [
-        "c4-architecture"
-      ],
-      "resources": []
-    },
-    {
-      "id": "adr",
-      "name": "Architecture Decision Records",
-      "kind": "skill",
-      "sync": "vendor",
-      "repo": "wshobson/agents",
-      "branch": "main",
-      "subdir": "plugins/documentation-generation/skills",
-      "url": "https://github.com/wshobson/agents/tree/main/plugins/documentation-generation/skills",
-      "repoUrl": "https://github.com/wshobson/agents",
-      "installCommand": "npx skills add tonyethera/skills -s architecture-decision-records",
-      "license": "MIT",
-      "category": "Engineering & Architecture",
-      "labels": [
-        "docs",
-        "decisions"
-      ],
-      "description": "Record high-impact technical decisions and trade-offs as clean ADRs so future me and agents know why the fence is there.",
-      "status": "synced",
-      "commitSha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-      "commitDate": "2026-12-14T12:34:46-05:00",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "skillNames": [
-        "architecture-decision-records"
       ],
       "resources": []
     },
@@ -3002,58 +2948,6 @@
       "repoUrl": "https://github.com/michaelshimeles/rstack",
       "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/new-feature",
       "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
-    },
-    {
-      "name": "c4-architecture",
-      "upstreamName": "c4-architecture",
-      "frontmatterName": "c4-architecture",
-      "sourceId": "c4-architecture",
-      "sourceName": "C4 Architecture",
-      "kind": "skill",
-      "sync": "vendor",
-      "category": "Engineering & Architecture",
-      "labels": [
-        "diagrams",
-        "architecture",
-        "mermaid"
-      ],
-      "description": "Document system context, containers, and AWS/cloud boundaries cleanly using C4 Mermaid diagrams.",
-      "upstreamDescription": "Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize software structure, create C4 diagrams, or generate context/container/component/deployment diagrams. Triggers include \"architecture diagram\", \"C4 diagram\", \"system context\", \"container diagram\", \"component diagram\", \"deployment diagram\", \"document architecture\", \"visualize architecture\".",
-      "skillPath": "skills/c4-architecture/SKILL.md",
-      "upstreamPath": "skills/c4-architecture",
-      "repoUrl": "https://github.com/softaworks/agent-toolkit",
-      "upstreamUrl": "https://github.com/softaworks/agent-toolkit/tree/main/skills/c4-architecture",
-      "commitSha": "3027f20f3181758385a1bb8c022d4041dfb4de84",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
-    },
-    {
-      "name": "architecture-decision-records",
-      "upstreamName": "architecture-decision-records",
-      "frontmatterName": "architecture-decision-records",
-      "sourceId": "adr",
-      "sourceName": "Architecture Decision Records",
-      "kind": "skill",
-      "sync": "vendor",
-      "category": "Engineering & Architecture",
-      "labels": [
-        "docs",
-        "decisions",
-        "adrs"
-      ],
-      "description": "Write concise Architecture Decision Records capturing context, alternatives, and consequences.",
-      "upstreamDescription": "Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. Use when documenting significant technical decisions, reviewing past architectural choices, or establishing decision processes.",
-      "skillPath": "skills/architecture-decision-records/SKILL.md",
-      "upstreamPath": "plugins/documentation-generation/skills/architecture-decision-records",
-      "repoUrl": "https://github.com/wshobson/agents",
-      "upstreamUrl": "https://github.com/wshobson/agents/tree/main/plugins/documentation-generation/skills/architecture-decision-records",
-      "commitSha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
       "license": "MIT",
       "status": "synced",
       "lastSynced": "2026-12-16T12:44:59.762Z",
