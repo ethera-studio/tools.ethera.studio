@@ -13,7 +13,7 @@
   "sources": [
     {
       "id": "mattpocock",
-      "name": "Matt Pocock Skills",
+      "name": "Matt Pocock",
       "kind": "skill-repo",
       "repo": "mattpocock/skills",
       "branch": "main",
@@ -118,7 +118,7 @@
     },
     {
       "id": "addyosmani",
-      "name": "Addy Osmani Agent Skills",
+      "name": "Addy Osmani",
       "kind": "skill-repo",
       "repo": "addyosmani/agent-skills",
       "branch": "main",
@@ -194,7 +194,7 @@
     },
     {
       "id": "pstack",
-      "name": "pstack (Lauren Tan)",
+      "name": "Lauren Tan Pstack",
       "kind": "plugin",
       "repo": "cursor/plugins",
       "branch": "main",
@@ -276,7 +276,7 @@
     },
     {
       "id": "emilkowalski",
-      "name": "Emil Kowalski Skills",
+      "name": "Emil Kowalski",
       "kind": "skill-repo",
       "repo": "emilkowalski/skills",
       "branch": "main",
@@ -377,7 +377,7 @@
     },
     {
       "id": "ibelick",
-      "name": "ibelick Skills",
+      "name": "ibelick",
       "kind": "skill-repo",
       "repo": "ibelick/skills",
       "branch": "main",
@@ -472,7 +472,7 @@
     },
     {
       "id": "supabase",
-      "name": "Supabase Agent Skills",
+      "name": "Supabase",
       "kind": "skill-repo",
       "repo": "supabase/agent-skills",
       "branch": "main",
@@ -500,7 +500,7 @@
     },
     {
       "id": "railway",
-      "name": "Railway Skills",
+      "name": "Railway",
       "kind": "plugin",
       "repo": "railwayapp/railway-skills",
       "branch": "main",
@@ -523,7 +523,7 @@
     },
     {
       "id": "obsidian",
-      "name": "Obsidian Skills",
+      "name": "Obsidian",
       "kind": "plugin",
       "repo": "obsidianmd/obsidian-skills",
       "branch": "main",
@@ -584,7 +584,7 @@
     },
     {
       "id": "janestreet",
-      "name": "Jane Street Agent Skills",
+      "name": "Jane Street",
       "kind": "skill-repo",
       "repo": "janestreet/agent_skills",
       "branch": "master",
