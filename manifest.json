@@ -360,50 +360,6 @@
       "sync": "reference"
     },
     {
-      "id": "rstack",
-      "name": "rstack (Michael Shimeles)",
-      "kind": "skill-repo",
-      "repo": "michaelshimeles/rstack",
-      "branch": "main",
-      "subdir": "",
-      "license": "MIT",
-      "category": "Verification & Review",
-      "labels": ["testing", "visual-diff"],
-      "description": "Pragmatic engineering loop skills focused on evidence-driven verification, before/after visual proof, and clean feature structure.",
-      "sync": "vendor",
-      "include": [
-        "before-and-after",
-        "code-structure",
-        "evidence-driven-testing",
-        "greploop",
-        "new-feature"
-      ],
-      "skills": {
-        "before-and-after": {
-          "labels": ["visual-qa"],
-          "description": "Capture verifiable before/after screenshots and evidence when shipping UI changes."
-        },
-        "code-structure": {
-          "category": "Engineering & Architecture",
-          "labels": ["architecture", "services"],
-          "description": "Separate thin orchestrating actions from shared domain services instead of duplicating operational logic."
-        },
-        "evidence-driven-testing": {
-          "labels": ["testing", "evidence"],
-          "description": "Prove behavior with concrete test and runtime evidence instead of hand-waving."
-        },
-        "greploop": {
-          "labels": ["pr-review", "greptile"],
-          "description": "Run bounded Greptile PR review-and-fix cycles until every valid review comment is resolved."
-        },
-        "new-feature": {
-          "category": "Engineering & Architecture",
-          "labels": ["git", "worktrees"],
-          "description": "Isolate every feature or fix in its own clean Git worktree and branch off latest origin/main."
-        }
-      }
-    },
-    {
       "id": "supabase",
       "name": "Supabase Agent Skills",
       "kind": "skill-repo",
@@ -444,46 +400,6 @@
         "use-railway": {
           "labels": ["infra", "railway"],
           "description": "Provision services, configure env vars, debug build failures, and inspect logs on Railway."
-        }
-      }
-    },
-    {
-      "id": "webapp-testing",
-      "name": "Webapp Testing (Anthropic)",
-      "kind": "skill",
-      "repo": "anthropics/skills",
-      "branch": "main",
-      "subdir": "skills",
-      "license": "Apache-2.0",
-      "category": "Verification & Review",
-      "labels": ["playwright", "browser-qa"],
-      "description": "Playwright browser verification toolkit for testing real rendered UI, console logs, and screenshots locally.",
-      "sync": "vendor",
-      "include": ["webapp-testing"],
-      "skills": {
-        "webapp-testing": {
-          "labels": ["playwright", "e2e"],
-          "description": "Drive local web apps with Playwright to verify real UI behavior and capture visual screenshots."
-        }
-      }
-    },
-    {
-      "id": "vitest",
-      "name": "Vitest Best Practices",
-      "kind": "skill",
-      "repo": "gohypergiant/agent-skills",
-      "branch": "main",
-      "subdir": "skills",
-      "license": "Apache-2.0",
-      "category": "Verification & Review",
-      "labels": ["testing", "typescript"],
-      "description": "Clean Vitest patterns for AAA structure, async assertions, test doubles, and fast suites.",
-      "sync": "vendor",
-      "include": ["vitest-best-practices"],
-      "skills": {
-        "vitest-best-practices": {
-          "labels": ["vitest", "unit-tests"],
-          "description": "Keep TypeScript unit and integration test suites fast, readable, and deterministic."
         }
       }
     },
@@ -558,26 +474,6 @@
           "description": "Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check."
         }
       }
-    },
-    {
-      "id": "find-skills",
-      "name": "Find Skills (Vercel Labs)",
-      "kind": "skill",
-      "repo": "vercel-labs/skills",
-      "branch": "main",
-      "subdir": "skills",
-      "license": "MIT",
-      "category": "Knowledge & Discovery",
-      "labels": ["meta", "discovery"],
-      "description": "Search and vet open-source skills from the skills.sh registry before writing new workflows from scratch.",
-      "sync": "vendor",
-      "include": ["find-skills"],
-      "skills": {
-        "find-skills": {
-          "labels": ["skills.sh", "discovery"],
-          "description": "Discover battle-tested skills by domain and vet install counts/sources before adopting."
-        }
-      }
     }
   ],
   "resources": [
@@ -638,7 +534,7 @@
       "type": "docs",
       "url": "https://skills.sh/",
       "author": "Vercel Labs",
-      "linksTo": ["find-skills"],
+      "linksTo": [],
       "tip": "Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity."
     },
     {

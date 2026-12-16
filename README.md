@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, repos, and field notes I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/).
 
-**15 sources** · **63 installable skills** · **7 resources & tips** · Machine-readable index: [`skills.json`](./skills.json)
+**11 sources** · **55 installable skills** · **7 resources & tips** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -33,14 +33,10 @@ npx skills add tonyethera/skills --all
 | [**Hairline**](https://github.com/lucasmarkes/hairline/tree/main/skills) | `skill-repo` | Design & Motion | `isometric` `interactive-svg` | Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals. | — | 1 |
 | [**ibelick Skills**](https://github.com/ibelick/skills/tree/main/skills) | `skill-repo` | Design & Motion | `taste` `design-eng` `visual-reference` | Design-engineering and visual taste workflows from Julien Thibeaut (ibelick) for extracting real code references and refining interfaces. | [extract-taste on ui-skills.com](https://www.ui-skills.com/skills/ibelick/extract-taste)<br>[UI Design Is Solved (Ras Mic Video)](https://www.youtube.com/watch?v=9Wwi9zzH5kA) | 1 |
 | [**UI Skills**](https://www.ui-skills.com) | `cli` | Design & Motion | `ui` `constraints` `tailwind` | Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion. | — | `npx ui-skills` |
-| [**rstack (Michael Shimeles)**](https://github.com/michaelshimeles/rstack) | `skill-repo` | Verification & Review | `testing` `visual-diff` | Pragmatic engineering loop skills focused on evidence-driven verification, before/after visual proof, and clean feature structure. | — | 5 |
 | [**Supabase Agent Skills**](https://github.com/supabase/agent-skills/tree/main/skills) | `skill-repo` | Cloud & Data | `daily-driver` `postgres` `rls` | Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance. | — | 2 |
 | [**Railway Skills**](https://github.com/railwayapp/railway-skills/tree/main/plugins/railway/skills) | `plugin` | Cloud & Data | `infra` `deployment` | Operate Railway services, databases, buckets, domains, and deployments directly from agents. | — | 1 |
-| [**Webapp Testing (Anthropic)**](https://github.com/anthropics/skills/tree/main/skills) | `skill` | Verification & Review | `playwright` `browser-qa` | Playwright browser verification toolkit for testing real rendered UI, console logs, and screenshots locally. | — | 1 |
-| [**Vitest Best Practices**](https://github.com/gohypergiant/agent-skills/tree/main/skills) | `skill` | Verification & Review | `testing` `typescript` | Clean Vitest patterns for AAA structure, async assertions, test doubles, and fast suites. | — | 1 |
 | [**Obsidian Skills**](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills) | `plugin` | Knowledge & Discovery | `obsidian` `pkm` `markdown` | Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction. | — | 7 |
 | [**Jane Street Agent Skills**](https://github.com/janestreet/agent_skills) | `skill-repo` | Knowledge & Discovery | `learning` `tutoring` `socratic` | Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading. | — | 1 |
-| [**Find Skills (Vercel Labs)**](https://github.com/vercel-labs/skills/tree/main/skills) | `skill` | Knowledge & Discovery | `meta` `discovery` | Search and vet open-source skills from the skills.sh registry before writing new workflows from scratch. | [skills.sh Directory](https://skills.sh/) | 1 |
 
 ## Skills by Category
 
@@ -78,7 +74,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`hairline-create`**](./skills/hairline-create/SKILL.md) | [Hairline](https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create) | `skill-repo` | `isometric` `interactive-svg` `visuals` | Generate self-contained interactive isometric hairline figures that respond to cursor movement. | — |
 | [**`extract-taste`**](./skills/extract-taste/SKILL.md) | [ibelick Skills](https://github.com/ibelick/skills/tree/main/skills/extract-taste) | `skill-repo` | `taste` `design-eng` `visual-reference` `canvas` | Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements. | [extract-taste on ui-skills.com](https://www.ui-skills.com/skills/ibelick/extract-taste)<br>[UI Design Is Solved (Ras Mic Video)](https://www.youtube.com/watch?v=9Wwi9zzH5kA) |
 
-### Engineering & Architecture (9)
+### Engineering & Architecture (7)
 
 | Skill | Pack | Type | Labels | Description | Resources |
 | --- | --- | --- | --- | --- | --- |
@@ -89,10 +85,8 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`code-simplification`**](./skills/code-simplification/SKILL.md) | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/code-simplification) | `skill-repo` | `big-three` `sdlc` `production` `refactoring` | Simplify complex working code using Chesterton's fence discipline before deleting anything. | [Pocock vs Pstack vs Osmani (Video)](https://www.youtube.com/watch?v=sU9MW8Ycq2M) |
 | [**`architect`**](./skills/architect/SKILL.md) | [pstack (Lauren Tan)](https://github.com/cursor/plugins/tree/main/pstack/skills/architect) | `plugin` | `big-three` `verification` `cursor` `architecture` | Think deeply through system boundaries and trade-offs before large structural changes. | [Pocock vs Pstack vs Osmani (Video)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)<br>[3-Tier Effort Rule (Tip)](#resources--field-notes) |
 | [**`statechart`**](./skills/statechart/SKILL.md) | [pstack (Lauren Tan)](https://github.com/cursor/plugins/tree/main/pstack/skills/statechart) | `plugin` | `big-three` `verification` `cursor` `formal-verification` `tla-plus` | Check a TLA+ model or Lean 4 proof and render state transitions and counterexamples as Mermaid diagrams. | [Pocock vs Pstack vs Osmani (Video)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)<br>[3-Tier Effort Rule (Tip)](#resources--field-notes) |
-| [**`code-structure`**](./skills/code-structure/SKILL.md) | [rstack (Michael Shimeles)](https://github.com/michaelshimeles/rstack/tree/main/code-structure) | `skill-repo` | `testing` `visual-diff` `architecture` `services` | Separate thin orchestrating actions from shared domain services instead of duplicating operational logic. | — |
-| [**`new-feature`**](./skills/new-feature/SKILL.md) | [rstack (Michael Shimeles)](https://github.com/michaelshimeles/rstack/tree/main/new-feature) | `skill-repo` | `testing` `visual-diff` `git` `worktrees` | Isolate every feature or fix in its own clean Git worktree and branch off latest origin/main. | — |
 
-### Verification & Review (18)
+### Verification & Review (13)
 
 | Skill | Pack | Type | Labels | Description | Resources |
 | --- | --- | --- | --- | --- | --- |
@@ -109,11 +103,6 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`principle-prove-it-works`**](./skills/principle-prove-it-works/SKILL.md) | [pstack (Lauren Tan)](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-prove-it-works) | `plugin` | `big-three` `verification` `cursor` `evidence` | Require real runtime evidence against the running app rather than trusting green unit tests alone. | [Pocock vs Pstack vs Osmani (Video)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)<br>[3-Tier Effort Rule (Tip)](#resources--field-notes) |
 | [**`principle-fix-root-causes`**](./skills/principle-fix-root-causes/SKILL.md) | [pstack (Lauren Tan)](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-fix-root-causes) | `plugin` | `big-three` `verification` `cursor` `debugging` | Enforce fixing underlying failure mechanisms instead of patching symptoms. | [Pocock vs Pstack vs Osmani (Video)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)<br>[3-Tier Effort Rule (Tip)](#resources--field-notes) |
 | [**`break-ui`**](./skills/break-ui/SKILL.md) | [Emil Kowalski Skills](https://github.com/emilkowalski/skills/tree/main/skills/break-ui) | `skill-repo` | `daily-driver` `design-eng` `motion` `ui-qa` | Stress-test UI edge cases: long strings, empty states, overflow, and rapid interaction. | [Emil Kowalski Skills Repo](https://github.com/emilkowalski/skills) |
-| [**`before-and-after`**](./skills/before-and-after/SKILL.md) | [rstack (Michael Shimeles)](https://github.com/michaelshimeles/rstack/tree/main/before-and-after) | `skill-repo` | `testing` `visual-diff` `visual-qa` | Capture verifiable before/after screenshots and evidence when shipping UI changes. | — |
-| [**`evidence-driven-testing`**](./skills/evidence-driven-testing/SKILL.md) | [rstack (Michael Shimeles)](https://github.com/michaelshimeles/rstack/tree/main/evidence-driven-testing) | `skill-repo` | `testing` `visual-diff` `evidence` | Prove behavior with concrete test and runtime evidence instead of hand-waving. | — |
-| [**`greploop`**](./skills/greploop/SKILL.md) | [rstack (Michael Shimeles)](https://github.com/michaelshimeles/rstack/tree/main/greploop) | `skill-repo` | `testing` `visual-diff` `pr-review` `greptile` | Run bounded Greptile PR review-and-fix cycles until every valid review comment is resolved. | — |
-| [**`webapp-testing`**](./skills/webapp-testing/SKILL.md) | [Webapp Testing (Anthropic)](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) | `skill` | `playwright` `browser-qa` `e2e` | Drive local web apps with Playwright to verify real UI behavior and capture visual screenshots. | — |
-| [**`vitest-best-practices`**](./skills/vitest-best-practices/SKILL.md) | [Vitest Best Practices](https://github.com/gohypergiant/agent-skills/tree/main/skills) | `skill` | `testing` `typescript` `vitest` `unit-tests` | Keep TypeScript unit and integration test suites fast, readable, and deterministic. | — |
 
 ### Cloud & Data (3)
 
@@ -123,7 +112,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`supabase-postgres-best-practices`**](./skills/supabase-postgres-best-practices/SKILL.md) | [Supabase Agent Skills](https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices) | `skill-repo` | `daily-driver` `postgres` `rls` `sql` | Always load before altering tables, writing migrations, indexing, or auditing RLS policies. | — |
 | [**`use-railway`**](./skills/use-railway/SKILL.md) | [Railway Skills](https://github.com/railwayapp/railway-skills/tree/main/plugins/railway/skills/use-railway) | `plugin` | `infra` `deployment` `railway` | Provision services, configure env vars, debug build failures, and inspect logs on Railway. | — |
 
-### Knowledge & Discovery (11)
+### Knowledge & Discovery (10)
 
 | Skill | Pack | Type | Labels | Description | Resources |
 | --- | --- | --- | --- | --- | --- |
@@ -137,7 +126,6 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**`defuddle`**](./skills/defuddle/SKILL.md) | [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/defuddle) | `plugin` | `obsidian` `pkm` `markdown` `extraction` `research` | Extract clean markdown and YouTube transcripts from URLs without scraper bloat. | — |
 | [**`knap`**](./skills/knap/SKILL.md) | [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/knap) | `plugin` | `obsidian` `pkm` `markdown` `templates` | Render structured JSON/CSV or Defuddle output into clean templated markdown notes. | — |
 | [**`socratic-tutor`**](./skills/socratic-tutor/SKILL.md) | [Jane Street Agent Skills](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) | `skill-repo` | `learning` `tutoring` `socratic` `mastery` `teach` | Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check. | — |
-| [**`find-skills`**](./skills/find-skills/SKILL.md) | [Find Skills (Vercel Labs)](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | `skill` | `meta` `discovery` `skills.sh` | Discover battle-tested skills by domain and vet install counts/sources before adopting. | [skills.sh Directory](https://skills.sh/) |
 
 ## Resources & Field Notes
 
@@ -146,7 +134,7 @@ _The **Description** column reflects what I personally use each skill for (disti
 | [**Pocock vs Pstack vs Osmani: Which Skill Pack Wins?**](https://www.youtube.com/watch?v=sU9MW8Ycq2M) _(Rob Shocks (Switch Dimension))_ | `video` | `mattpocock` `addyosmani` `pstack` `grill-me` `doubt-driven-development` `performance-optimization` `code-simplification` `arena` `swarm` | Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof. Never install 25+ skills blindly on one project. |
 | **Field Tip: 3-Tier Effort Rule (Light / Medium / Heavy)** | `tip` | `mattpocock` `addyosmani` `pstack` `grill-me` `tdd` `spec-driven-development` `doubt-driven-development` `security-and-hardening` | Small visual tweak -> just edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening. |
 | **Field Tip: Treat Packs as Textbooks & Prune Ruthlessly** | `tip` | `addyosmani` `mattpocock` `pstack` `writing-for-agents` | Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your own skills whenever an agent trips up. |
-| [**skills.sh — Open Agent Skills Directory & CLI**](https://skills.sh/) _(Vercel Labs)_ | `docs` | `find-skills` | Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity. |
+| [**skills.sh — Open Agent Skills Directory & CLI**](https://skills.sh/) _(Vercel Labs)_ | `docs` |  | Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity. |
 | [**Emil Kowalski — Design Engineering & Motion Reference**](https://github.com/emilkowalski/skills) _(Emil Kowalski)_ | `repo` | `emilkowalski` `emil-design-eng` `animate` `gestures` `mobile-native` | Pair emil-design-eng with ui-skills constraints for fast, accessible, tactile web & mobile interfaces. |
 | [**ui-skills — extract-taste (ibelick)**](https://www.ui-skills.com/skills/ibelick/extract-taste) _(Julien Thibeaut (ibelick))_ | `docs` | `ibelick` `extract-taste` | Examples of taste in real measured code, not words about it — outputs a live taste/<slug>/index.html canvas with :root tokens and rebuilt components. |
 | [**UI Design Is Solved**](https://www.youtube.com/watch?v=9Wwi9zzH5kA) _(Ras Mic)_ | `video` | `ibelick` `extract-taste` | End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> leave Paper canvas comments and direct tweaks -> fold changes back into the design system so it becomes your own before building the rest of the pages. |

@@ -1,27 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:17:32.632Z",
+  "generatedAt": "2026-12-16T18:35:59.783Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
   "installCommand": "npx skills add tonyethera/skills",
   "stats": {
-    "totalSources": 15,
-    "totalSkills": 63,
+    "totalSources": 11,
+    "totalSkills": 55,
     "totalResources": 7,
     "byCategory": {
       "SDLC & Planning": 10,
-      "Engineering & Architecture": 9,
-      "Verification & Review": 18,
+      "Engineering & Architecture": 7,
+      "Verification & Review": 13,
       "Design & Motion": 12,
-      "Knowledge & Discovery": 11,
+      "Knowledge & Discovery": 10,
       "Cloud & Data": 3
     },
     "byKind": {
-      "skill-repo": 8,
+      "skill-repo": 7,
       "plugin": 3,
-      "cli": 1,
-      "skill": 3
+      "cli": 1
     }
   },
   "categories": [
@@ -359,39 +358,8 @@
       "description": "Opinionated interface constraints for Tailwind, accessible primitives (Base UI / Radix), and disciplined motion.",
       "status": "reference",
       "commitSha": null,
-      "lastSynced": "2026-12-16T18:17:32.632Z",
+      "lastSynced": "2026-12-16T18:35:59.783Z",
       "skillNames": [],
-      "resources": []
-    },
-    {
-      "id": "rstack",
-      "name": "rstack (Michael Shimeles)",
-      "kind": "skill-repo",
-      "sync": "vendor",
-      "repo": "michaelshimeles/rstack",
-      "branch": "main",
-      "subdir": "",
-      "url": "https://github.com/michaelshimeles/rstack",
-      "repoUrl": "https://github.com/michaelshimeles/rstack",
-      "installCommand": "npx skills add tonyethera/skills -s before-and-after code-structure evidence-driven-testing greploop new-feature",
-      "license": "MIT",
-      "category": "Verification & Review",
-      "labels": [
-        "testing",
-        "visual-diff"
-      ],
-      "description": "Pragmatic engineering loop skills focused on evidence-driven verification, before/after visual proof, and clean feature structure.",
-      "status": "synced",
-      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
-      "commitDate": "2026-12-07T20:52:22-05:00",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "skillNames": [
-        "before-and-after",
-        "code-structure",
-        "evidence-driven-testing",
-        "greploop",
-        "new-feature"
-      ],
       "resources": []
     },
     {
@@ -447,60 +415,6 @@
       "lastSynced": "2026-12-16T12:44:59.762Z",
       "skillNames": [
         "use-railway"
-      ],
-      "resources": []
-    },
-    {
-      "id": "webapp-testing",
-      "name": "Webapp Testing (Anthropic)",
-      "kind": "skill",
-      "sync": "vendor",
-      "repo": "anthropics/skills",
-      "branch": "main",
-      "subdir": "skills",
-      "url": "https://github.com/anthropics/skills/tree/main/skills",
-      "repoUrl": "https://github.com/anthropics/skills",
-      "installCommand": "npx skills add tonyethera/skills -s webapp-testing",
-      "license": "Apache-2.0",
-      "category": "Verification & Review",
-      "labels": [
-        "playwright",
-        "browser-qa"
-      ],
-      "description": "Playwright browser verification toolkit for testing real rendered UI, console logs, and screenshots locally.",
-      "status": "synced",
-      "commitSha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "commitDate": "2026-12-04T09:28:56-08:00",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "skillNames": [
-        "webapp-testing"
-      ],
-      "resources": []
-    },
-    {
-      "id": "vitest",
-      "name": "Vitest Best Practices",
-      "kind": "skill",
-      "sync": "vendor",
-      "repo": "gohypergiant/agent-skills",
-      "branch": "main",
-      "subdir": "skills",
-      "url": "https://github.com/gohypergiant/agent-skills/tree/main/skills",
-      "repoUrl": "https://github.com/gohypergiant/agent-skills",
-      "installCommand": "npx skills add tonyethera/skills -s vitest-best-practices",
-      "license": "Apache-2.0",
-      "category": "Verification & Review",
-      "labels": [
-        "testing",
-        "typescript"
-      ],
-      "description": "Clean Vitest patterns for AAA structure, async assertions, test doubles, and fast suites.",
-      "status": "synced",
-      "commitSha": "032bbbeadd2f5a42680f08a4d08271cbe7ef40a8",
-      "commitDate": "2026-12-03T11:27:02-05:00",
-      "lastSynced": "2026-12-16T12:45:49.354Z",
-      "skillNames": [
-        "vitest-best-practices"
       ],
       "resources": []
     },
@@ -565,42 +479,6 @@
         "socratic-tutor"
       ],
       "resources": []
-    },
-    {
-      "id": "find-skills",
-      "name": "Find Skills (Vercel Labs)",
-      "kind": "skill",
-      "sync": "vendor",
-      "repo": "vercel-labs/skills",
-      "branch": "main",
-      "subdir": "skills",
-      "url": "https://github.com/vercel-labs/skills/tree/main/skills",
-      "repoUrl": "https://github.com/vercel-labs/skills",
-      "installCommand": "npx skills add tonyethera/skills -s find-skills",
-      "license": "MIT",
-      "category": "Knowledge & Discovery",
-      "labels": [
-        "meta",
-        "discovery"
-      ],
-      "description": "Search and vet open-source skills from the skills.sh registry before writing new workflows from scratch.",
-      "status": "synced",
-      "commitSha": "aa68c188ed117887708f51c7cc051a837e2f955f",
-      "commitDate": "2026-12-16T13:44:03+09:00",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "skillNames": [
-        "find-skills"
-      ],
-      "resources": [
-        {
-          "id": "skills-sh-directory",
-          "title": "skills.sh — Open Agent Skills Directory & CLI",
-          "shortTitle": "skills.sh Directory",
-          "type": "docs",
-          "url": "https://skills.sh/",
-          "tip": "Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity."
-        }
-      ]
     }
   ],
   "skills": [
@@ -2821,139 +2699,6 @@
       ]
     },
     {
-      "name": "before-and-after",
-      "upstreamName": "before-and-after",
-      "frontmatterName": "before-and-after",
-      "sourceId": "rstack",
-      "sourceName": "rstack (Michael Shimeles)",
-      "kind": "skill-repo",
-      "sync": "vendor",
-      "category": "Verification & Review",
-      "labels": [
-        "testing",
-        "visual-diff",
-        "visual-qa"
-      ],
-      "description": "Capture verifiable before/after screenshots and evidence when shipping UI changes.",
-      "upstreamDescription": "Captures before/after screenshots of web pages or elements for visual comparison. Use when user says \"take before and after\", \"screenshot comparison\", \"visual diff\", \"PR screenshots\", \"compare old and new\", or needs to document UI changes. Accepts two URLs (file://, http://, https://) or two image paths.",
-      "skillPath": "skills/before-and-after/SKILL.md",
-      "upstreamPath": "before-and-after",
-      "repoUrl": "https://github.com/michaelshimeles/rstack",
-      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/before-and-after",
-      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
-    },
-    {
-      "name": "code-structure",
-      "upstreamName": "code-structure",
-      "frontmatterName": "code-structure",
-      "sourceId": "rstack",
-      "sourceName": "rstack (Michael Shimeles)",
-      "kind": "skill-repo",
-      "sync": "vendor",
-      "category": "Engineering & Architecture",
-      "labels": [
-        "testing",
-        "visual-diff",
-        "architecture",
-        "services"
-      ],
-      "description": "Separate thin orchestrating actions from shared domain services instead of duplicating operational logic.",
-      "upstreamDescription": "Use when multiple workflows duplicate the same operational logic, when deciding what belongs in actions vs shared services, or when refactoring repeated operational blocks across domain flows. Use when adding new features that share mechanics with existing ones.",
-      "skillPath": "skills/code-structure/SKILL.md",
-      "upstreamPath": "code-structure",
-      "repoUrl": "https://github.com/michaelshimeles/rstack",
-      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/code-structure",
-      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
-    },
-    {
-      "name": "evidence-driven-testing",
-      "upstreamName": "evidence-driven-testing",
-      "frontmatterName": "evidence-driven-testing",
-      "sourceId": "rstack",
-      "sourceName": "rstack (Michael Shimeles)",
-      "kind": "skill-repo",
-      "sync": "vendor",
-      "category": "Verification & Review",
-      "labels": [
-        "testing",
-        "visual-diff",
-        "evidence"
-      ],
-      "description": "Prove behavior with concrete test and runtime evidence instead of hand-waving.",
-      "upstreamDescription": "Records visual proof while testing UI behavior — the agent tests the app hands-on via computer use while a screen recording with structured test/assertion annotations captures the session — then posts the video and a results summary to the requested destination. Use when changed runtime behavior needs observable verification, including headless environments (scripted screenshots and probes) and non-UI changes (measured numbers, output pairs).",
-      "skillPath": "skills/evidence-driven-testing/SKILL.md",
-      "upstreamPath": "evidence-driven-testing",
-      "repoUrl": "https://github.com/michaelshimeles/rstack",
-      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/evidence-driven-testing",
-      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
-    },
-    {
-      "name": "greploop",
-      "upstreamName": "greploop",
-      "frontmatterName": "greploop",
-      "sourceId": "rstack",
-      "sourceName": "rstack (Michael Shimeles)",
-      "kind": "skill-repo",
-      "sync": "vendor",
-      "category": "Verification & Review",
-      "labels": [
-        "testing",
-        "visual-diff",
-        "pr-review",
-        "greptile"
-      ],
-      "description": "Run bounded Greptile PR review-and-fix cycles until every valid review comment is resolved.",
-      "upstreamDescription": "Address Greptile feedback on a PR, MR, or shelved changelist through bounded review and fix cycles. Use when the task includes a Greptile review loop. Supports the alternate @greptile-apps trigger for large PRs.",
-      "skillPath": "skills/greploop/SKILL.md",
-      "upstreamPath": "greploop",
-      "repoUrl": "https://github.com/michaelshimeles/rstack",
-      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/greploop",
-      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
-    },
-    {
-      "name": "new-feature",
-      "upstreamName": "new-feature",
-      "frontmatterName": "new-feature",
-      "sourceId": "rstack",
-      "sourceName": "rstack (Michael Shimeles)",
-      "kind": "skill-repo",
-      "sync": "vendor",
-      "category": "Engineering & Architecture",
-      "labels": [
-        "testing",
-        "visual-diff",
-        "git",
-        "worktrees"
-      ],
-      "description": "Isolate every feature or fix in its own clean Git worktree and branch off latest origin/main.",
-      "upstreamDescription": "Isolate repository edits in a Git worktree before starting a feature, fix, or documentation change. Preserve a worktree already assigned to the same task. Read-only reviews and investigations do not need a new worktree.",
-      "skillPath": "skills/new-feature/SKILL.md",
-      "upstreamPath": "new-feature",
-      "repoUrl": "https://github.com/michaelshimeles/rstack",
-      "upstreamUrl": "https://github.com/michaelshimeles/rstack/tree/main/new-feature",
-      "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
-    },
-    {
       "name": "supabase",
       "upstreamName": "supabase",
       "frontmatterName": "supabase",
@@ -3032,59 +2777,6 @@
       "license": "MIT",
       "status": "synced",
       "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
-    },
-    {
-      "name": "webapp-testing",
-      "upstreamName": "webapp-testing",
-      "frontmatterName": "webapp-testing",
-      "sourceId": "webapp-testing",
-      "sourceName": "Webapp Testing (Anthropic)",
-      "kind": "skill",
-      "sync": "vendor",
-      "category": "Verification & Review",
-      "labels": [
-        "playwright",
-        "browser-qa",
-        "e2e"
-      ],
-      "description": "Drive local web apps with Playwright to verify real UI behavior and capture visual screenshots.",
-      "upstreamDescription": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
-      "skillPath": "skills/webapp-testing/SKILL.md",
-      "upstreamPath": "skills/webapp-testing",
-      "repoUrl": "https://github.com/anthropics/skills",
-      "upstreamUrl": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
-      "commitSha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "license": "Apache-2.0",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
-    },
-    {
-      "name": "vitest-best-practices",
-      "upstreamName": "vitest-best-practices",
-      "frontmatterName": "vitest-best-practices",
-      "sourceId": "vitest",
-      "sourceName": "Vitest Best Practices",
-      "kind": "skill",
-      "sync": "vendor",
-      "category": "Verification & Review",
-      "labels": [
-        "testing",
-        "typescript",
-        "vitest",
-        "unit-tests"
-      ],
-      "description": "Keep TypeScript unit and integration test suites fast, readable, and deterministic.",
-      "upstreamDescription": "Comprehensive vitest testing patterns covering test structure, AAA pattern, parameterized tests, assertions, mocking, test doubles, error handling, async testing, and performance optimization. Use when writing, reviewing, or refactoring vitest tests, or when user mentions vitest, testing, TDD, test coverage, mocking, assertions, or test files (*.test.ts, *.spec.ts).",
-      "skillPath": "skills/vitest-best-practices/SKILL.md",
-      "upstreamPath": null,
-      "repoUrl": "https://github.com/gohypergiant/agent-skills",
-      "upstreamUrl": "https://github.com/gohypergiant/agent-skills/tree/main/skills",
-      "commitSha": "032bbbeadd2f5a42680f08a4d08271cbe7ef40a8",
-      "license": "Apache-2.0",
-      "status": "cached-upstream-missing",
-      "lastSynced": "2026-12-16T12:45:49.354Z",
       "resources": []
     },
     {
@@ -3304,42 +2996,6 @@
       "status": "synced",
       "lastSynced": "2026-12-16T12:54:53.633Z",
       "resources": []
-    },
-    {
-      "name": "find-skills",
-      "upstreamName": "find-skills",
-      "frontmatterName": "find-skills",
-      "sourceId": "find-skills",
-      "sourceName": "Find Skills (Vercel Labs)",
-      "kind": "skill",
-      "sync": "vendor",
-      "category": "Knowledge & Discovery",
-      "labels": [
-        "meta",
-        "discovery",
-        "skills.sh"
-      ],
-      "description": "Discover battle-tested skills by domain and vet install counts/sources before adopting.",
-      "upstreamDescription": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "upstreamPath": "skills/find-skills",
-      "repoUrl": "https://github.com/vercel-labs/skills",
-      "upstreamUrl": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills",
-      "commitSha": "aa68c188ed117887708f51c7cc051a837e2f955f",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "skills-sh-directory",
-          "title": "skills.sh — Open Agent Skills Directory & CLI",
-          "shortTitle": "skills.sh Directory",
-          "type": "docs",
-          "url": "https://skills.sh/",
-          "tip": "Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity.",
-          "inherited": false
-        }
-      ]
     }
   ],
   "resources": [
@@ -3405,9 +3061,7 @@
       "url": "https://skills.sh/",
       "author": "Vercel Labs",
       "tip": "Leaderboard and registry for npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity.",
-      "linksTo": [
-        "find-skills"
-      ]
+      "linksTo": []
     },
     {
       "id": "emil-animations-dev",
