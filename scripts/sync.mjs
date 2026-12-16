@@ -154,17 +154,6 @@ function formatLabels(labels = []) {
   return labels.map((l) => `\`${l}\``).join(" ");
 }
 
-function formatResourceRefs(resources = []) {
-  if (!resources.length) return "—";
-  return resources
-    .map((r) => (r.url ? `[${escapeMd(r.shortTitle || r.title)}](${r.url})` : `[${escapeMd(r.shortTitle || r.title)}](#resources--field-notes)`))
-    .join("<br>");
-}
-
-function shortenTitle(title) {
-  return title.length > 46 ? `${title.slice(0, 43)}...` : title;
-}
-
 function uniqueStrings(arr = []) {
   return [...new Set(arr.filter(Boolean))];
 }
@@ -479,57 +468,15 @@ function main() {
     }
   }
 
-  // Validate and resolve resources
-  const validSourceIds = new Set(outputSources.map((s) => s.id));
-  const validSkillNames = new Set(outputSkills.map((s) => s.name));
-  const normalizedResources = (manifest.resources || []).map((r) => {
-    const unknownLinks = (r.linksTo || []).filter((t) => !validSourceIds.has(t) && !validSkillNames.has(t));
-    if (unknownLinks.length) {
-      warnings.push(`[RESOURCE LINK] Resource "${r.id}" links to unknown targets: ${unknownLinks.join(", ")}`);
-    }
-    return {
-      id: r.id,
-      title: r.title,
-      shortTitle: r.shortTitle || shortenTitle(r.title),
-      type: r.type,
-      url: r.url || null,
-      author: r.author || null,
-      tip: r.tip || "",
-      linksTo: r.linksTo || [],
-    };
-  });
-
-  // Attach joined resources onto each source and each skill
-  const resourcesForTarget = (targets) => {
-    const set = new Set(targets);
-    return normalizedResources.filter((r) => r.linksTo.some((id) => set.has(id)));
-  };
-
-  for (const src of outputSources) {
-    src.resources = resourcesForTarget([src.id]).map(({ id, title, shortTitle, type, url, tip }) => ({
-      id,
-      title,
-      shortTitle,
-      type,
-      url,
-      tip,
-    }));
-  }
-
-  for (const sk of outputSkills) {
-    // Prefer direct skill resources first, then parent pack resources (deduplicated)
-    const direct = normalizedResources.filter((r) => r.linksTo.includes(sk.name));
-    const inherited = normalizedResources.filter((r) => !r.linksTo.includes(sk.name) && r.linksTo.includes(sk.sourceId));
-    sk.resources = [...direct, ...inherited].map(({ id, title, shortTitle, type, url, tip }) => ({
-      id,
-      title,
-      shortTitle,
-      type,
-      url,
-      tip,
-      inherited: !direct.some((d) => d.id === id),
-    }));
-  }
+  // Normalize directories
+  const normalizedDirectories = (manifest.directories || []).map((d) => ({
+    id: d.id,
+    title: d.title,
+    shortTitle: d.shortTitle || d.title,
+    url: d.url || null,
+    author: d.author || null,
+    description: d.description || "",
+  }));
 
   if (CHECK_ONLY) {
     if (warnings.length) {
@@ -541,7 +488,7 @@ function main() {
       console.error("Missing generated skills.json or README.md. Run `npm run sync`.");
       process.exit(1);
     }
-    console.log(`Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedResources.length} resources.`);
+    console.log(`Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories.`);
     return;
   }
 
@@ -556,7 +503,7 @@ function main() {
   }
 
   const indexData = {
-    schemaVersion: 1,
+    schemaVersion: 2,
     generatedAt: nowIso,
     owner: manifest.owner,
     repo: manifest.repo,
@@ -565,20 +512,20 @@ function main() {
     stats: {
       totalSources: outputSources.length,
       totalSkills: outputSkills.length,
-      totalResources: normalizedResources.length,
+      totalDirectories: normalizedDirectories.length,
       byCategory,
       byKind,
     },
     categories: manifest.categories,
     sources: outputSources,
     skills: outputSkills,
-    resources: normalizedResources,
+    directories: normalizedDirectories,
   };
 
   fs.writeFileSync(SKILLS_JSON_PATH, `${JSON.stringify(indexData, null, 2)}\n`, "utf8");
   fs.writeFileSync(README_PATH, generateReadme(indexData), "utf8");
 
-  console.log(`\nGenerated skills.json and README.md (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedResources.length} resources).`);
+  console.log(`\nGenerated skills.json and README.md (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories).`);
   if (warnings.length) {
     console.warn("\nWarnings:");
     for (const w of warnings) console.warn(`  - ${w}`);
@@ -590,11 +537,11 @@ function generateReadme(data) {
   lines.push("# Tony Ethera — Agent Skills Library");
   lines.push("");
   lines.push(
-    "> Running collection of the agent skills, plugins, repos, and field notes I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/)."
+    "> Running collection of the agent skills, plugins, repos, and directories I use across design engineering, architecture, and shipping software — built for both my agents and employers to inspect at [tony.ethera.studio](https://tony.ethera.studio/)."
   );
   lines.push("");
   lines.push(
-    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} installable skills** · **${data.stats.totalResources} resources & tips** · Machine-readable index: [\`skills.json\`](./skills.json)`
+    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} installable skills** · **${data.stats.totalDirectories} ${data.stats.totalDirectories === 1 ? "directory" : "directories"}** · Machine-readable index: [\`skills.json\`](./skills.json)`
   );
   lines.push("");
   lines.push("## Quick Install");
@@ -619,11 +566,11 @@ function generateReadme(data) {
   // Section 1: Sources (Repos, Plugins, Standalone Skills)
   lines.push("## Sources (Repos, Plugins & Packs)");
   lines.push("");
-  lines.push("| Source | Type | Category | Labels | Description | Resources | Skills |");
-  lines.push("| --- | --- | --- | --- | --- | --- | ---: |");
+  lines.push("| Title | Type | Category | Labels | Description | Skills |");
+  lines.push("| --- | --- | --- | --- | --- | ---: |");
 
   for (const src of data.sources) {
-    const nameCell = src.url ? `[**${escapeMd(src.name)}**](${src.url})` : `**${escapeMd(src.name)}**`;
+    const nameCell = src.repoUrl || src.url ? `[**${escapeMd(src.name)}**](${src.repoUrl || src.url})` : `**${escapeMd(src.name)}**`;
     const typeCell = `\`${src.kind}\``;
     const catCell = escapeMd(src.category);
     const labelCell = formatLabels([
@@ -631,14 +578,13 @@ function generateReadme(data) {
       ...(src.labels || []),
     ]);
     const descCell = escapeMd(src.description || "—");
-    const resCell = formatResourceRefs(src.resources);
     const countCell =
       src.sync === "reference"
         ? src.installCommand
           ? `\`${escapeMd(src.installCommand)}\``
           : "ref"
         : String(src.skillNames.length);
-    lines.push(`| ${nameCell} | ${typeCell} | ${catCell} | ${labelCell} | ${descCell} | ${resCell} | ${countCell} |`);
+    lines.push(`| ${nameCell} | ${typeCell} | ${catCell} | ${labelCell} | ${descCell} | ${countCell} |`);
   }
   lines.push("");
 
@@ -654,8 +600,8 @@ function generateReadme(data) {
 
     lines.push(`### ${cat} (${catSkills.length})`);
     lines.push("");
-    lines.push("| Skill | Pack | Type | Labels | Description | Resources |");
-    lines.push("| --- | --- | --- | --- | --- | --- |");
+    lines.push("| Skill | Pack | Type | Labels | Description |");
+    lines.push("| --- | --- | --- | --- | --- |");
 
     for (const sk of catSkills) {
       const skillLink = `[**\`${sk.name}\`**](./${sk.skillPath})`;
@@ -665,39 +611,33 @@ function generateReadme(data) {
       const typeCell = `\`${sk.kind}\``;
       const labelCell = formatLabels(sk.labels);
       const descCell = escapeMd(sk.description || sk.upstreamDescription || "—");
-      // Keep skill-level Resources cell crisp: prioritize direct links, or fall back to first 2 pack resources
-      const directResources = sk.resources.filter((r) => !r.inherited);
-      const shownResources = directResources.length ? directResources : sk.resources.slice(0, 2);
-      const resCell = formatResourceRefs(shownResources);
-      lines.push(`| ${skillLink} | ${packLink} | ${typeCell} | ${labelCell} | ${descCell} | ${resCell} |`);
+      lines.push(`| ${skillLink} | ${packLink} | ${typeCell} | ${labelCell} | ${descCell} |`);
     }
     lines.push("");
   }
 
-  // Section 3: Resources & Field Notes
-  lines.push("## Resources & Field Notes");
+  // Section 3: Directories
+  lines.push("## Directories");
   lines.push("");
-  lines.push("| Resource | Type | Links To | Notes & Tips |");
-  lines.push("| --- | --- | --- | --- |");
-  for (const res of data.resources) {
-    const titleCell = res.url ? `[**${escapeMd(res.title)}**](${res.url})` : `**${escapeMd(res.title)}**`;
-    const authorSuffix = res.author ? ` _(${escapeMd(res.author)})_` : "";
-    const typeCell = `\`${res.type}\``;
-    const linksCell = (res.linksTo || []).map((id) => `\`${id}\``).join(" ");
-    const tipCell = escapeMd(res.tip || "—");
-    lines.push(`| ${titleCell}${authorSuffix} | ${typeCell} | ${linksCell} | ${tipCell} |`);
+  lines.push("| Directory | Description |");
+  lines.push("| --- | --- |");
+  for (const dir of data.directories) {
+    const titleCell = dir.url ? `[**${escapeMd(dir.title)}**](${dir.url})` : `**${escapeMd(dir.title)}**`;
+    const authorSuffix = dir.author ? ` _(${escapeMd(dir.author)})_` : "";
+    const descCell = escapeMd(dir.description || "—");
+    lines.push(`| ${titleCell}${authorSuffix} | ${descCell} |`);
   }
   lines.push("");
 
   // Section 4: Maintenance
   lines.push("## Maintaining This Library");
   lines.push("");
-  lines.push("Edit [`manifest.json`](./manifest.json) to add repos/plugins, customize your personal `description` or `labels`, or attach new `resources` and tips, then run:");
+  lines.push("Edit [`manifest.json`](./manifest.json) to add repos/plugins, customize your personal `description` or `labels`, or add to `directories`, then run:");
   lines.push("");
   lines.push("```bash");
   lines.push("npm run sync    # Pull latest upstream skills, keep backups if any vanish, rebuild docs");
   lines.push("npm run build   # Fast local rebuild of skills.json & README.md after editing manifest.json");
-  lines.push("npm run check   # Validate manifest links, categories, and synced SKILL.md files");
+  lines.push("npm run check   # Validate manifest categories and synced SKILL.md files");
   lines.push("```");
   lines.push("");
   lines.push("To add your own custom skill, create `skills/<my-skill>/SKILL.md` and register a source with `\"sync\": \"local\"` in `manifest.json`.");

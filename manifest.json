@@ -606,86 +606,14 @@
       }
     }
   ],
-  "resources": [
+  "directories": [
     {
-      "id": "ui-skills-directory",
-      "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
+      "id": "ui-skills",
+      "title": "UI Skills",
       "shortTitle": "ui-skills.com",
-      "type": "directory",
       "url": "https://www.ui-skills.com",
       "author": "Julien Thibeaut (ibelick)",
-      "linksTo": ["ibelick", "extract-taste", "baseline-ui", "ui-skills-root"],
-      "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills."
-    },
-    {
-      "id": "skills-sh-directory",
-      "title": "skills.sh — Open Agent Skills Directory & CLI",
-      "shortTitle": "skills.sh",
-      "type": "directory",
-      "url": "https://skills.sh/",
-      "author": "Vercel Labs",
-      "linksTo": [],
-      "tip": "Leaderboard and open registry powering npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity."
-    },
-    {
-      "id": "rob-shocks-pocock-pstack-osmani",
-      "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-      "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-      "author": "Rob Shocks (Switch Dimension)",
-      "linksTo": [
-        "mattpocock",
-        "addyosmani",
-        "pstack",
-        "grill-me",
-        "doubt-driven-development",
-        "performance-optimization",
-        "code-simplification",
-        "arena",
-        "swarm"
-      ],
-      "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof."
-    },
-    {
-      "id": "ras-mic-ui-design-solved",
-      "title": "UI Design Is Solved",
-      "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-      "author": "Ras Mic",
-      "linksTo": ["ibelick", "extract-taste"],
-      "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system."
-    },
-    {
-      "id": "tip-effort-tiers",
-      "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-      "shortTitle": "3-Tier Effort Rule",
-      "type": "tip",
-      "linksTo": [
-        "mattpocock",
-        "addyosmani",
-        "pstack",
-        "grill-me",
-        "tdd",
-        "spec-driven-development",
-        "doubt-driven-development",
-        "security-and-hardening"
-      ],
-      "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening."
-    },
-    {
-      "id": "tip-context-hygiene",
-      "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-      "shortTitle": "Treat Packs as Textbooks",
-      "type": "tip",
-      "linksTo": [
-        "addyosmani",
-        "mattpocock",
-        "pstack",
-        "writing-for-agents"
-      ],
-      "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up."
+      "description": "Curated design-engineering skills directory, npx ui-skills CLI, MCP server, and UI Playbook."
     }
   ]
 }

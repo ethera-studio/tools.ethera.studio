@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:37:11.305Z",
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T19:42:10.815Z",
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "repoUrl": "https://github.com/tonyethera/skills",
@@ -8,7 +8,7 @@
   "stats": {
     "totalSources": 10,
     "totalSkills": 69,
-    "totalResources": 6,
+    "totalDirectories": 1,
     "byCategory": {
       "SDLC & Planning": 10,
       "Engineering & Architecture": 8,
@@ -69,32 +69,6 @@
         "research",
         "pr",
         "writing-for-agents"
-      ],
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof."
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening."
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up."
-        }
       ]
     },
     {
@@ -131,32 +105,6 @@
         "code-simplification",
         "security-and-hardening",
         "shipping-and-launch"
-      ],
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof."
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening."
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up."
-        }
       ]
     },
     {
@@ -194,32 +142,6 @@
         "arena",
         "principle-prove-it-works",
         "principle-fix-root-causes"
-      ],
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof."
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening."
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up."
-        }
       ]
     },
     {
@@ -257,8 +179,7 @@
         "mobile-native",
         "break-ui",
         "pick-ui-library"
-      ],
-      "resources": []
+      ]
     },
     {
       "id": "hairline",
@@ -286,8 +207,7 @@
       "lastSynced": "2026-12-16T12:44:59.762Z",
       "skillNames": [
         "hairline-create"
-      ],
-      "resources": []
+      ]
     },
     {
       "id": "ibelick",
@@ -329,24 +249,6 @@
         "refine-taste",
         "session-reels",
         "ui-skills-root"
-      ],
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills."
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system."
-        }
       ]
     },
     {
@@ -376,8 +278,7 @@
       "skillNames": [
         "supabase",
         "supabase-postgres-best-practices"
-      ],
-      "resources": []
+      ]
     },
     {
       "id": "railway",
@@ -405,8 +306,7 @@
       "lastSynced": "2026-12-16T12:44:59.762Z",
       "skillNames": [
         "use-railway"
-      ],
-      "resources": []
+      ]
     },
     {
       "id": "obsidian",
@@ -440,8 +340,7 @@
         "json-canvas",
         "defuddle",
         "knap"
-      ],
-      "resources": []
+      ]
     },
     {
       "id": "janestreet",
@@ -468,8 +367,7 @@
       "lastSynced": "2026-12-16T12:54:53.633Z",
       "skillNames": [
         "socratic-tutor"
-      ],
-      "resources": []
+      ]
     }
   ],
   "skills": [
@@ -497,36 +395,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": false
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": false
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "domain-modeling",
@@ -553,36 +422,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "codebase-design",
@@ -609,36 +449,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "tdd",
@@ -664,36 +475,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": false
-        },
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "diagnosing-bugs",
@@ -719,36 +501,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "code-review",
@@ -774,36 +527,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "to-spec",
@@ -828,36 +552,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "to-tickets",
@@ -882,36 +577,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "implement-spec",
@@ -937,36 +603,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "prototype",
@@ -992,36 +629,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "research",
@@ -1047,36 +655,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "pr",
@@ -1102,36 +681,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "writing-for-agents",
@@ -1158,36 +708,7 @@
       "commitSha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": false
-        },
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "spec-driven-development",
@@ -1213,36 +734,7 @@
       "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": false
-        },
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "planning-and-task-breakdown",
@@ -1268,36 +760,7 @@
       "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "incremental-implementation",
@@ -1323,36 +786,7 @@
       "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "constraint-driven-development",
@@ -1378,36 +812,7 @@
       "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "doubt-driven-development",
@@ -1433,36 +838,7 @@
       "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": false
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": false
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "performance-optimization",
@@ -1489,36 +865,7 @@
       "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": false
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "code-simplification",
@@ -1544,36 +891,7 @@
       "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": false
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "security-and-hardening",
@@ -1599,36 +917,7 @@
       "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": false
-        },
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "shipping-and-launch",
@@ -1654,36 +943,7 @@
       "commitSha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "architect",
@@ -1709,36 +969,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "blast-radius",
@@ -1765,36 +996,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "interrogate",
@@ -1821,36 +1023,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "statechart",
@@ -1877,36 +1050,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "sharpen",
@@ -1933,36 +1077,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "unslop",
@@ -1989,36 +1104,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "swarm",
@@ -2044,36 +1130,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": false
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "arena",
@@ -2100,36 +1157,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": false
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "principle-prove-it-works",
@@ -2155,36 +1183,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "principle-fix-root-causes",
@@ -2210,36 +1209,7 @@
       "commitSha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": [
-        {
-          "id": "rob-shocks-pocock-pstack-osmani",
-          "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-          "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-          "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-          "inherited": true
-        },
-        {
-          "id": "tip-effort-tiers",
-          "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-          "shortTitle": "3-Tier Effort Rule",
-          "type": "tip",
-          "url": null,
-          "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-          "inherited": true
-        },
-        {
-          "id": "tip-context-hygiene",
-          "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-          "shortTitle": "Treat Packs as Textbooks",
-          "type": "tip",
-          "url": null,
-          "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "emil-design-eng",
@@ -2265,8 +1235,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "animate",
@@ -2292,8 +1261,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "animate-expo",
@@ -2320,8 +1288,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "animation-performance",
@@ -2347,8 +1314,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "choreograph",
@@ -2373,8 +1339,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "gestures",
@@ -2401,8 +1366,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "apple-design",
@@ -2429,8 +1393,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "mobile-native",
@@ -2457,8 +1420,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "break-ui",
@@ -2484,8 +1446,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "pick-ui-library",
@@ -2512,8 +1473,7 @@
       "commitSha": "8660acef2380863cd8a6f40febd208e4f396d0d2",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "hairline-create",
@@ -2539,8 +1499,7 @@
       "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "baseline-ui",
@@ -2567,27 +1526,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": false
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "component-canvas",
@@ -2614,27 +1553,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "create-canvas",
@@ -2661,27 +1580,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "create-design-md",
@@ -2708,27 +1607,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "device-frames",
@@ -2755,27 +1634,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "extract-taste",
@@ -2801,27 +1660,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": false
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": false
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "filming-software",
@@ -2848,27 +1687,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "fixing-accessibility",
@@ -2895,27 +1714,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "fixing-metadata",
@@ -2942,27 +1741,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "fixing-motion-performance",
@@ -2989,27 +1768,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "improve-ui",
@@ -3036,27 +1795,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "photographing-software",
@@ -3083,27 +1822,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "refine-taste",
@@ -3129,27 +1848,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "session-reels",
@@ -3176,27 +1875,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": true
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "ui-skills-root",
@@ -3223,27 +1902,7 @@
       "commitSha": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T19:32:42.411Z",
-      "resources": [
-        {
-          "id": "ui-skills-directory",
-          "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
-          "shortTitle": "ui-skills.com",
-          "type": "directory",
-          "url": "https://www.ui-skills.com",
-          "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-          "inherited": false
-        },
-        {
-          "id": "ras-mic-ui-design-solved",
-          "title": "UI Design Is Solved",
-          "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-          "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-          "inherited": true
-        }
-      ]
+      "lastSynced": "2026-12-16T19:32:42.411Z"
     },
     {
       "name": "supabase",
@@ -3271,8 +1930,7 @@
       "commitSha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "supabase-postgres-best-practices",
@@ -3298,8 +1956,7 @@
       "commitSha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "use-railway",
@@ -3325,8 +1982,7 @@
       "commitSha": "38dc49f8f6dbc5c9fe808be05f6e619001ab6dfc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "obsidian-markdown",
@@ -3353,8 +2009,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "obsidian-bases",
@@ -3381,8 +2036,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "obsidian-cli",
@@ -3408,8 +2062,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "obsidian-headless",
@@ -3436,8 +2089,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "json-canvas",
@@ -3464,8 +2116,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "defuddle",
@@ -3492,8 +2143,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "knap",
@@ -3519,8 +2169,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:44:59.762Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:44:59.762Z"
     },
     {
       "name": "socratic-tutor",
@@ -3546,102 +2195,17 @@
       "commitSha": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-16T12:54:53.633Z",
-      "resources": []
+      "lastSynced": "2026-12-16T12:54:53.633Z"
     }
   ],
-  "resources": [
+  "directories": [
     {
-      "id": "ui-skills-directory",
-      "title": "UI Skills — Design Engineering Directory, CLI & Playbook",
+      "id": "ui-skills",
+      "title": "UI Skills",
       "shortTitle": "ui-skills.com",
-      "type": "directory",
       "url": "https://www.ui-skills.com",
       "author": "Julien Thibeaut (ibelick)",
-      "tip": "Curated registry, npx ui-skills CLI, MCP server, and UI Playbook distilling lessons across design-engineering skills.",
-      "linksTo": [
-        "ibelick",
-        "extract-taste",
-        "baseline-ui",
-        "ui-skills-root"
-      ]
-    },
-    {
-      "id": "skills-sh-directory",
-      "title": "skills.sh — Open Agent Skills Directory & CLI",
-      "shortTitle": "skills.sh",
-      "type": "directory",
-      "url": "https://skills.sh/",
-      "author": "Vercel Labs",
-      "tip": "Leaderboard and open registry powering npx skills add / find / update across Claude Code, Cursor, Codex, and Antigravity.",
-      "linksTo": []
-    },
-    {
-      "id": "rob-shocks-pocock-pstack-osmani",
-      "title": "Pocock vs Pstack vs Osmani: Which Skill Pack Wins?",
-      "shortTitle": "Pocock vs Pstack vs Osmani (Video)",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=sU9MW8Ycq2M",
-      "author": "Rob Shocks (Switch Dimension)",
-      "tip": "Match ceremony to stakes (light / medium / heavy): Pocock to align fuzzy problems upfront, Osmani for full SDLC & production gates, pstack when bugs get gnarly and need hard proof.",
-      "linksTo": [
-        "mattpocock",
-        "addyosmani",
-        "pstack",
-        "grill-me",
-        "doubt-driven-development",
-        "performance-optimization",
-        "code-simplification",
-        "arena",
-        "swarm"
-      ]
-    },
-    {
-      "id": "ras-mic-ui-design-solved",
-      "title": "UI Design Is Solved",
-      "shortTitle": "UI Design Is Solved (Ras Mic Video)",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=9Wwi9zzH5kA",
-      "author": "Ras Mic",
-      "tip": "End-to-end Paper + extract-taste workflow: collect visual inspo -> extract taste into a V1 design system -> generate a V1 landing page -> iterate with Paper canvas comments -> fold changes back into the design system.",
-      "linksTo": [
-        "ibelick",
-        "extract-taste"
-      ]
-    },
-    {
-      "id": "tip-effort-tiers",
-      "title": "3-Tier Effort Rule (Light / Medium / Heavy)",
-      "shortTitle": "3-Tier Effort Rule",
-      "type": "tip",
-      "url": null,
-      "author": null,
-      "tip": "Small visual tweak -> edit & verify visually. Small feature -> grill-me + TDD. Big/fuzzy feature -> spec + phased plan + per-slice verification. Production/security/irreversible -> full review + doubt-driven-development + security hardening.",
-      "linksTo": [
-        "mattpocock",
-        "addyosmani",
-        "pstack",
-        "grill-me",
-        "tdd",
-        "spec-driven-development",
-        "doubt-driven-development",
-        "security-and-hardening"
-      ]
-    },
-    {
-      "id": "tip-context-hygiene",
-      "title": "Treat Skill Packs as Textbooks & Prune Ruthlessly",
-      "shortTitle": "Treat Packs as Textbooks",
-      "type": "tip",
-      "url": null,
-      "author": null,
-      "tip": "Every installed skill competes for context and can accidentally auto-trigger. Use npx skills add tonyethera/skills (Spacebar picker) to install only what the current repo actually needs — and update your skills whenever an agent trips up.",
-      "linksTo": [
-        "addyosmani",
-        "mattpocock",
-        "pstack",
-        "writing-for-agents"
-      ]
+      "description": "Curated design-engineering skills directory, npx ui-skills CLI, MCP server, and UI Playbook."
     }
   ]
 }

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Tony Ethera Skills Manifest",
   "type": "object",
-  "required": ["owner", "repo", "categories", "sources", "resources"],
+  "required": ["owner", "repo", "categories", "sources", "directories"],
   "properties": {
     "$schema": { "type": "string" },
     "owner": { "type": "string" },
@@ -83,27 +83,18 @@
         }
       }
     },
-    "resources": {
+    "directories": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "title", "type", "linksTo"],
+        "required": ["id", "title", "url", "description"],
         "properties": {
           "id": { "type": "string" },
           "title": { "type": "string" },
           "shortTitle": { "type": "string" },
-          "type": {
-            "type": "string",
-            "enum": ["directory", "video", "article", "docs", "repo", "tip"]
-          },
           "url": { "type": "string" },
           "author": { "type": "string" },
-          "tip": { "type": "string" },
-          "linksTo": {
-            "type": "array",
-            "items": { "type": "string" },
-            "description": "Source IDs and/or skill slugs this resource applies to."
-          }
+          "description": { "type": "string" }
         }
       }
     }
