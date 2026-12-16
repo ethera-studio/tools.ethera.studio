@@ -149,11 +149,6 @@ function escapeMd(text = "") {
   return String(text).replace(/\|/g, "\\|").replace(/\r?\n+/g, " ").trim();
 }
 
-function formatLabels(labels = []) {
-  if (!labels.length) return "—";
-  return labels.map((l) => `\`${l}\``).join(" ");
-}
-
 function uniqueStrings(arr = []) {
   return [...new Set(arr.filter(Boolean))];
 }
@@ -566,25 +561,14 @@ function generateReadme(data) {
   // Section 1: Sources (Repos, Plugins, Standalone Skills)
   lines.push("## Sources (Repos, Plugins & Packs)");
   lines.push("");
-  lines.push("| Title | Type | Category | Labels | Description | Skills |");
-  lines.push("| --- | --- | --- | --- | --- | ---: |");
+  lines.push("| Title | Category | Description |");
+  lines.push("| --- | --- | --- |");
 
   for (const src of data.sources) {
     const nameCell = src.repoUrl || src.url ? `[**${escapeMd(src.name)}**](${src.repoUrl || src.url})` : `**${escapeMd(src.name)}**`;
-    const typeCell = `\`${src.kind}\``;
     const catCell = escapeMd(src.category);
-    const labelCell = formatLabels([
-      ...(src.official ? ["official"] : []),
-      ...(src.labels || []),
-    ]);
     const descCell = escapeMd(src.description || "—");
-    const countCell =
-      src.sync === "reference"
-        ? src.installCommand
-          ? `\`${escapeMd(src.installCommand)}\``
-          : "ref"
-        : String(src.skillNames.length);
-    lines.push(`| ${nameCell} | ${typeCell} | ${catCell} | ${labelCell} | ${descCell} | ${countCell} |`);
+    lines.push(`| ${nameCell} | ${catCell} | ${descCell} |`);
   }
   lines.push("");
 
@@ -600,18 +584,16 @@ function generateReadme(data) {
 
     lines.push(`### ${cat} (${catSkills.length})`);
     lines.push("");
-    lines.push("| Skill | Pack | Type | Labels | Description |");
-    lines.push("| --- | --- | --- | --- | --- |");
+    lines.push("| Skill | Pack | Description |");
+    lines.push("| --- | --- | --- |");
 
     for (const sk of catSkills) {
       const skillLink = `[**\`${sk.name}\`**](./${sk.skillPath})`;
       const packLink = sk.upstreamUrl
         ? `[${escapeMd(sk.sourceName)}](${sk.upstreamUrl})`
         : escapeMd(sk.sourceName);
-      const typeCell = `\`${sk.kind}\``;
-      const labelCell = formatLabels(sk.labels);
       const descCell = escapeMd(sk.description || sk.upstreamDescription || "—");
-      lines.push(`| ${skillLink} | ${packLink} | ${typeCell} | ${labelCell} | ${descCell} |`);
+      lines.push(`| ${skillLink} | ${packLink} | ${descCell} |`);
     }
     lines.push("");
   }
