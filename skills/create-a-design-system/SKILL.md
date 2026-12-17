@@ -36,10 +36,10 @@ npx --yes skills add emilkowalski/skills --skill pick-ui-library emil-design-eng
 
   - **Context7** (`context7`, optional, http) — Pull current docs for Base UI, Radix, and Tailwind v4 so generated components never use stale APIs. · Config: `{ "url": "https://mcp.context7.com/mcp" }`
   - **Playwright** (`playwright`, optional, stdio) — Open the component canvas in a real browser to verify layout, focus order, and mobile breakpoints. · Config: `{ "command": "npx", "args": ["-y","@playwright/mcp@latest"] }`
-- **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0):
+- **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0; on Linux/WSL, if an installer needs an interactive `sudo` password like `playwright install chrome`, ask the user to run that 1-line command in their own terminal instead of hanging a non-interactive agent shell):
 
   - **Chrome browser (for Playwright MCP)** (optional, for Playwright MCP) — Playwright MCP requires Chrome installed locally to open pages and capture screenshots.
-    - Check: `test -x /opt/google/chrome/chrome || test -x "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`
+    - Check: `command -v google-chrome >/dev/null 2>&1 || command -v google-chrome-stable >/dev/null 2>&1 || test -x /opt/google/chrome/chrome || test -x "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`
     - Install: `npx --yes playwright install chrome`
 - **Skipped optional items:** If the user declines an optional MCP or runtime dependency (or an MCP needs a session reload), **do not call that MCP later in the workflow** — proceed cleanly using source inspection / local fallbacks instead of crashing mid-run.
 

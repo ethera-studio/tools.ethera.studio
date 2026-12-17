@@ -37,10 +37,10 @@ npx --yes skills add emilkowalski/skills --skill emil-design-eng -p -y
 - **Missing workflow MCPs** (wire ONLY after approval, preserving existing JSON keys; note that newly added MCPs require a new session/reload to expose their tools):
 
   - **Playwright** (`playwright`, optional, stdio) — Inspect rendered screens and the component canvas across desktop and mobile viewports after each pass. · Config: `{ "command": "npx", "args": ["-y","@playwright/mcp@latest"] }`
-- **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0):
+- **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0; on Linux/WSL, if an installer needs an interactive `sudo` password like `playwright install chrome`, ask the user to run that 1-line command in their own terminal instead of hanging a non-interactive agent shell):
 
   - **Chrome browser (for Playwright MCP)** (optional, for Playwright MCP) — Playwright MCP requires Chrome installed locally to open pages and capture desktop/mobile screenshots.
-    - Check: `test -x /opt/google/chrome/chrome || test -x "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`
+    - Check: `command -v google-chrome >/dev/null 2>&1 || command -v google-chrome-stable >/dev/null 2>&1 || test -x /opt/google/chrome/chrome || test -x "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`
     - Install: `npx --yes playwright install chrome`
 - **Skipped optional items:** If the user declines an optional MCP or runtime dependency (or an MCP needs a session reload), **do not call that MCP later in the workflow** — proceed cleanly using source inspection / local fallbacks instead of crashing mid-run.
 

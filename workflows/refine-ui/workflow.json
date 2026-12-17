@@ -59,7 +59,7 @@
           "id": "playwright-chrome",
           "name": "Chrome browser (for Playwright MCP)",
           "required": false,
-          "check": "test -x /opt/google/chrome/chrome || test -x \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+          "check": "command -v google-chrome >/dev/null 2>&1 || command -v google-chrome-stable >/dev/null 2>&1 || test -x /opt/google/chrome/chrome || test -x \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
           "install": "npx --yes playwright install chrome",
           "when": "Playwright MCP requires Chrome installed locally to open pages and capture desktop/mobile screenshots."
         }

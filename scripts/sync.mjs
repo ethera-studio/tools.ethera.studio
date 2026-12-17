@@ -305,7 +305,7 @@ function buildOrchestratorSkillMd(wf, workflowMdRaw) {
   }
 
   if (allDeps.length) {
-    lines.push("- **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0):");
+    lines.push("- **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0; on Linux/WSL, if an installer needs an interactive `sudo` password like `playwright install chrome`, ask the user to run that 1-line command in their own terminal instead of hanging a non-interactive agent shell):");
     lines.push("");
     for (const dep of allDeps) {
       const req = dep.required ? "required" : "optional";
