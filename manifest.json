@@ -344,7 +344,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
-      "tag": "Motion",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "daily-driver",
@@ -892,7 +892,7 @@
       "subdir": "skills",
       "license": "MIT",
       "official": true,
-      "tag": "Data",
+      "tag": "Cloud",
       "category": "Cloud & Data",
       "labels": [
         "daily-driver",
@@ -932,7 +932,7 @@
       "subdir": "plugins/railway/skills",
       "license": "MIT",
       "official": true,
-      "tag": "Infra",
+      "tag": "Cloud",
       "category": "Cloud & Data",
       "labels": [
         "infra",
@@ -962,7 +962,7 @@
       "subdir": "plugins/obsidian/skills",
       "license": "MIT",
       "official": true,
-      "tag": "Knowledge",
+      "tag": "Tools",
       "category": "Knowledge & Discovery",
       "labels": [
         "vaults",
@@ -1039,7 +1039,7 @@
       "subdir": "",
       "license": "MIT",
       "official": true,
-      "tag": "Learning",
+      "tag": "Tools",
       "category": "Knowledge & Discovery",
       "labels": [
         "learning"
@@ -1069,7 +1069,7 @@
       "subdir": "skills",
       "license": "MIT",
       "official": true,
-      "tag": "Data",
+      "tag": "Tools",
       "category": "Knowledge & Discovery",
       "labels": [
         "scraping",
@@ -1357,7 +1357,7 @@
       "branch": "main",
       "subdir": ".cursor-plugin/skills",
       "license": "MIT",
-      "tag": "RE",
+      "tag": "Tools",
       "category": "Engineering & Architecture",
       "labels": [
         "reverse-engineering",
@@ -1540,7 +1540,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
-      "tag": "Brand",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "logo",
@@ -1582,7 +1582,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
-      "tag": "WebGL",
+      "tag": "3D",
       "category": "Design & Motion",
       "labels": [
         "glsl",
@@ -1645,7 +1645,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
-      "tag": "CAD",
+      "tag": "3D",
       "category": "Engineering & Architecture",
       "labels": [
         "cad",
@@ -1687,7 +1687,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
-      "tag": "Pixel",
+      "tag": "Games",
       "category": "Design & Motion",
       "labels": [
         "pixel-art",
@@ -1708,7 +1708,7 @@
       "branch": "main",
       "subdir": "skills",
       "license": "MIT",
-      "tag": "Pixel",
+      "tag": "Games",
       "category": "Design & Motion",
       "labels": [
         "pixel-art",
@@ -1728,7 +1728,7 @@
       "repo": "yusen-dev/living-ascii",
       "branch": "main",
       "license": "MIT",
-      "tag": "Motion",
+      "tag": "3D",
       "category": "Design & Motion",
       "labels": [
         "ascii",
