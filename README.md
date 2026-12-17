@@ -73,7 +73,7 @@ npx -y github:tonyethera/skills --workflow create-a-design-system
 
 | MCP | Description |
 | --- | --- |
-| [**Executor**](https://executor.sh) _(Useful Software Co)_ | Unified MCP tool gateway to search, inspect, and run connected integrations through one endpoint without bloating agent context. |
+| [**Executor**](https://executor.sh) _(Useful Software Co)_ | Unified MCP gateway to search, inspect, and run connected integrations through one endpoint. |
 | [**Paper**](https://paper.design/docs/mcp) _(Paper)_ | Read, inspect, and write HTML/CSS-native layouts, artboards, and design tokens directly on Paper canvases. |
 | [**Figma**](https://developers.figma.com/docs/figma-mcp-server/) _(Figma)_ | Pull Figma frames, variables, design tokens, and Code Connect component mappings straight into coding agents. |
 | [**Supabase**](https://supabase.com/docs/guides/ai-tools/mcp) _(Supabase)_ | Manage Postgres schemas, SQL queries, migrations, edge functions, logs, and preview branches directly from agents. |
