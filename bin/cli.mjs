@@ -1,15 +1,18 @@
 #!/usr/bin/env node
 /**
  * Interactive upstream-first installer for Tony Ethera's Agent Skills Library.
- * Run via: npx github:tonyethera/skills
+ * Run via: npx -y github:tonyethera/skills
  *
+ * - Auto-fetches latest skills.json from GitHub (2s timeout, falls back to local bundle)
  * - Groups multi-skill sources in manifest order (Authors -> Companies -> Standalone)
  * - Groups all 1-skill sources under "Other" at the bottom
  * - Collapsed by default; Tab (or <-/->) expands/collapses; Space toggles group or skill
- * - Executes each selected author's real upstream `npx skills add <target>` command
+ * - Detects only the agents actually installed on your machine once, then runs each
+ *   selected author's real upstream `npx skills add <target>` command
  */
 
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import readline from "node:readline";
 import { spawnSync } from "node:child_process";
@@ -17,7 +20,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SKILLS_JSON_PATH = path.resolve(__dirname, "..", "skills.json");
-const RAW_SKILLS_URL = "https://raw.githubusercontent.com/tonyethera/skills/refs/heads/main/skills.json";
+const RAW_SKILLS_URL = "https://raw.githubusercontent.com/tonyethera/skills/main/skills.json";
 
 const C = {
   reset: "\x1b[0m",
@@ -39,7 +42,7 @@ function parseArgs(argv) {
     help: false,
     list: false,
     dryRun: false,
-    refresh: false,
+    offline: false,
     scope: null, // "project" | "global" | null
     yes: false,
     copy: false,
@@ -52,7 +55,7 @@ function parseArgs(argv) {
     if (a === "-h" || a === "--help") opts.help = true;
     else if (a === "-l" || a === "--list") opts.list = true;
     else if (a === "--dry-run") opts.dryRun = true;
-    else if (a === "--refresh") opts.refresh = true;
+    else if (a === "--offline") opts.offline = true;
     else if (a === "-g" || a === "--global") opts.scope = "global";
     else if (a === "-p" || a === "--project") opts.scope = "project";
     else if (a === "-y" || a === "--yes") opts.yes = true;
@@ -72,7 +75,7 @@ function printHelp() {
 ${paint(C.bold, "tonyethera/skills")} — Interactive upstream agent skills installer
 
 ${paint(C.bold, "Usage:")}
-  npx github:tonyethera/skills [options]
+  npx -y github:tonyethera/skills [options]
 
 ${paint(C.bold, "Controls:")}
   ↑ / ↓          Move cursor
@@ -84,27 +87,110 @@ ${paint(C.bold, "Controls:")}
 
 ${paint(C.bold, "Options:")}
   -p, --project        Install to current project (.agents/skills)
-  -g, --global         Install globally (~/.agents/skills)
-  -a, --agent <list>   Forward target agent(s) to npx skills add (e.g. claude-code cursor)
-  -y, --yes            Skip confirmation prompts inside npx skills add
+  -g, --global         Install globally (~/.agents/skills + selected agent folders)
+  -a, --agent <list>   Target agent IDs (e.g. antigravity claude-code codex cursor)
+  -y, --yes            Skip prompts inside npx skills add (enabled automatically after agent pick)
   --copy / --symlink   Forward placement mode to npx skills add
   --dry-run            Print the upstream author commands without running them
   -l, --list           List all grouped sources and skills
-  --refresh            Fetch latest skills.json from GitHub instead of local bundle
+  --offline            Use bundled skills.json without checking GitHub
   -h, --help           Show help
 `);
 }
 
-async function loadCatalog(refresh) {
-  if (refresh) {
+async function loadCatalog(offline) {
+  if (!offline && typeof fetch === "function") {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 2000);
     try {
-      const res = await fetch(`${RAW_SKILLS_URL}?t=${Date.now()}`, { cache: "no-store" });
-      if (res.ok) return await res.json();
+      const res = await fetch(`${RAW_SKILLS_URL}?t=${Math.floor(Date.now() / 60000)}`, {
+        signal: controller.signal,
+        cache: "no-store",
+      });
+      if (res.ok) {
+        const remote = await res.json();
+        if (remote && Array.isArray(remote.sources) && Array.isArray(remote.skills)) {
+          clearTimeout(timer);
+          return remote;
+        }
+      }
     } catch {
-      // Fall back to local skills.json
+      // Fall back silently to bundled skills.json
+    } finally {
+      clearTimeout(timer);
     }
   }
   return JSON.parse(fs.readFileSync(SKILLS_JSON_PATH, "utf8"));
+}
+
+function detectInstalledAgents(scope) {
+  const home = os.homedir();
+  const has = (...relPaths) => relPaths.some((p) => fs.existsSync(path.join(home, p)));
+  const claudeDir = process.env.CLAUDE_CONFIG_DIR || path.join(home, ".claude");
+  const codexDir = process.env.CODEX_HOME || path.join(home, ".codex");
+  const hermesDir = process.env.HERMES_HOME || path.join(home, ".hermes");
+
+  const candidates = [
+    {
+      id: "antigravity",
+      label: "Antigravity",
+      hint: scope === "global" ? "~/.gemini/config/skills" : ".agents/skills",
+      detected: has(".gemini/antigravity", ".gemini/antigravity-cli", ".gemini/antigravity-ide", ".gemini/config/config.json", ".gemini/config/skills"),
+    },
+    {
+      id: "claude-code",
+      label: "Claude Code",
+      hint: scope === "global" ? "~/.claude/skills" : ".claude/skills",
+      detected: fs.existsSync(claudeDir),
+    },
+    {
+      id: "codex",
+      label: "Codex",
+      hint: scope === "global" ? "~/.agents/skills" : ".agents/skills",
+      detected: fs.existsSync(codexDir),
+    },
+    {
+      id: "cursor",
+      label: "Cursor",
+      hint: scope === "global" ? "~/.agents/skills" : ".agents/skills",
+      detected: has(".cursor"),
+    },
+    {
+      id: "gemini-cli",
+      label: "Gemini CLI",
+      hint: scope === "global" ? "~/.agents/skills" : ".agents/skills",
+      detected: has(".gemini/settings.json"),
+    },
+    {
+      id: "openclaw",
+      label: "OpenClaw",
+      hint: scope === "global" ? "~/.openclaw/skills" : "skills",
+      detected: has(".openclaw"),
+    },
+    {
+      id: "hermes-agent",
+      label: "Hermes Agent",
+      hint: scope === "global" ? "~/.hermes/skills" : ".hermes/skills",
+      detected: fs.existsSync(hermesDir),
+    },
+    {
+      id: "opencode",
+      label: "OpenCode",
+      hint: scope === "global" ? "~/.agents/skills" : ".agents/skills",
+      detected: has(".config/opencode"),
+    },
+    {
+      id: "windsurf",
+      label: "Windsurf",
+      hint: scope === "global" ? "~/.codeium/windsurf/skills" : ".windsurf/skills",
+      detected: has(".codeium/windsurf"),
+    },
+  ];
+
+  const found = candidates.filter((c) => c.detected);
+  if (found.length) return found;
+  // Fallback if none detected on a fresh machine
+  return candidates.slice(0, 4);
 }
 
 function buildGroups(catalog) {
@@ -192,7 +278,7 @@ function countWrappedRows(lines, cols) {
 function runPicker(groups, totalSkills) {
   return new Promise((resolve) => {
     const selected = new Set(); // skill composite IDs
-    const expanded = new Set(); // collapsed by default!
+    const expanded = new Set(); // collapsed by default
     let query = "";
     let cursor = 0;
     let lastRows = 0;
@@ -300,7 +386,6 @@ function runPicker(groups, totalSkills) {
           }
         }
 
-        // Focused detail footer
         const cur = entries[cursor];
         let detail = "";
         if (cur?.type === "group") {
@@ -453,7 +538,7 @@ function promptScope() {
   return new Promise((resolve) => {
     const choices = [
       { value: "project", label: "Project", hint: "current directory (.agents/skills)" },
-      { value: "global", label: "Global", hint: "home directory (~/.agents/skills)" },
+      { value: "global", label: "Global", hint: "home directory (~/.agents/skills + agent symlinks)" },
     ];
     let idx = 0;
     let lastRows = 0;
@@ -519,6 +604,100 @@ function promptScope() {
   });
 }
 
+function promptAgents(detected) {
+  return new Promise((resolve) => {
+    const selected = new Set(detected.map((a) => a.id));
+    let cursor = 0;
+    let lastRows = 0;
+    let settled = false;
+
+    const silentOut = new (class {
+      write() {}
+    })();
+    const rl = readline.createInterface({ input: process.stdin, output: silentOut, terminal: false });
+    if (process.stdin.isTTY) process.stdin.setRawMode(true);
+    readline.emitKeypressEvents(process.stdin, rl);
+
+    function render(mode = "active") {
+      const cols = process.stdout.columns || 90;
+      const bar = paint(C.dim, "│");
+      const lines = [];
+      if (mode === "submit") {
+        const names = detected.filter((a) => selected.has(a.id)).map((a) => a.label).join(", ");
+        lines.push(`${paint(C.green, "◇")}  ${paint(C.bold, `Agents: ${names}`)}`);
+      } else if (mode === "cancel") {
+        lines.push(`${paint(C.red, "■")}  ${paint(C.dim, "Cancelled")}`);
+      } else {
+        lines.push(`${paint(C.cyan, "◆")}  ${paint(C.bold, "Detected agents on this machine")} ${paint(C.dim, "(space toggle · ctrl+a all · enter confirm)")}`);
+        detected.forEach((a, i) => {
+          const isCur = i === cursor;
+          const isSel = selected.has(a.id);
+          const ptr = isCur ? paint(C.cyan, "❯") : " ";
+          const radio = isSel ? paint(C.green, "●") : paint(C.dim, "○");
+          const label = isCur ? paint(C.underline, paint(C.bold, a.label)) : a.label;
+          lines.push(`${bar} ${ptr} ${radio} ${label} ${paint(C.dim, `(${a.hint})`)}`);
+        });
+        lines.push(paint(C.dim, "└"));
+      }
+      const clear = lastRows > 0 ? `\x1b[${lastRows}A\x1b[J` : "";
+      process.stdout.write(clear + lines.join("\n") + "\n");
+      lastRows = countWrappedRows(lines, cols);
+    }
+
+    function cleanup() {
+      process.stdin.removeListener("keypress", onKey);
+      if (process.stdin.isTTY) process.stdin.setRawMode(false);
+      rl.close();
+    }
+
+    function finish(val) {
+      if (settled) return;
+      settled = true;
+      render(val ? "submit" : "cancel");
+      cleanup();
+      resolve(val);
+    }
+
+    function onKey(_str, key) {
+      if (!key) return;
+      if ((key.ctrl && key.name === "c") || key.name === "escape") return finish(null);
+      if (key.name === "up" || (key.ctrl && key.name === "p")) {
+        cursor = Math.max(0, cursor - 1);
+        render();
+        return;
+      }
+      if (key.name === "down" || (key.ctrl && key.name === "n")) {
+        cursor = Math.min(detected.length - 1, cursor + 1);
+        render();
+        return;
+      }
+      if (key.name === "space") {
+        const id = detected[cursor].id;
+        if (selected.has(id)) selected.delete(id);
+        else selected.add(id);
+        render();
+        return;
+      }
+      if (key.ctrl && key.name === "a") {
+        const allSel = detected.every((a) => selected.has(a.id));
+        for (const a of detected) {
+          if (allSel) selected.delete(a.id);
+          else selected.add(a.id);
+        }
+        render();
+        return;
+      }
+      if (key.name === "return") {
+        if (selected.size === 0) return;
+        finish(detected.filter((a) => selected.has(a.id)).map((a) => a.id));
+      }
+    }
+
+    process.stdin.on("keypress", onKey);
+    render();
+  });
+}
+
 function buildAuthorPlans(catalog, selectedSet, opts) {
   const skillsById = new Map();
   for (const sk of catalog.skills || []) {
@@ -547,7 +726,7 @@ function buildAuthorPlans(catalog, selectedSet, opts) {
     if (opts.agents.length) args.push("-a", ...opts.agents);
     if (opts.yes) args.push("-y");
     if (opts.copy) args.push("--copy");
-    if (opts.symlink) args.push("--symlink");
+    else if (opts.symlink) args.push("--symlink");
 
     const displayArgs = args.slice(4).map((a) => (a === "*" ? "'*'" : a));
     plans.push({
@@ -569,7 +748,7 @@ async function main() {
     return;
   }
 
-  const catalog = await loadCatalog(opts.refresh);
+  const catalog = await loadCatalog(opts.offline);
   const groups = buildGroups(catalog);
 
   if (opts.list) {
@@ -591,6 +770,15 @@ async function main() {
     const scope = await promptScope();
     if (!scope) process.exit(0);
     opts.scope = scope;
+  }
+
+  if (!opts.agents.length) {
+    const detected = detectInstalledAgents(opts.scope);
+    const chosenAgents = await promptAgents(detected);
+    if (!chosenAgents || !chosenAgents.length) process.exit(0);
+    opts.agents = chosenAgents;
+    // Since user already confirmed skills, scope, and agents once, skip repetitive per-repo prompts
+    opts.yes = true;
   }
 
   const plans = buildAuthorPlans(catalog, selectedSet, opts);
@@ -625,6 +813,7 @@ async function main() {
     process.exit(1);
   }
   console.log(paint(C.green, "Done — installed directly from each upstream author."));
+  console.log(paint(C.dim, "Open a new agent conversation to load newly installed skills."));
 }
 
 main().catch((err) => {

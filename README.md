@@ -8,17 +8,17 @@
 
 ```bash
 # Interactive picker — Tab to expand authors, Space to toggle a pack or individual skills
-# Runs each selected author's upstream install command directly
-npx github:tonyethera/skills
+# Detects your installed agents once and runs each author's upstream install command directly
+npx -y github:tonyethera/skills
 
 # Preview commands without installing
-npx github:tonyethera/skills --dry-run
+npx -y github:tonyethera/skills --dry-run
 
 # List all indexed sources and skills
-npx github:tonyethera/skills --list
+npx -y github:tonyethera/skills --list
 ```
 
-> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running `npx github:tonyethera/skills` lets you pick authors or individual skills, then executes each author's own `npx skills add <upstream>` command so lockfiles, plugins, and updates stay native.
+> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running `npx -y github:tonyethera/skills` lets you pick authors or individual skills, then executes each author's own `npx skills add <upstream>` command so lockfiles, plugins, and updates stay native.
 
 ## Sources
 

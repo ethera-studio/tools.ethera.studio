@@ -392,7 +392,7 @@ function main() {
     owner: manifest.owner,
     repo: manifest.repo,
     repoUrl: `https://github.com/${manifest.repo}`,
-    installCommand: `npx github:${manifest.repo}`,
+    installCommand: `npx -y github:${manifest.repo}`,
     stats: {
       totalSources: outputSources.length,
       totalSkills: outputSkills.length,
@@ -436,18 +436,18 @@ function generateReadme(data) {
   lines.push("");
   lines.push("```bash");
   lines.push("# Interactive picker — Tab to expand authors, Space to toggle a pack or individual skills");
-  lines.push("# Runs each selected author's upstream install command directly");
-  lines.push(`npx github:${data.repo}`);
+  lines.push("# Detects your installed agents once and runs each author's upstream install command directly");
+  lines.push(`npx -y github:${data.repo}`);
   lines.push("");
   lines.push("# Preview commands without installing");
-  lines.push(`npx github:${data.repo} --dry-run`);
+  lines.push(`npx -y github:${data.repo} --dry-run`);
   lines.push("");
   lines.push("# List all indexed sources and skills");
-  lines.push(`npx github:${data.repo} --list`);
+  lines.push(`npx -y github:${data.repo} --list`);
   lines.push("```");
   lines.push("");
   lines.push(
-    "> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running `npx github:tonyethera/skills` lets you pick authors or individual skills, then executes each author's own `npx skills add <upstream>` command so lockfiles, plugins, and updates stay native."
+    `> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running \`npx -y github:${data.repo}\` lets you pick authors or individual skills, then executes each author's own \`npx skills add <upstream>\` command so lockfiles, plugins, and updates stay native.`
   );
   lines.push("");
 
