@@ -183,7 +183,27 @@ function main() {
       let commitDate = prevSource?.commitDate || null;
       let discoveredList = null;
 
-      if (shouldFetch && source.repo) {
+      if (source.sync === "local") {
+        const requested = Array.isArray(source.include) ? source.include : [];
+        discoveredList = [];
+        for (const slug of requested) {
+          const skillMdPath = path.join(ROOT, "skills", slug, "SKILL.md");
+          if (!fs.existsSync(skillMdPath)) {
+            warnings.push(`[MISSING LOCAL] Expected local skill at skills/${slug}/SKILL.md`);
+            continue;
+          }
+          const fm = parseFrontmatter(fs.readFileSync(skillMdPath, "utf8"));
+          const relPath = `skills/${slug}/SKILL.md`;
+          discoveredList.push({
+            name: fm.name || slug,
+            frontmatterName: fm.name || slug,
+            upstreamDescription: fm.description || "",
+            upstreamRelPath: relPath,
+            upstreamSkillUrl: `https://github.com/${manifest.repo}/blob/main/${relPath}`,
+          });
+        }
+        sourceStatus = "local";
+      } else if (shouldFetch && source.repo) {
         process.stdout.write(`Indexing ${source.id} (${source.repo})... `);
         try {
           const cloned = cloneRepoSparse(source.repo, branch, source.subdir || "", tempRoot);
@@ -267,7 +287,7 @@ function main() {
           sourceId: source.id,
           sourceName: source.name,
           kind: source.kind,
-          sync: "index",
+          sync: source.sync === "local" ? "local" : "index",
           official: !!source.official,
           tag: ov.tag || source.tag || skillCat,
           category: skillCat,
@@ -290,7 +310,7 @@ function main() {
         id: source.id,
         name: source.name,
         kind: source.kind,
-        sync: "index",
+        sync: source.sync === "local" ? "local" : "index",
         official: !!source.official,
         tag: source.tag || source.category,
         repo: source.repo || null,
@@ -304,6 +324,7 @@ function main() {
         category: source.category,
         labels: uniqueStrings(source.labels || []),
         description: source.description || "",
+        whenToUse: source.whenToUse || "",
         status: sourceStatus,
         commitSha,
         commitDate,
@@ -430,14 +451,15 @@ function generateReadme(data) {
   // Section 1: Sources
   lines.push("## Sources");
   lines.push("");
-  lines.push("| Title | Category | Description |");
-  lines.push("| --- | --- | --- |");
+  lines.push("| Title | Category | Description | When to use |");
+  lines.push("| --- | --- | --- | --- |");
 
   for (const src of data.sources) {
     const nameCell = src.repoUrl ? `[**${escapeMd(src.name)}**](${src.repoUrl})` : `**${escapeMd(src.name)}**`;
     const catCell = escapeMd(src.category);
     const descCell = escapeMd(src.description || "—");
-    lines.push(`| ${nameCell} | ${catCell} | ${descCell} |`);
+    const whenCell = escapeMd(src.whenToUse || "—");
+    lines.push(`| ${nameCell} | ${catCell} | ${descCell} | ${whenCell} |`);
   }
   lines.push("");
 

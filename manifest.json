@@ -25,7 +25,7 @@
         "daily-driver",
         "planning"
       ],
-      "description": "Small, composable skills for getting aligned on what we are building before writing code. My go-to when a problem is fuzzy or on long-lived codebases where domain design matters.",
+      "description": "Composable planning, domain modeling, TDD, and PR review skills.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -134,7 +134,8 @@
           ],
           "description": "Author and tighten my own SKILL.md, AGENTS.md, and CLAUDE.md instructions."
         }
-      }
+      },
+      "whenToUse": "Requirements are fuzzy or architecture needs alignment before coding."
     },
     {
       "id": "addyosmani",
@@ -150,7 +151,7 @@
         "sdlc",
         "production"
       ],
-      "description": "Full 6-stage SDLC (Define, Plan, Build, Verify, Review, Ship) with anti-rationalization tables and reviewer personas. Reach for this on production builds, team shipping, security hardening, and web perf.",
+      "description": "Full 6-stage SDLC (Define -> Ship) with reviewer personas and checklists.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -229,7 +230,8 @@
           ],
           "description": "Final pre-release checklist covering rollout, observability, and launch readiness."
         }
-      }
+      },
+      "whenToUse": "Production builds needing strict specs, security hardening, and web perf."
     },
     {
       "id": "pstack",
@@ -246,7 +248,7 @@
         "cursor",
         "verification"
       ],
-      "description": "Evidence-first engineering and verification stack ('the best spec is the code'). Reach for this when bugs are gnarly, migrations are risky, or long-running agents need hard proof it works.",
+      "description": "Evidence-first engineering, verification, and adversarial multi-model review.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -331,7 +333,8 @@
           "description": "Enforce fixing underlying failure mechanisms instead of patching symptoms."
         }
       },
-      "installTarget": "https://github.com/cursor/plugins/tree/main/pstack"
+      "installTarget": "https://github.com/cursor/plugins/tree/main/pstack",
+      "whenToUse": "Bugs are gnarly, migrations are risky, or agents need hard runtime proof."
     },
     {
       "id": "emilkowalski",
@@ -347,7 +350,7 @@
         "daily-driver",
         "motion"
       ],
-      "description": "Design engineering craft, spring physics, touch gestures, and animation restraint. Used heavily across web and mobile builds like Famealy.",
+      "description": "Design engineering craft, spring physics, touch gestures, and animation restraint.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -431,7 +434,8 @@
           ],
           "description": "Choose the right accessible primitive and component library for a given product."
         }
-      }
+      },
+      "whenToUse": "Polishing web or mobile UIs so transitions and interactions feel tactile."
     },
     {
       "id": "ibelick",
@@ -447,7 +451,7 @@
         "taste",
         "design-eng"
       ],
-      "description": "Full design-engineering toolkit from Julien Thibeaut (ibelick): taste extraction and refinement, UI audits, spatial canvases, product photography/film, accessibility, metadata, and motion perf.",
+      "description": "Taste extraction, UI audits, spatial canvases, product media, and a11y/SEO fixes.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -574,7 +578,8 @@
           ],
           "description": "Select the smallest useful UI Skills context through the ui-skills CLI before starting UI work."
         }
-      }
+      },
+      "whenToUse": "Translating visual references into code or auditing UI taste and motion perf."
     },
     {
       "id": "aws",
@@ -592,7 +597,7 @@
         "bedrock",
         "infra"
       ],
-      "description": "Official AWS toolkit for signing in, inspecting existing deployments, securing IAM and secrets, and building across Bedrock, CDK, serverless, and JS/Python SDKs.",
+      "description": "Official AWS toolkit for CLI auth, live inspection, IAM, Bedrock, CDK, and SDKs.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -735,7 +740,8 @@
           "description": "Idiomatic boto3 and botocore patterns for Python services calling AWS APIs."
         }
       },
-      "installTarget": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core"
+      "installTarget": "https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core",
+      "whenToUse": "Operating existing AWS accounts, debugging deployed stacks, or wiring Bedrock."
     },
     {
       "id": "cloudflare",
@@ -753,7 +759,7 @@
         "workers",
         "edge"
       ],
-      "description": "Official Cloudflare skills for Workers, Pages, Wrangler and cf CLI, Next.js and framework deployments, Durable Objects, Agents SDK, and Turnstile.",
+      "description": "Official skills for Workers, Pages, Wrangler/cf CLI, Next.js, Durable Objects, and Turnstile.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -852,7 +858,8 @@
           ],
           "description": "Wire up Cloudflare Turnstile bot protection across frontend forms and server-side siteverify."
         }
-      }
+      },
+      "whenToUse": "Deploying edge apps, debugging 52x/403 errors, or building Cloudflare agents."
     },
     {
       "id": "supabase",
@@ -869,7 +876,7 @@
         "daily-driver",
         "postgres"
       ],
-      "description": "Official Supabase and Postgres engineering guardrails covering schema design, RLS security, migrations, and query performance.",
+      "description": "Official Supabase and Postgres guardrails for schemas, RLS, Auth, and SQL perf.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -891,7 +898,8 @@
           ],
           "description": "Always load before altering tables, writing migrations, indexing, or auditing RLS policies."
         }
-      }
+      },
+      "whenToUse": "Before altering tables, writing migrations, indexing, or auditing RLS policies."
     },
     {
       "id": "railway",
@@ -908,7 +916,7 @@
         "infra",
         "deploy"
       ],
-      "description": "Operate Railway services, databases, buckets, domains, and deployments directly from agents.",
+      "description": "Official skill for operating Railway services, databases, buckets, and deployments.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -920,7 +928,8 @@
           ],
           "description": "Provision services, configure env vars, debug build failures, and inspect logs on Railway."
         }
-      }
+      },
+      "whenToUse": "Provisioning infra, configuring env vars, or diagnosing live build logs."
     },
     {
       "id": "obsidian",
@@ -937,7 +946,7 @@
         "vaults",
         "cli"
       ],
-      "description": "Official Obsidian plugin suite for vaults, Bases, JSON Canvas, headless sync, and clean web-to-markdown extraction.",
+      "description": "Official suite for vaults, Bases, JSON Canvas, headless sync, and Defuddle.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -996,7 +1005,8 @@
           ],
           "description": "Render structured JSON/CSV or Defuddle output into clean templated markdown notes."
         }
-      }
+      },
+      "whenToUse": "Automating vault workflows, visual canvases, or clean web/YouTube extraction."
     },
     {
       "id": "janestreet",
@@ -1012,7 +1022,7 @@
       "labels": [
         "learning"
       ],
-      "description": "Internal agent skills open-sourced by Jane Street, starting with structured Socratic tutoring to build real mastery instead of passive reading.",
+      "description": "Open-sourced internal Socratic tutoring skill built for deep technical mastery.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -1025,7 +1035,8 @@
           ],
           "description": "Turn the agent into a strict Socratic tutor ('teach me X') with diagnostic placement, a 0-5 subskill map, spaced review, and a final mastery check."
         }
-      }
+      },
+      "whenToUse": "Learning a new concept via active diagnostic drills instead of passive reading."
     },
     {
       "id": "monid",
@@ -1043,7 +1054,7 @@
         "enrichment",
         "cli"
       ],
-      "description": "Unified CLI and tool marketplace for web scraping, data enrichment, social feeds, search, and structured API access.",
+      "description": "Unified CLI and tool marketplace for scraping, enrichment, search, and APIs.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -1056,7 +1067,8 @@
           ],
           "description": "Discover and execute hundreds of scraping, enrichment, search, and API endpoints through a single CLI."
         }
-      }
+      },
+      "whenToUse": "Need structured web, social, or company data without building a custom scraper."
     },
     {
       "id": "remotion",
@@ -1074,7 +1086,7 @@
         "react",
         "motion"
       ],
-      "description": "Official Remotion skill suite for programmatic React videos: scaffolding, animations, captions, maps, elements, Studio editing, and rendering.",
+      "description": "Official React video suite for compositions, captions, maps, Studio, and rendering.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -1188,7 +1200,8 @@
           ],
           "description": "Navigate Remotion licensing requirements, checkout setup, and team seats."
         }
-      }
+      },
+      "whenToUse": "Building data-driven or component-based programmatic videos in React."
     },
     {
       "id": "hyperframes",
@@ -1206,7 +1219,7 @@
         "html",
         "motion"
       ],
-      "description": "Official HeyGen HyperFrames suite for deterministic HTML-to-MP4 video production, 450+ visual blocks, Figma-to-video, slideshows, and Remotion porting.",
+      "description": "Official HeyGen suite for deterministic HTML-to-MP4 video, 450+ blocks, and Figma motion.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -1282,7 +1295,8 @@
           ],
           "description": "Port existing Remotion, Lottie, Three.js, Motion Canvas, or After Effects animations into HyperFrames."
         }
-      }
+      },
+      "whenToUse": "Authoring launch films, explainers, or remakes in plain HTML/CSS with no React."
     },
     {
       "id": "hairline",
@@ -1298,7 +1312,7 @@
         "isometric",
         "svg"
       ],
-      "description": "Pointer-reactive isometric hairline diagrams and editorial figures for product pages and architecture visuals.",
+      "description": "Pointer-reactive isometric hairline diagrams as self-contained HTML/SVG figures.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -1310,7 +1324,8 @@
           ],
           "description": "Generate self-contained interactive isometric hairline figures that respond to cursor movement."
         }
-      }
+      },
+      "whenToUse": "Interactive editorial or architectural illustrations for product pages."
     },
     {
       "id": "rea",
@@ -1326,7 +1341,7 @@
         "reverse-engineering",
         "decompilation"
       ],
-      "description": "Reverse Engineer Anything — decompile and inspect shipped native, Electron/JS, mobile, firmware, and browser targets from runtime evidence.",
+      "description": "Reverse Engineer Anything — decompile and inspect shipped binaries, JS, and apps.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -1340,7 +1355,8 @@
           "description": "Analyze shipped binaries, Electron/JS bundles, firmware, and browser apps via decompilation and passive runtime evidence."
         }
       },
-      "installTarget": "https://github.com/morluto/rea/tree/main/.cursor-plugin"
+      "installTarget": "https://github.com/morluto/rea/tree/main/.cursor-plugin",
+      "whenToUse": "Claims require analyzing a compiled binary, Electron bundle, or runtime app."
     },
     {
       "id": "rea-video",
@@ -1357,7 +1373,7 @@
         "reverse-engineering",
         "remake"
       ],
-      "description": "Reverse-engineer any video shot by shot — classify filmed, AI-generated, or coded footage, break down overlays and audio, and output VIDEO.md remake plans.",
+      "description": "Shot-by-shot video reverse engineering outputting structured VIDEO.md remake plans.",
       "sync": "index",
       "include": "*",
       "skills": {
@@ -1369,6 +1385,105 @@
             "remake"
           ],
           "description": "Dissect reference videos shot by shot (filmed vs AI vs coded, overlays, SFX/BGM, lighting) and produce structured VIDEO.md remake plans."
+        }
+      },
+      "whenToUse": "Dissecting a reference video's shots, overlays, audio, and exact remake steps."
+    },
+    {
+      "id": "show-me",
+      "name": "Show Me",
+      "kind": "plugin",
+      "repo": "humanlayer/skills",
+      "branch": "main",
+      "subdir": "plugins/show-me/skills",
+      "installTarget": "https://github.com/humanlayer/skills/tree/main/plugins/show-me",
+      "license": "MIT",
+      "tag": "Diagrams",
+      "category": "Knowledge & Discovery",
+      "labels": [
+        "diagrams",
+        "cli",
+        "mermaid"
+      ],
+      "description": "Fast inline chat visuals — call trees, file trees, component trees, diffs, and Mermaid.",
+      "whenToUse": "Want a quick 5-second diagram right in CLI chat instead of walls of prose.",
+      "sync": "index",
+      "include": "*",
+      "skills": {
+        "show-me": {
+          "tag": "Diagrams",
+          "labels": [
+            "diagrams",
+            "cli",
+            "ascii"
+          ],
+          "description": "Reply visually in chat with call trees, component trees, file trees, pseudocode, diffs, or Mermaid."
+        }
+      }
+    },
+    {
+      "id": "visual-explainer",
+      "name": "Visual Explainer",
+      "kind": "plugin",
+      "repo": "nicobailon/visual-explainer",
+      "branch": "main",
+      "subdir": "plugins/visual-explainer",
+      "installTarget": "nicobailon/visual-explainer",
+      "license": "MIT",
+      "tag": "Diagrams",
+      "category": "Design & Motion",
+      "labels": [
+        "diagrams",
+        "html",
+        "motion"
+      ],
+      "description": "Rich standalone HTML pages, animated explainers, slide decks, and browser layout checks.",
+      "whenToUse": "Deep architecture reviews, PR diffs, or motion explainers opened in a browser.",
+      "sync": "index",
+      "include": "*",
+      "skills": {
+        "visual-explainer": {
+          "tag": "Diagrams",
+          "labels": [
+            "html",
+            "motion",
+            "slides"
+          ],
+          "description": "Generate self-contained animated HTML visual explainers, slide decks, diff reviews, and narrated MP4 videos."
+        }
+      }
+    },
+    {
+      "id": "beautiful-mermaid",
+      "name": "Beautiful Mermaid",
+      "kind": "skill",
+      "repo": "lukilabs/beautiful-mermaid",
+      "url": "https://github.com/lukilabs/beautiful-mermaid",
+      "installTarget": "tonyethera/skills",
+      "license": "MIT",
+      "tag": "Diagrams",
+      "category": "Design & Motion",
+      "labels": [
+        "diagrams",
+        "ascii",
+        "mermaid",
+        "svg"
+      ],
+      "description": "Zero-DOM renderer turning Mermaid into crisp Unicode/ASCII terminal boxes or themed SVGs.",
+      "whenToUse": "Need clean terminal ASCII diagrams or fast synchronous SVGs without ugly defaults.",
+      "sync": "local",
+      "include": [
+        "beautiful-mermaid"
+      ],
+      "skills": {
+        "beautiful-mermaid": {
+          "tag": "Diagrams",
+          "labels": [
+            "ascii",
+            "svg",
+            "mermaid"
+          ],
+          "description": "Render Mermaid flowcharts, sequence, state, class, ER, and XY charts into terminal ASCII or themed zero-DOM SVGs."
         }
       }
     }

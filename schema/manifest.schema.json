@@ -50,6 +50,10 @@
             "type": "string",
             "description": "Tony's personal description of what this pack/source is used for."
           },
+          "whenToUse": {
+            "type": "string",
+            "description": "Short differentiator explaining when to reach for this pack/skill."
+          },
           "sync": {
             "type": "string",
             "enum": ["index", "vendor", "local", "reference"]
