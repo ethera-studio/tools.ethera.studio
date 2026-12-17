@@ -7,22 +7,8 @@
 ## Quick Install
 
 ```bash
-# Interactive picker — Tab to expand, Space to toggle, Shift+Tab / Ctrl+G to switch Author <-> Category view
-# Detects your installed agents once and runs each author's upstream install command directly
+# One command — guides you through Install/Remove -> Project/Global -> By Author/By Category -> Skills -> Agents
 npx -y github:tonyethera/skills
-
-# Start directly in Category view (Design & UI, Video & Motion, Writing & Notes, etc.)
-npx -y github:tonyethera/skills --by-category
-
-# Uninstall installed groups or individual skills (by author or category)
-npx -y github:tonyethera/skills remove
-
-# Preview commands without installing
-npx -y github:tonyethera/skills --dry-run
-
-# List all indexed sources or categories and skills
-npx -y github:tonyethera/skills --list
-npx -y github:tonyethera/skills --list --by-category
 ```
 
 > **Upstream-first:** Nothing is forked or vendored into a flat directory. Running `npx -y github:tonyethera/skills` lets you pick authors or individual skills, then executes each author's own `npx skills add <upstream>` command so lockfiles, plugins, and updates stay native.

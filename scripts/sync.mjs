@@ -501,22 +501,8 @@ function generateReadme(data) {
   lines.push("## Quick Install");
   lines.push("");
   lines.push("```bash");
-  lines.push("# Interactive picker — Tab to expand, Space to toggle, Shift+Tab / Ctrl+G to switch Author <-> Category view");
-  lines.push("# Detects your installed agents once and runs each author's upstream install command directly");
+  lines.push("# One command — guides you through Install/Remove -> Project/Global -> By Author/By Category -> Skills -> Agents");
   lines.push(`npx -y github:${data.repo}`);
-  lines.push("");
-  lines.push("# Start directly in Category view (Design & UI, Video & Motion, Writing & Notes, etc.)");
-  lines.push(`npx -y github:${data.repo} --by-category`);
-  lines.push("");
-  lines.push("# Uninstall installed groups or individual skills (by author or category)");
-  lines.push(`npx -y github:${data.repo} remove`);
-  lines.push("");
-  lines.push("# Preview commands without installing");
-  lines.push(`npx -y github:${data.repo} --dry-run`);
-  lines.push("");
-  lines.push("# List all indexed sources or categories and skills");
-  lines.push(`npx -y github:${data.repo} --list`);
-  lines.push(`npx -y github:${data.repo} --list --by-category`);
   lines.push("```");
   lines.push("");
   lines.push(

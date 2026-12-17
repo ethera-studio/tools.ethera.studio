@@ -42,13 +42,13 @@ const paint = (code, text) => (useColor ? `${code}${text}${C.reset}` : text);
 
 function parseArgs(argv) {
   const opts = {
-    mode: "install", // "install" | "remove"
+    mode: null, // "install" | "remove" | null (prompted interactively)
     help: false,
     list: false,
     dryRun: false,
     offline: false,
-    view: "author", // "author" | "category"
-    scope: null, // "project" | "global" | null
+    view: null, // "author" | "category" | null (prompted interactively)
+    scope: null, // "project" | "global" | null (prompted interactively)
     yes: false,
     copy: false,
     symlink: false,
@@ -59,9 +59,12 @@ function parseArgs(argv) {
     const a = argv[i];
     if (a === "remove" || a === "rm" || a === "uninstall" || a === "-r" || a === "--remove" || a === "--uninstall") {
       opts.mode = "remove";
+    } else if (a === "install" || a === "add" || a === "--install") {
+      opts.mode = "install";
     } else if (a === "-h" || a === "--help") opts.help = true;
     else if (a === "-l" || a === "--list") opts.list = true;
     else if (a === "-c" || a === "--by-category" || a === "--category") opts.view = "category";
+    else if (a === "--by-author" || a === "--author") opts.view = "author";
     else if (a === "--dry-run") opts.dryRun = true;
     else if (a === "--offline") opts.offline = true;
     else if (a === "-g" || a === "--global") opts.scope = "global";
@@ -83,28 +86,28 @@ function printHelp() {
 ${paint(C.bold, "tonyethera/skills")} — Interactive upstream agent skills installer & uninstaller
 
 ${paint(C.bold, "Usage:")}
-  npx -y github:tonyethera/skills [options]
-  npx -y github:tonyethera/skills remove [options]
+  npx -y github:tonyethera/skills
 
-${paint(C.bold, "Controls:")}
+  Walks you through: Action (Install / Remove) → Scope (Project / Global) →
+  Group by (Author / Category) → Skill picker → Detected agents. No flags needed.
+
+${paint(C.bold, "Picker controls:")}
   ↑ / ↓               Move cursor
   Tab / → / ←         Expand or collapse group
-  Shift+Tab / Ctrl+G  Switch between By Author and By Category view (Ctrl+Tab if forwarded)
+  Shift+Tab / Ctrl+G  Switch between By Author and By Category anytime
   Space               Toggle entire group or individual skill
   Type                Live-filter skills across all repos and categories
   Ctrl+A              Toggle all visible skills
-  Enter               Confirm & run upstream install / remove command(s)
+  Enter               Confirm
 
-${paint(C.bold, "Options:")}
-  remove, -r           Uninstall mode — shows only installed skills grouped by author or category
-  -c, --by-category    Start in Category view (works with --list and remove too)
-  -p, --project        Target current project (.agents/skills)
-  -g, --global         Target global home directory (~/.agents/skills + agent symlinks)
-  -a, --agent <list>   Target agent IDs (e.g. antigravity cursor opencode)
-  -y, --yes            Skip prompts inside npx skills add/remove (enabled automatically)
+${paint(C.bold, "Optional flags (skip prompts):")}
+  install / remove     Skip action prompt
+  -p / -g              Skip scope prompt (Project / Global)
+  --by-author / -c     Skip grouping prompt (By Author / By Category)
+  -a, --agent <list>   Skip agent prompt (e.g. antigravity cursor opencode)
   --copy / --symlink   Forward placement mode to npx skills add
   --dry-run            Print the upstream commands without executing them
-  -l, --list           List grouped sources/categories (or installed skills with remove)
+  -l, --list           List skills non-interactively
   --offline            Use bundled skills.json without checking GitHub
   -h, --help           Show help
 `);
@@ -463,18 +466,6 @@ function buildInstalledGroups(catalog, scan) {
   };
 }
 
-function scanAllInstalledIds(catalog) {
-  const globalScan = scanInstalledSkills("global");
-  const ids = new Set(resolveInstalledMatches(catalog, globalScan).matchedIds);
-  if (path.resolve(process.cwd()) !== path.resolve(os.homedir())) {
-    const projScan = scanInstalledSkills("project");
-    for (const id of resolveInstalledMatches(catalog, projScan).matchedIds) {
-      ids.add(id);
-    }
-  }
-  return ids;
-}
-
 function printList(catalog, groups, view, headerMeta = null) {
   const viewTag = view === "category" ? " · by category" : " · by author";
   const summary =
@@ -597,7 +588,7 @@ function runPicker(authorGroups, categoryGroups, totalSkills, pickerOpts = {}) {
         const scopeTag = scope ? ` (${scope === "global" ? "Global" : "Project"})` : "";
         const titleBrand = isRemove
           ? `${paint(C.bold, "tonyethera/skills")} ${paint(C.red, paint(C.bold, `remove${scopeTag}`))}`
-          : paint(C.bold, "tonyethera/skills");
+          : `${paint(C.bold, "tonyethera/skills")}${scopeTag ? paint(C.dim, scopeTag) : ""}`;
         const diamond = isRemove ? paint(C.red, "◆") : paint(C.cyan, "◆");
         const actionVerb = isRemove ? "remove" : "install";
         lines.push(
@@ -819,14 +810,9 @@ function runPicker(authorGroups, categoryGroups, totalSkills, pickerOpts = {}) {
   });
 }
 
-function promptScope(action = "install") {
+function promptSelect({ title, submitPrefix, choices, defaultIdx = 0 }) {
   return new Promise((resolve) => {
-    const choices = [
-      { value: "project", label: "Project", hint: "current directory (.agents/skills)" },
-      { value: "global", label: "Global", hint: "home directory (~/.agents/skills + agent symlinks)" },
-    ];
-    const inHomeDir = path.resolve(process.cwd()) === path.resolve(os.homedir());
-    let idx = inHomeDir ? 1 : 0;
+    let idx = Math.max(0, Math.min(defaultIdx, choices.length - 1));
     let lastRows = 0;
     let settled = false;
 
@@ -842,11 +828,10 @@ function promptScope(action = "install") {
       const bar = paint(C.dim, "│");
       const lines = [];
       if (mode === "submit") {
-        lines.push(`${paint(C.green, "◇")}  ${paint(C.bold, `Scope: ${choices[idx].label}`)}`);
+        lines.push(`${paint(C.green, "◇")}  ${paint(C.bold, `${submitPrefix}: ${choices[idx].label}`)}`);
       } else if (mode === "cancel") {
         lines.push(`${paint(C.red, "■")}  ${paint(C.dim, "Cancelled")}`);
       } else {
-        const title = action === "remove" ? "Remove scope" : "Install scope";
         lines.push(`${paint(C.cyan, "◆")}  ${paint(C.bold, title)}`);
         choices.forEach((c, i) => {
           const ptr = i === idx ? paint(C.cyan, "❯") : " ";
@@ -878,8 +863,13 @@ function promptScope(action = "install") {
     function onKey(_str, key) {
       if (!key) return;
       if ((key.ctrl && key.name === "c") || key.name === "escape") return finish(null);
-      if (key.name === "up" || key.name === "down" || key.name === "tab") {
-        idx = idx === 0 ? 1 : 0;
+      if (key.name === "up" || key.name === "left" || (key.ctrl && key.name === "p")) {
+        idx = (idx - 1 + choices.length) % choices.length;
+        render();
+        return;
+      }
+      if (key.name === "down" || key.name === "right" || key.name === "tab" || (key.ctrl && key.name === "n")) {
+        idx = (idx + 1) % choices.length;
         render();
         return;
       }
@@ -888,6 +878,43 @@ function promptScope(action = "install") {
 
     process.stdin.on("keypress", onKey);
     render();
+  });
+}
+
+function promptAction() {
+  return promptSelect({
+    title: "tonyethera/skills — What do you want to do?",
+    submitPrefix: "Action",
+    choices: [
+      { value: "install", label: "Install", hint: "browse and install skills from upstream repos" },
+      { value: "remove", label: "Remove", hint: "uninstall skills already on this machine" },
+    ],
+    defaultIdx: 0,
+  });
+}
+
+function promptScope(action = "install") {
+  const inHomeDir = path.resolve(process.cwd()) === path.resolve(os.homedir());
+  return promptSelect({
+    title: action === "remove" ? "Remove scope" : "Install scope",
+    submitPrefix: "Scope",
+    choices: [
+      { value: "project", label: "Project", hint: "current directory (.agents/skills)" },
+      { value: "global", label: "Global", hint: "home directory (~/.agents/skills + agent symlinks)" },
+    ],
+    defaultIdx: inHomeDir ? 1 : 0,
+  });
+}
+
+function promptView() {
+  return promptSelect({
+    title: "Group skills by",
+    submitPrefix: "View",
+    choices: [
+      { value: "author", label: "By Author", hint: "Matt Pocock, Pstack, AWS, Remotion, Other…" },
+      { value: "category", label: "By Category", hint: "Design & UI, Video & Motion, Writing & Notes…" },
+    ],
+    defaultIdx: 0,
   });
 }
 
@@ -1048,11 +1075,12 @@ async function runRemoveMode(catalog, opts) {
   }
 
   if (opts.list) {
-    const viewTag = opts.view === "category" ? "by category" : "by author";
+    const view = opts.view || "author";
+    const viewTag = view === "category" ? "by category" : "by author";
     printList(
       catalog,
-      opts.view === "category" ? installed.categoryGroups : installed.authorGroups,
-      opts.view,
+      view === "category" ? installed.categoryGroups : installed.authorGroups,
+      view,
       `${installed.totalInstalled} installed in ${opts.scope} · ${viewTag}`
     );
     return;
@@ -1061,6 +1089,12 @@ async function runRemoveMode(catalog, opts) {
   if (!process.stdin.isTTY) {
     console.error("Interactive remove picker requires a TTY. Run with `remove --list` to inspect installed skills.");
     process.exit(1);
+  }
+
+  if (!opts.view) {
+    const view = await promptView();
+    if (!view) process.exit(0);
+    opts.view = view;
   }
 
   const selectedSet = await runPicker(installed.authorGroups, installed.categoryGroups, installed.totalInstalled, {
@@ -1115,16 +1149,14 @@ async function main() {
 
   const catalog = await loadCatalog(opts.offline);
 
-  if (opts.mode === "remove") {
-    await runRemoveMode(catalog, opts);
-    return;
-  }
-
-  const authorGroups = buildAuthorGroups(catalog);
-  const categoryGroups = buildCategoryGroups(catalog);
-
   if (opts.list) {
-    printList(catalog, opts.view === "category" ? categoryGroups : authorGroups, opts.view);
+    if (opts.mode === "remove") {
+      await runRemoveMode(catalog, opts);
+      return;
+    }
+    const view = opts.view || "author";
+    const groups = view === "category" ? buildCategoryGroups(catalog) : buildAuthorGroups(catalog);
+    printList(catalog, groups, view);
     return;
   }
 
@@ -1133,20 +1165,42 @@ async function main() {
     process.exit(1);
   }
 
-  const installedIds = scanAllInstalledIds(catalog);
-  const selectedSet = await runPicker(authorGroups, categoryGroups, catalog.stats.totalSkills, {
-    initialView: opts.view,
-    mode: "install",
-    installedIds,
-  });
-  if (!selectedSet || selectedSet.size === 0) {
-    process.exit(0);
+  if (!opts.mode) {
+    const mode = await promptAction();
+    if (!mode) process.exit(0);
+    opts.mode = mode;
+  }
+
+  if (opts.mode === "remove") {
+    await runRemoveMode(catalog, opts);
+    return;
   }
 
   if (!opts.scope) {
     const scope = await promptScope("install");
     if (!scope) process.exit(0);
     opts.scope = scope;
+  }
+
+  if (!opts.view) {
+    const view = await promptView();
+    if (!view) process.exit(0);
+    opts.view = view;
+  }
+
+  const authorGroups = buildAuthorGroups(catalog);
+  const categoryGroups = buildCategoryGroups(catalog);
+  const scopeScan = scanInstalledSkills(opts.scope);
+  const installedIds = resolveInstalledMatches(catalog, scopeScan).matchedIds;
+
+  const selectedSet = await runPicker(authorGroups, categoryGroups, catalog.stats.totalSkills, {
+    initialView: opts.view,
+    mode: "install",
+    scope: opts.scope,
+    installedIds,
+  });
+  if (!selectedSet || selectedSet.size === 0) {
+    process.exit(0);
   }
 
   if (!opts.agents.length) {
