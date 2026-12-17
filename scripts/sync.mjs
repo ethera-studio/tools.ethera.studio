@@ -408,12 +408,43 @@ function main() {
     uiLibraries: normalizedUiLibraries,
   };
 
-  fs.writeFileSync(SKILLS_JSON_PATH, `${JSON.stringify(indexData, null, 2)}\n`, "utf8");
-  fs.writeFileSync(README_PATH, generateReadme(indexData), "utf8");
+  const nextReadme = generateReadme(indexData);
 
-  console.log(
-    `\nGenerated skills.json and README.md (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
-  );
+  const stripVolatile = (doc) => ({
+    ...doc,
+    generatedAt: undefined,
+    sources: (doc.sources || []).map((s) => ({
+      ...s,
+      lastSynced: undefined,
+      commitSha: undefined,
+      commitDate: undefined,
+    })),
+    skills: (doc.skills || []).map((sk) => ({
+      ...sk,
+      lastSynced: undefined,
+      commitSha: undefined,
+    })),
+  });
+
+  const prevReadme = fs.existsSync(README_PATH) ? fs.readFileSync(README_PATH, "utf8") : "";
+  const indexChanged = JSON.stringify(stripVolatile(prevIndex)) !== JSON.stringify(stripVolatile(indexData));
+  const readmeChanged = prevReadme !== nextReadme;
+
+  if (!indexChanged && !readmeChanged) {
+    console.log(
+      `\nNo changes detected — skills.json and README.md are already up to date (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
+    );
+  } else {
+    if (indexChanged) {
+      fs.writeFileSync(SKILLS_JSON_PATH, `${JSON.stringify(indexData, null, 2)}\n`, "utf8");
+    }
+    if (readmeChanged) {
+      fs.writeFileSync(README_PATH, nextReadme, "utf8");
+    }
+    console.log(
+      `\nUpdated ${[indexChanged && "skills.json", readmeChanged && "README.md"].filter(Boolean).join(" and ")} (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
+    );
+  }
   if (warnings.length) {
     console.warn("\nWarnings:");
     for (const w of warnings) console.warn(`  - ${w}`);

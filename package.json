@@ -2,7 +2,7 @@
   "name": "@tonyethera/skills",
   "version": "2.0.0",
   "type": "module",
-  "description": "Tony Ethera's curated agent skills catalog & interactive installer — runs each author's upstream install command via npx github:tonyethera/skills.",
+  "description": "Tony Ethera's curated agent skills catalog & interactive installer — runs each author's upstream install command via npx -y github:tonyethera/skills.",
   "bin": "./bin/cli.mjs",
   "files": [
     "bin/cli.mjs",

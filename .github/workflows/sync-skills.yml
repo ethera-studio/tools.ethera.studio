@@ -1,0 +1,46 @@
+name: Sync Upstream Skills Index
+
+on:
+  schedule:
+    # Every 6 hours (offset to :17 to avoid top-of-hour queue spikes)
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-skills
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync upstream skill repositories
+        run: npm run sync
+
+      - name: Validate generated catalog
+        run: npm run check
+
+      - name: Commit and push if catalog changed
+        run: |
+          if [ -z "$(git status --porcelain skills.json README.md)" ]; then
+            echo "No upstream changes detected."
+            exit 0
+          fi
+
+          STATS=$(node -e 'const d = require("./skills.json"); console.log(`${d.stats.totalSources} sources, ${d.stats.totalSkills} skills`);')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skills.json README.md
+          git commit -m "chore: sync upstream skills index (${STATS})"
+          git push
