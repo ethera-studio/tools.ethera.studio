@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 /**
- * Interactive upstream-first installer for Tony Ethera's Agent Skills Library.
- * Run via: npx -y github:tonyethera/skills
+ * Interactive upstream-first installer & uninstaller for Tony Ethera's Agent Skills Library.
+ * Run via:
+ *   npx -y github:tonyethera/skills         (install)
+ *   npx -y github:tonyethera/skills remove  (uninstall installed groups or skills)
  *
  * - Auto-fetches latest skills.json from GitHub (2s timeout, falls back to local bundle)
  * - Groups multi-skill sources in manifest order (Authors -> Companies -> Standalone)
@@ -9,7 +11,7 @@
  * - Collapsed by default; Tab (or <-/->) expands/collapses; Space toggles group or skill
  * - Shift+Tab / Ctrl+G (or Ctrl+Tab when forwarded) toggles Author <-> Category view
  * - Detects only the agents actually installed on your machine once, then runs each
- *   selected author's real upstream `npx skills add <target>` command
+ *   selected author's real upstream `npx skills add <target>` or `npx skills remove` command
  */
 
 import fs from "node:fs";
@@ -40,6 +42,7 @@ const paint = (code, text) => (useColor ? `${code}${text}${C.reset}` : text);
 
 function parseArgs(argv) {
   const opts = {
+    mode: "install", // "install" | "remove"
     help: false,
     list: false,
     dryRun: false,
@@ -54,7 +57,9 @@ function parseArgs(argv) {
 
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
-    if (a === "-h" || a === "--help") opts.help = true;
+    if (a === "remove" || a === "rm" || a === "uninstall" || a === "-r" || a === "--remove" || a === "--uninstall") {
+      opts.mode = "remove";
+    } else if (a === "-h" || a === "--help") opts.help = true;
     else if (a === "-l" || a === "--list") opts.list = true;
     else if (a === "-c" || a === "--by-category" || a === "--category") opts.view = "category";
     else if (a === "--dry-run") opts.dryRun = true;
@@ -75,10 +80,11 @@ function parseArgs(argv) {
 
 function printHelp() {
   console.log(`
-${paint(C.bold, "tonyethera/skills")} — Interactive upstream agent skills installer
+${paint(C.bold, "tonyethera/skills")} — Interactive upstream agent skills installer & uninstaller
 
 ${paint(C.bold, "Usage:")}
   npx -y github:tonyethera/skills [options]
+  npx -y github:tonyethera/skills remove [options]
 
 ${paint(C.bold, "Controls:")}
   ↑ / ↓               Move cursor
@@ -87,17 +93,18 @@ ${paint(C.bold, "Controls:")}
   Space               Toggle entire group or individual skill
   Type                Live-filter skills across all repos and categories
   Ctrl+A              Toggle all visible skills
-  Enter               Confirm & run each selected author's upstream install command
+  Enter               Confirm & run upstream install / remove command(s)
 
 ${paint(C.bold, "Options:")}
-  -c, --by-category    Start in Category view (works with --list too)
-  -p, --project        Install to current project (.agents/skills)
-  -g, --global         Install globally (~/.agents/skills + selected agent folders)
-  -a, --agent <list>   Target agent IDs (e.g. antigravity claude-code codex cursor)
-  -y, --yes            Skip prompts inside npx skills add (enabled automatically after agent pick)
+  remove, -r           Uninstall mode — shows only installed skills grouped by author or category
+  -c, --by-category    Start in Category view (works with --list and remove too)
+  -p, --project        Target current project (.agents/skills)
+  -g, --global         Target global home directory (~/.agents/skills + agent symlinks)
+  -a, --agent <list>   Target agent IDs (e.g. antigravity cursor opencode)
+  -y, --yes            Skip prompts inside npx skills add/remove (enabled automatically)
   --copy / --symlink   Forward placement mode to npx skills add
-  --dry-run            Print the upstream author commands without running them
-  -l, --list           List all grouped sources or categories and skills
+  --dry-run            Print the upstream commands without executing them
+  -l, --list           List grouped sources/categories (or installed skills with remove)
   --offline            Use bundled skills.json without checking GitHub
   -h, --help           Show help
 `);
@@ -292,14 +299,195 @@ function buildCategoryGroups(catalog) {
   return groups;
 }
 
-function printList(catalog, groups, view) {
+function readJsonSafe(filePath) {
+  try {
+    if (!fs.existsSync(filePath)) return null;
+    return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+function scanInstalledSkills(scope) {
+  const home = os.homedir();
+  const cwd = process.cwd();
+  const claudeDir = process.env.CLAUDE_CONFIG_DIR || path.join(home, ".claude");
+  const hermesDir = process.env.HERMES_HOME || path.join(home, ".hermes");
+
+  const dirs =
+    scope === "global"
+      ? [
+          path.join(home, ".agents", "skills"),
+          path.join(home, ".gemini", "config", "skills"),
+          path.join(claudeDir, "skills"),
+          path.join(home, ".cursor", "skills"),
+          path.join(home, ".config", "opencode", "skills"),
+          path.join(home, ".openclaw", "skills"),
+          path.join(hermesDir, "skills"),
+          path.join(home, ".codeium", "windsurf", "skills"),
+        ]
+      : [
+          path.join(cwd, ".agents", "skills"),
+          path.join(cwd, ".claude", "skills"),
+          path.join(cwd, ".hermes", "skills"),
+          path.join(cwd, ".windsurf", "skills"),
+        ];
+
+  const names = new Set();
+  for (const dir of dirs) {
+    if (!fs.existsSync(dir)) continue;
+    let entries = [];
+    try {
+      entries = fs.readdirSync(dir, { withFileTypes: true });
+    } catch {
+      continue;
+    }
+    for (const entry of entries) {
+      if (entry.name.startsWith(".")) continue;
+      const skillMd = path.join(dir, entry.name, "SKILL.md");
+      if (fs.existsSync(skillMd)) {
+        names.add(entry.name);
+      }
+    }
+  }
+
+  const lockPath =
+    scope === "global"
+      ? path.join(home, ".agents", ".skill-lock.json")
+      : path.join(cwd, "skills-lock.json");
+  const lockData = readJsonSafe(lockPath);
+  const lockSkills = (lockData && typeof lockData.skills === "object" && lockData.skills) || {};
+
+  return { names, lockSkills };
+}
+
+function resolveInstalledMatches(catalog, scan) {
+  const sourceById = new Map();
+  for (const src of catalog.sources || []) sourceById.set(src.id, src);
+
+  const byName = new Map();
+  for (const sk of catalog.skills || []) {
+    const arr = byName.get(sk.name) || [];
+    arr.push(sk);
+    byName.set(sk.name, arr);
+  }
+
+  const matchedIds = new Set();
+  const unindexedItems = [];
+
+  for (const name of [...scan.names].sort()) {
+    const candidates = byName.get(name) || [];
+    const lockEntry = scan.lockSkills[name];
+    const lockSource = String(lockEntry?.source || "").toLowerCase();
+
+    if (candidates.length) {
+      let chosen = candidates[0];
+      if (candidates.length > 1 && lockSource) {
+        const exact = candidates.find((sk) => {
+          const src = sourceById.get(sk.sourceId);
+          const repo = String(src?.repo || "").toLowerCase();
+          const target = String(src?.installTarget || "").toLowerCase();
+          return repo === lockSource || target.includes(lockSource);
+        });
+        if (exact) chosen = exact;
+      }
+      matchedIds.add(chosen.id || `${chosen.sourceId}/${chosen.name}`);
+    } else {
+      const originLabel = lockEntry?.source || "local";
+      unindexedItems.push({
+        id: `__unindexed__/${name}`,
+        name,
+        sourceId: "__unindexed__",
+        sourceName: originLabel,
+        category: "Unindexed / Local",
+        description: lockEntry?.source
+          ? `Installed from ${lockEntry.source} (not in tonyethera/skills).`
+          : "Locally installed skill (not in tonyethera/skills).",
+        source: null,
+        displayLabel: `${name} ${paint(C.dim, `(${originLabel})`)}`,
+        searchText: `${name} ${originLabel} unindexed local`.toLowerCase(),
+      });
+    }
+  }
+
+  return { matchedIds, unindexedItems };
+}
+
+function buildInstalledGroups(catalog, scan) {
+  const { matchedIds, unindexedItems } = resolveInstalledMatches(catalog, scan);
+  const fullAuthors = buildAuthorGroups(catalog);
+  const fullCategories = buildCategoryGroups(catalog);
+
+  const filterGroups = (groups, isCategory) => {
+    const out = [];
+    for (const g of groups) {
+      const items = g.items.filter((it) => matchedIds.has(it.id));
+      if (!items.length) continue;
+      let description = g.description;
+      if (isCategory) {
+        const authors = [...new Set(items.map((it) => it.source?.name || it.sourceName || it.sourceId))];
+        const preview = authors.length <= 5 ? authors.join(", ") : `${authors.slice(0, 5).join(", ")} +${authors.length - 5} more`;
+        description = `${items.length} installed skill${items.length === 1 ? "" : "s"} across ${preview}.`;
+      }
+      out.push({
+        ...g,
+        description,
+        items,
+      });
+    }
+    if (unindexedItems.length) {
+      out.push({
+        id: "__unindexed__",
+        label: "Unindexed / Local",
+        description: "Installed skills not listed in tonyethera/skills (safe to remove via npx skills remove).",
+        source: null,
+        items: unindexedItems,
+      });
+    }
+    return out;
+  };
+
+  const authorGroups = filterGroups(fullAuthors, false);
+  const categoryGroups = filterGroups(fullCategories, true);
+
+  const itemById = new Map();
+  for (const g of authorGroups) {
+    for (const it of g.items) itemById.set(it.id, it);
+  }
+
+  return {
+    authorGroups,
+    categoryGroups,
+    itemById,
+    totalInstalled: matchedIds.size + unindexedItems.length,
+  };
+}
+
+function scanAllInstalledIds(catalog) {
+  const globalScan = scanInstalledSkills("global");
+  const ids = new Set(resolveInstalledMatches(catalog, globalScan).matchedIds);
+  if (path.resolve(process.cwd()) !== path.resolve(os.homedir())) {
+    const projScan = scanInstalledSkills("project");
+    for (const id of resolveInstalledMatches(catalog, projScan).matchedIds) {
+      ids.add(id);
+    }
+  }
+  return ids;
+}
+
+function printList(catalog, groups, view, headerMeta = null) {
   const viewTag = view === "category" ? " · by category" : " · by author";
-  console.log(`\n${paint(C.bold, "tonyethera/skills")} ${paint(C.dim, `(${catalog.stats.totalSources} sources · ${catalog.stats.totalSkills} skills${viewTag})`)}\n`);
+  const summary =
+    headerMeta || `${catalog.stats.totalSources} sources · ${catalog.stats.totalSkills} skills${viewTag}`;
+  console.log(`\n${paint(C.bold, "tonyethera/skills")} ${paint(C.dim, `(${summary})`)}\n`);
   for (const g of groups) {
     const cmdHint = g.source ? paint(C.dim, `  ${g.source.installCommand}`) : "";
     console.log(`${paint(C.bold, g.label)} ${paint(C.dim, `(${g.items.length})`)}${cmdHint}`);
     for (const item of g.items) {
-      const authorSuffix = view === "category" ? ` ${paint(C.dim, `(${item.source?.name || item.sourceName || item.sourceId})`)}` : "";
+      const authorSuffix =
+        view === "category" && item.sourceName
+          ? ` ${paint(C.dim, `(${item.source?.name || item.sourceName})`)}`
+          : "";
       const desc = item.description ? ` — ${item.description}` : "";
       console.log(`  ${paint(C.cyan, item.name)}${authorSuffix}${paint(C.dim, desc.slice(0, 96))}`);
     }
@@ -326,7 +514,10 @@ function countWrappedRows(lines, cols) {
   return rows;
 }
 
-function runPicker(authorGroups, categoryGroups, totalSkills, initialView = "author") {
+function runPicker(authorGroups, categoryGroups, totalSkills, pickerOpts = {}) {
+  const { initialView = "author", mode: pickerMode = "install", scope = null, installedIds = null } = pickerOpts;
+  const isRemove = pickerMode === "remove";
+
   return new Promise((resolve) => {
     const selected = new Set(); // skill composite IDs (preserved across view switches)
     const expandedByView = {
@@ -390,9 +581,12 @@ function runPicker(authorGroups, categoryGroups, totalSkills, initialView = "aut
 
       const lines = [];
       const bar = paint(C.dim, "│");
+      const accent = isRemove ? C.red : C.green;
 
       if (mode === "submit") {
-        lines.push(`${paint(C.green, "◇")}  ${paint(C.bold, `Selected ${selected.size} skill${selected.size === 1 ? "" : "s"}`)}`);
+        const verb = isRemove ? "to remove" : "";
+        const suffix = verb ? ` ${verb}` : "";
+        lines.push(`${paint(accent, "◇")}  ${paint(C.bold, `Selected ${selected.size} skill${selected.size === 1 ? "" : "s"}${suffix}`)}`);
       } else if (mode === "cancel") {
         lines.push(`${paint(C.red, "■")}  ${paint(C.dim, "Cancelled")}`);
       } else {
@@ -400,11 +594,17 @@ function runPicker(authorGroups, categoryGroups, totalSkills, initialView = "aut
           viewMode === "author" ? paint(C.cyan, paint(C.bold, "[By Author]")) : paint(C.dim, "By Author");
         const categoryTab =
           viewMode === "category" ? paint(C.cyan, paint(C.bold, "[By Category]")) : paint(C.dim, "By Category");
+        const scopeTag = scope ? ` (${scope === "global" ? "Global" : "Project"})` : "";
+        const titleBrand = isRemove
+          ? `${paint(C.bold, "tonyethera/skills")} ${paint(C.red, paint(C.bold, `remove${scopeTag}`))}`
+          : paint(C.bold, "tonyethera/skills");
+        const diamond = isRemove ? paint(C.red, "◆") : paint(C.cyan, "◆");
+        const actionVerb = isRemove ? "remove" : "install";
         lines.push(
-          `${paint(C.cyan, "◆")}  ${paint(C.bold, "tonyethera/skills")}  ${authorTab} ${paint(C.dim, "/")} ${categoryTab} ${paint(C.dim, `(${selected.size}/${totalSkills} selected)`)}`
+          `${diamond}  ${titleBrand}  ${authorTab} ${paint(C.dim, "/")} ${categoryTab} ${paint(C.dim, `(${selected.size}/${totalSkills} selected)`)}`
         );
         lines.push(`${bar}  ${paint(C.dim, "Search:")} ${query}${paint(C.inverse, " ")}`);
-        lines.push(`${bar}  ${paint(C.dim, "↑↓ move · tab/←→ expand · space select · shift+tab/ctrl+g view · enter install")}`);
+        lines.push(`${bar}  ${paint(C.dim, `↑↓ move · tab/←→ expand · space select · shift+tab/ctrl+g view · enter ${actionVerb}`)}`);
         lines.push(bar);
 
         if (!entries.length) {
@@ -423,7 +623,7 @@ function runPicker(authorGroups, categoryGroups, totalSkills, initialView = "aut
               const selCount = entry.items.filter((it) => selected.has(it.id)).length;
               const radio =
                 selCount === entry.items.length
-                  ? paint(C.green, "●")
+                  ? paint(accent, "●")
                   : selCount > 0
                   ? paint(C.yellow, "◐")
                   : paint(C.dim, "○");
@@ -436,10 +636,14 @@ function runPicker(authorGroups, categoryGroups, totalSkills, initialView = "aut
               lines.push(`${bar} ${ptr} ${chev} ${radio} ${title} ${count}`);
             } else {
               const isSel = selected.has(entry.item.id);
-              const radio = isSel ? paint(C.green, "●") : paint(C.dim, "○");
+              const radio = isSel ? paint(accent, "●") : paint(C.dim, "○");
               const branch = paint(C.dim, entry.isLast ? "└─" : "├─");
               const label = isCur ? paint(C.underline, entry.item.displayLabel) : entry.item.displayLabel;
-              lines.push(`${bar} ${ptr}   ${branch} ${radio} ${label}`);
+              const installedBadge =
+                !isRemove && installedIds && installedIds.has(entry.item.id)
+                  ? ` ${paint(C.dim, paint(C.green, "✓"))}`
+                  : "";
+              lines.push(`${bar} ${ptr}   ${branch} ${radio} ${label}${installedBadge}`);
             }
           }
 
@@ -455,9 +659,12 @@ function runPicker(authorGroups, categoryGroups, totalSkills, initialView = "aut
         let detail = "";
         if (cur?.type === "group") {
           const hint = cur.open ? "Tab/← collapse · Space toggles all" : "Tab/→ expand · Space selects all";
-          detail = `${cur.group.description || `All ${cur.items.length} skills in ${cur.group.label}.`} [${hint}]`;
+          const instCount =
+            !isRemove && installedIds ? cur.items.filter((it) => installedIds.has(it.id)).length : 0;
+          const instNote = instCount > 0 ? ` · ${instCount} installed` : "";
+          detail = `${cur.group.description || `All ${cur.items.length} skills in ${cur.group.label}.`} [${hint}${instNote}]`;
         } else if (cur?.type === "item") {
-          detail = cur.item.description || cur.item.upstreamDescription || cur.item.installCommand;
+          detail = cur.item.description || cur.item.upstreamDescription || cur.item.installCommand || "";
         }
         lines.push(bar);
         lines.push(`${bar}  ${paint(C.dim, truncate(detail, Math.max(30, cols - 6)))}`);
@@ -612,13 +819,14 @@ function runPicker(authorGroups, categoryGroups, totalSkills, initialView = "aut
   });
 }
 
-function promptScope() {
+function promptScope(action = "install") {
   return new Promise((resolve) => {
     const choices = [
       { value: "project", label: "Project", hint: "current directory (.agents/skills)" },
       { value: "global", label: "Global", hint: "home directory (~/.agents/skills + agent symlinks)" },
     ];
-    let idx = 0;
+    const inHomeDir = path.resolve(process.cwd()) === path.resolve(os.homedir());
+    let idx = inHomeDir ? 1 : 0;
     let lastRows = 0;
     let settled = false;
 
@@ -638,7 +846,8 @@ function promptScope() {
       } else if (mode === "cancel") {
         lines.push(`${paint(C.red, "■")}  ${paint(C.dim, "Cancelled")}`);
       } else {
-        lines.push(`${paint(C.cyan, "◆")}  ${paint(C.bold, "Install scope")}`);
+        const title = action === "remove" ? "Remove scope" : "Install scope";
+        lines.push(`${paint(C.cyan, "◆")}  ${paint(C.bold, title)}`);
         choices.forEach((c, i) => {
           const ptr = i === idx ? paint(C.cyan, "❯") : " ";
           const radio = i === idx ? paint(C.green, "●") : paint(C.dim, "○");
@@ -819,6 +1028,84 @@ function buildAuthorPlans(catalog, selectedSet, opts) {
   return plans;
 }
 
+async function runRemoveMode(catalog, opts) {
+  if (!opts.scope) {
+    if (opts.list || !process.stdin.isTTY) {
+      opts.scope = path.resolve(process.cwd()) === path.resolve(os.homedir()) ? "global" : "project";
+    } else {
+      const scope = await promptScope("remove");
+      if (!scope) process.exit(0);
+      opts.scope = scope;
+    }
+  }
+
+  const scan = scanInstalledSkills(opts.scope);
+  const installed = buildInstalledGroups(catalog, scan);
+
+  if (installed.totalInstalled === 0) {
+    console.log(paint(C.dim, `No skills installed in ${opts.scope} scope.`));
+    return;
+  }
+
+  if (opts.list) {
+    const viewTag = opts.view === "category" ? "by category" : "by author";
+    printList(
+      catalog,
+      opts.view === "category" ? installed.categoryGroups : installed.authorGroups,
+      opts.view,
+      `${installed.totalInstalled} installed in ${opts.scope} · ${viewTag}`
+    );
+    return;
+  }
+
+  if (!process.stdin.isTTY) {
+    console.error("Interactive remove picker requires a TTY. Run with `remove --list` to inspect installed skills.");
+    process.exit(1);
+  }
+
+  const selectedSet = await runPicker(installed.authorGroups, installed.categoryGroups, installed.totalInstalled, {
+    initialView: opts.view,
+    mode: "remove",
+    scope: opts.scope,
+  });
+  if (!selectedSet || selectedSet.size === 0) {
+    process.exit(0);
+  }
+
+  const names = [
+    ...new Set([...selectedSet].map((id) => installed.itemById.get(id)?.name).filter(Boolean)),
+  ].sort();
+
+  const args = ["--yes", "skills", "remove", ...names];
+  if (opts.scope === "global") args.push("-g");
+  else if (opts.scope === "project") args.push("-p");
+  if (opts.agents.length) args.push("-a", ...opts.agents);
+  args.push("-y");
+
+  const display = `npx skills remove ${args.slice(3).join(" ")}`;
+  console.log("");
+  console.log(
+    paint(C.bold, `Uninstall plan (${names.length} skill${names.length === 1 ? "" : "s"} · ${opts.scope}):`)
+  );
+  console.log(`  ${paint(C.red, "$")} ${display}`);
+  console.log("");
+
+  if (opts.dryRun) {
+    console.log(paint(C.dim, "Dry run complete — nothing removed."));
+    return;
+  }
+
+  const npxCmd = process.platform === "win32" ? "npx.cmd" : "npx";
+  const res = spawnSync(npxCmd, args, { stdio: "inherit" });
+  if (res.status !== 0) {
+    console.error(paint(C.red, `Failed removing skills (exit ${res.status ?? 1}).`));
+    process.exit(res.status ?? 1);
+  }
+  console.log("");
+  console.log(paint(C.green, `Done — removed ${names.length} skill${names.length === 1 ? "" : "s"} cleanly.`));
+  console.log(paint(C.dim, "Open a new agent conversation to reflect removed skills."));
+}
+
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (opts.help) {
@@ -827,6 +1114,12 @@ async function main() {
   }
 
   const catalog = await loadCatalog(opts.offline);
+
+  if (opts.mode === "remove") {
+    await runRemoveMode(catalog, opts);
+    return;
+  }
+
   const authorGroups = buildAuthorGroups(catalog);
   const categoryGroups = buildCategoryGroups(catalog);
 
@@ -840,13 +1133,18 @@ async function main() {
     process.exit(1);
   }
 
-  const selectedSet = await runPicker(authorGroups, categoryGroups, catalog.stats.totalSkills, opts.view);
+  const installedIds = scanAllInstalledIds(catalog);
+  const selectedSet = await runPicker(authorGroups, categoryGroups, catalog.stats.totalSkills, {
+    initialView: opts.view,
+    mode: "install",
+    installedIds,
+  });
   if (!selectedSet || selectedSet.size === 0) {
     process.exit(0);
   }
 
   if (!opts.scope) {
-    const scope = await promptScope();
+    const scope = await promptScope("install");
     if (!scope) process.exit(0);
     opts.scope = scope;
   }

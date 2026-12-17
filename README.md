@@ -14,6 +14,9 @@ npx -y github:tonyethera/skills
 # Start directly in Category view (Design & UI, Video & Motion, Writing & Notes, etc.)
 npx -y github:tonyethera/skills --by-category
 
+# Uninstall installed groups or individual skills (by author or category)
+npx -y github:tonyethera/skills remove
+
 # Preview commands without installing
 npx -y github:tonyethera/skills --dry-run
 

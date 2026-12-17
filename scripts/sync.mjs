@@ -508,6 +508,9 @@ function generateReadme(data) {
   lines.push("# Start directly in Category view (Design & UI, Video & Motion, Writing & Notes, etc.)");
   lines.push(`npx -y github:${data.repo} --by-category`);
   lines.push("");
+  lines.push("# Uninstall installed groups or individual skills (by author or category)");
+  lines.push(`npx -y github:${data.repo} remove`);
+  lines.push("");
   lines.push("# Preview commands without installing");
   lines.push(`npx -y github:${data.repo} --dry-run`);
   lines.push("");
