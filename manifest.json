@@ -1420,7 +1420,7 @@
       "subdir": "plugins/show-me/skills",
       "installTarget": "https://github.com/humanlayer/skills/tree/main/plugins/show-me",
       "license": "MIT",
-      "tag": "Diagrams",
+      "tag": "Design",
       "category": "Knowledge & Discovery",
       "labels": [
         "diagrams",
@@ -1452,7 +1452,7 @@
       "subdir": "plugins/visual-explainer",
       "installTarget": "nicobailon/visual-explainer",
       "license": "MIT",
-      "tag": "Diagrams",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "diagrams",
@@ -1483,7 +1483,7 @@
       "url": "https://github.com/lukilabs/beautiful-mermaid",
       "installTarget": "tonyethera/skills",
       "license": "MIT",
-      "tag": "Diagrams",
+      "tag": "Design",
       "category": "Design & Motion",
       "labels": [
         "diagrams",
