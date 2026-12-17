@@ -195,9 +195,64 @@ function buildOrchestratorSkillMd(wf, workflowMdRaw) {
     "",
     `<!-- Generated from workflows/${wf.id}/WORKFLOW.md by scripts/sync.mjs — edit WORKFLOW.md instead. -->`,
     "",
-    "## Workflow Skills (Execution Order)",
+    "## Step 0 · Preflight Check (Auto-Install Missing Skills & MCPs)",
     "",
+    "Before starting Step 1, verify every nested skill and MCP listed below is available:",
+    "",
+    "1. **Check nested skills:** For each skill below, check whether it is already loaded in your available skills list or present on disk in `.agents/skills/<name>/SKILL.md`, `.claude/skills/<name>/SKILL.md`, `~/.agents/skills/<name>/SKILL.md`, `~/.gemini/config/skills/<name>/SKILL.md`, or `~/.claude/skills/<name>/SKILL.md`.",
+    "2. **Install any missing skills immediately:** If any nested skill is missing, run the exact upstream install command(s) below for the missing skill(s) only (project scope `-p -y`, or global `-g -y` if the user prefers):",
+    "",
+    "```bash",
   ];
+
+  // Group nested skills by upstream installTarget for clean one-shot install commands
+  const byTarget = new Map();
+  for (const s of wf.skills) {
+    const target = s.installTarget || s.sourceId;
+    const arr = byTarget.get(target) || [];
+    arr.push(s.name);
+    byTarget.set(target, arr);
+  }
+  for (const [target, names] of byTarget.entries()) {
+    lines.push(`npx --yes skills add ${target} --skill ${names.join(" ")} -p -y`);
+  }
+  lines.push("```");
+  lines.push("");
+  lines.push(
+    "3. **Load newly installed skills without restarting:** After installing any missing skill, read its `SKILL.md` directly from `.agents/skills/<name>/SKILL.md` (or `~/.agents/skills/<name>/SKILL.md`) when you reach that step so this workflow runs end-to-end in the current session."
+  );
+
+  if (wf.mcps.length) {
+    lines.push(
+      "4. **Check workflow MCPs:** Verify whether each MCP below is already active in your tools or configured in the user's MCP config (`~/.gemini/config/mcp_config.json`, `.mcp.json`, `~/.claude.json`, `.cursor/mcp.json`, `~/.cursor/mcp.json`, `opencode.json`, or `~/.config/opencode/opencode.json`)."
+    );
+    lines.push(
+      "   - If a **required** MCP is missing: install/add its entry below (preserving existing JSON keys) and tell the user if a session reload is needed to expose its tools."
+    );
+    lines.push(
+      "   - If an **optional** MCP is missing: ask in one short line whether to wire it now or continue without it."
+    );
+    lines.push("");
+    lines.push("### Workflow MCPs");
+    lines.push("");
+    for (const mcp of wf.mcps) {
+      const req = mcp.required ? "required" : "optional";
+      const when = mcp.when ? ` — ${mcp.when}` : "";
+      const spec =
+        mcp.transport === "http"
+          ? `\`{ "url": "${mcp.url}" }\``
+          : `\`{ "command": "${mcp.command}", "args": ${JSON.stringify(mcp.args || [])} }\``;
+      const envNote =
+        Array.isArray(mcp.envVars) && mcp.envVars.length
+          ? ` (requires env: ${mcp.envVars.map((v) => `\`${v}\``).join(", ")})`
+          : "";
+      lines.push(`- **${mcp.name}** (\`${mcp.id}\`, ${req}, ${mcp.transport})${when} · Config: ${spec}${envNote}`);
+    }
+  }
+
+  lines.push("");
+  lines.push("## Workflow Skills (Execution Order)");
+  lines.push("");
 
   wf.skills.forEach((s, idx) => {
     const stepNum = s.step || idx + 1;
@@ -205,21 +260,12 @@ function buildOrchestratorSkillMd(wf, workflowMdRaw) {
     lines.push(`${stepNum}. \`${s.name}\` (${s.sourceName})${role}`);
   });
 
-  if (wf.mcps.length) {
-    lines.push("");
-    lines.push("## Workflow MCPs");
-    lines.push("");
-    for (const mcp of wf.mcps) {
-      const req = mcp.required ? "required" : "optional";
-      const when = mcp.when ? ` — ${mcp.when}` : "";
-      lines.push(`- **${mcp.name}** (\`${mcp.id}\`, ${req})${when}`);
-    }
-  }
-
   lines.push("");
   lines.push("## Execution Instructions");
   lines.push("");
-  lines.push("Follow the steps below in order, activating each referenced skill as you reach its step.");
+  lines.push(
+    "After Step 0 passes, follow the steps below in strict order — activate and follow one nested skill at a time so competing rules never clash."
+  );
   lines.push("");
   lines.push(body);
   lines.push("");

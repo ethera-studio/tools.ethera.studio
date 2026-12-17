@@ -5,6 +5,28 @@ description: "How I Create a Design System — Extract visual taste, lock tokens
 
 <!-- Generated from workflows/create-a-design-system/WORKFLOW.md by scripts/sync.mjs — edit WORKFLOW.md instead. -->
 
+## Step 0 · Preflight Check (Auto-Install Missing Skills & MCPs)
+
+Before starting Step 1, verify every nested skill and MCP listed below is available:
+
+1. **Check nested skills:** For each skill below, check whether it is already loaded in your available skills list or present on disk in `.agents/skills/<name>/SKILL.md`, `.claude/skills/<name>/SKILL.md`, `~/.agents/skills/<name>/SKILL.md`, `~/.gemini/config/skills/<name>/SKILL.md`, or `~/.claude/skills/<name>/SKILL.md`.
+2. **Install any missing skills immediately:** If any nested skill is missing, run the exact upstream install command(s) below for the missing skill(s) only (project scope `-p -y`, or global `-g -y` if the user prefers):
+
+```bash
+npx --yes skills add ibelick/skills --skill extract-taste refine-taste create-design-md component-canvas -p -y
+npx --yes skills add emilkowalski/skills --skill pick-ui-library emil-design-eng -p -y
+```
+
+3. **Load newly installed skills without restarting:** After installing any missing skill, read its `SKILL.md` directly from `.agents/skills/<name>/SKILL.md` (or `~/.agents/skills/<name>/SKILL.md`) when you reach that step so this workflow runs end-to-end in the current session.
+4. **Check workflow MCPs:** Verify whether each MCP below is already active in your tools or configured in the user's MCP config (`~/.gemini/config/mcp_config.json`, `.mcp.json`, `~/.claude.json`, `.cursor/mcp.json`, `~/.cursor/mcp.json`, `opencode.json`, or `~/.config/opencode/opencode.json`).
+   - If a **required** MCP is missing: install/add its entry below (preserving existing JSON keys) and tell the user if a session reload is needed to expose its tools.
+   - If an **optional** MCP is missing: ask in one short line whether to wire it now or continue without it.
+
+### Workflow MCPs
+
+- **Context7** (`context7`, optional, http) — Pull current docs for Base UI, Radix, and Tailwind v4 so generated components never use stale APIs. · Config: `{ "url": "https://mcp.context7.com/mcp" }`
+- **Playwright** (`playwright`, optional, stdio) — Open the component canvas in a real browser to verify layout, focus order, and mobile breakpoints. · Config: `{ "command": "npx", "args": ["-y","@playwright/mcp@latest"] }`
+
 ## Workflow Skills (Execution Order)
 
 1. `extract-taste` (ibelick) — Pull palette, type scale, spacing, and signature details from visual references onto a live canvas.
@@ -14,14 +36,9 @@ description: "How I Create a Design System — Extract visual taste, lock tokens
 5. `component-canvas` (ibelick) — Build and inspect every core component and variant side by side on a pan-and-zoom canvas.
 6. `emil-design-eng` (Emil Kowalski) — Final craft pass on states, hit targets, focus rings, and tactile motion.
 
-## Workflow MCPs
-
-- **Context7** (`context7`, optional) — Pull current docs for Base UI, Radix, and Tailwind v4 so generated components never use stale APIs.
-- **Playwright** (`playwright`, optional) — Open the component canvas in a real browser to verify layout, focus order, and mobile breakpoints.
-
 ## Execution Instructions
 
-Follow the steps below in order, activating each referenced skill as you reach its step.
+After Step 0 passes, follow the steps below in strict order — activate and follow one nested skill at a time so competing rules never clash.
 
 # How I Create a Design System
 
