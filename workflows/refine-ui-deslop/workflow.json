@@ -40,7 +40,7 @@
       "required": false,
       "transport": "stdio",
       "command": "npx",
-      "args": ["-y", "@playwright/mcp@latest"],
+      "args": ["-y", "@playwright/mcp@latest", "--headless", "--timeout-navigation", "15000"],
       "auth": "none",
       "when": "Inspect desktop and mobile screens after deslopping to verify clean hierarchy and zero overflow.",
       "docsUrl": "https://github.com/microsoft/playwright-mcp",

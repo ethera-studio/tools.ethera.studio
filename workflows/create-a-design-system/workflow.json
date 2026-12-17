@@ -55,7 +55,7 @@
       "required": false,
       "transport": "stdio",
       "command": "npx",
-      "args": ["-y", "@playwright/mcp@latest"],
+      "args": ["-y", "@playwright/mcp@latest", "--headless", "--timeout-navigation", "15000"],
       "auth": "none",
       "when": "Open the component canvas in a real browser to verify layout, focus order, and mobile breakpoints.",
       "docsUrl": "https://github.com/microsoft/playwright-mcp",

@@ -50,7 +50,7 @@
       "required": false,
       "transport": "stdio",
       "command": "npx",
-      "args": ["-y", "@playwright/mcp@latest"],
+      "args": ["-y", "@playwright/mcp@latest", "--headless", "--timeout-navigation", "15000"],
       "auth": "none",
       "when": "Inspect rendered screens and the component canvas across desktop and mobile viewports after each pass.",
       "docsUrl": "https://github.com/microsoft/playwright-mcp",

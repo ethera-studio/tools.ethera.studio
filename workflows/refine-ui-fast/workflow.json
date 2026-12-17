@@ -30,7 +30,7 @@
       "required": false,
       "transport": "stdio",
       "command": "npx",
-      "args": ["-y", "@playwright/mcp@latest"],
+      "args": ["-y", "@playwright/mcp@latest", "--headless", "--timeout-navigation", "15000"],
       "auth": "none",
       "when": "Inspect before/after screenshots across desktop and mobile without leaving the terminal.",
       "docsUrl": "https://github.com/microsoft/playwright-mcp",

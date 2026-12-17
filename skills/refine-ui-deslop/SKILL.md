@@ -36,7 +36,7 @@ npx --yes skills add emilkowalski/skills --skill remove-animations -p -y
   After installing, read each newly installed skill's `SKILL.md` straight from `.agents/skills/<name>/SKILL.md` (or `~/.agents/skills/<name>/SKILL.md`) so the workflow continues in this same conversation without restarting.
 - **Missing workflow MCPs** (wire ONLY after approval, preserving existing JSON keys; note that newly added MCPs require a new session/reload to expose their tools):
 
-  - **Playwright** (`playwright`, optional, stdio) — Inspect desktop and mobile screens after deslopping to verify clean hierarchy and zero overflow. · Config: `{ "command": "npx", "args": ["-y","@playwright/mcp@latest"] }`
+  - **Playwright** (`playwright`, optional, stdio) — Inspect desktop and mobile screens after deslopping to verify clean hierarchy and zero overflow. · Config: `{ "command": "npx", "args": ["-y","@playwright/mcp@latest","--headless","--timeout-navigation","15000"] }`
 - **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0; on Linux/WSL, if an installer needs an interactive `sudo` password like `playwright install chrome`, ask the user to run that 1-line command in their own terminal instead of hanging a non-interactive agent shell):
 
   - **Chrome browser (for Playwright MCP)** (optional, for Playwright MCP) — Playwright MCP requires Chrome installed locally to open pages and capture desktop/mobile screenshots.

@@ -35,7 +35,7 @@ npx --yes skills add emilkowalski/skills --skill pick-ui-library emil-design-eng
 - **Missing workflow MCPs** (wire ONLY after approval, preserving existing JSON keys; note that newly added MCPs require a new session/reload to expose their tools):
 
   - **Context7** (`context7`, optional, http) — Pull current docs for Base UI, Radix, and Tailwind v4 so generated components never use stale APIs. · Config: `{ "url": "https://mcp.context7.com/mcp" }`
-  - **Playwright** (`playwright`, optional, stdio) — Open the component canvas in a real browser to verify layout, focus order, and mobile breakpoints. · Config: `{ "command": "npx", "args": ["-y","@playwright/mcp@latest"] }`
+  - **Playwright** (`playwright`, optional, stdio) — Open the component canvas in a real browser to verify layout, focus order, and mobile breakpoints. · Config: `{ "command": "npx", "args": ["-y","@playwright/mcp@latest","--headless","--timeout-navigation","15000"] }`
 - **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0; on Linux/WSL, if an installer needs an interactive `sudo` password like `playwright install chrome`, ask the user to run that 1-line command in their own terminal instead of hanging a non-interactive agent shell):
 
   - **Chrome browser (for Playwright MCP)** (optional, for Playwright MCP) — Playwright MCP requires Chrome installed locally to open pages and capture screenshots.
