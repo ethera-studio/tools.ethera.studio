@@ -7,6 +7,7 @@
  * - Groups multi-skill sources in manifest order (Authors -> Companies -> Standalone)
  * - Groups all 1-skill sources under "Other" at the bottom
  * - Collapsed by default; Tab (or <-/->) expands/collapses; Space toggles group or skill
+ * - Shift+Tab / Ctrl+G (or Ctrl+Tab when forwarded) toggles Author <-> Category view
  * - Detects only the agents actually installed on your machine once, then runs each
  *   selected author's real upstream `npx skills add <target>` command
  */
@@ -43,6 +44,7 @@ function parseArgs(argv) {
     list: false,
     dryRun: false,
     offline: false,
+    view: "author", // "author" | "category"
     scope: null, // "project" | "global" | null
     yes: false,
     copy: false,
@@ -54,6 +56,7 @@ function parseArgs(argv) {
     const a = argv[i];
     if (a === "-h" || a === "--help") opts.help = true;
     else if (a === "-l" || a === "--list") opts.list = true;
+    else if (a === "-c" || a === "--by-category" || a === "--category") opts.view = "category";
     else if (a === "--dry-run") opts.dryRun = true;
     else if (a === "--offline") opts.offline = true;
     else if (a === "-g" || a === "--global") opts.scope = "global";
@@ -78,21 +81,23 @@ ${paint(C.bold, "Usage:")}
   npx -y github:tonyethera/skills [options]
 
 ${paint(C.bold, "Controls:")}
-  ↑ / ↓          Move cursor
-  Tab / → / ←    Expand or collapse author group
-  Space          Toggle entire author group or individual skill
-  Type           Live-filter skills across all repos
-  Ctrl+A         Toggle all visible skills
-  Enter          Confirm & run each selected author's upstream install command
+  ↑ / ↓               Move cursor
+  Tab / → / ←         Expand or collapse group
+  Shift+Tab / Ctrl+G  Switch between By Author and By Category view (Ctrl+Tab if forwarded)
+  Space               Toggle entire group or individual skill
+  Type                Live-filter skills across all repos and categories
+  Ctrl+A              Toggle all visible skills
+  Enter               Confirm & run each selected author's upstream install command
 
 ${paint(C.bold, "Options:")}
+  -c, --by-category    Start in Category view (works with --list too)
   -p, --project        Install to current project (.agents/skills)
   -g, --global         Install globally (~/.agents/skills + selected agent folders)
   -a, --agent <list>   Target agent IDs (e.g. antigravity claude-code codex cursor)
   -y, --yes            Skip prompts inside npx skills add (enabled automatically after agent pick)
   --copy / --symlink   Forward placement mode to npx skills add
   --dry-run            Print the upstream author commands without running them
-  -l, --list           List all grouped sources and skills
+  -l, --list           List all grouped sources or categories and skills
   --offline            Use bundled skills.json without checking GitHub
   -h, --help           Show help
 `);
@@ -193,7 +198,7 @@ function detectInstalledAgents(scope) {
   return candidates.slice(0, 4);
 }
 
-function buildGroups(catalog) {
+function buildAuthorGroups(catalog) {
   const skillsById = new Map();
   for (const sk of catalog.skills || []) {
     skillsById.set(sk.id || `${sk.sourceId}/${sk.name}`, sk);
@@ -212,7 +217,7 @@ function buildGroups(catalog) {
         ...items[0],
         source: src,
         displayLabel: `${items[0].name} ${paint(C.dim, `(${src.name})`)}`,
-        searchText: `${items[0].name} ${src.name} ${items[0].description || ""}`.toLowerCase(),
+        searchText: `${items[0].name} ${src.name} ${items[0].category || ""} ${items[0].description || ""}`.toLowerCase(),
       });
     } else {
       groups.push({
@@ -224,7 +229,7 @@ function buildGroups(catalog) {
           ...sk,
           source: src,
           displayLabel: sk.name,
-          searchText: `${sk.name} ${src.name} ${sk.description || ""}`.toLowerCase(),
+          searchText: `${sk.name} ${src.name} ${sk.category || ""} ${sk.description || ""}`.toLowerCase(),
         })),
       });
     }
@@ -243,14 +248,60 @@ function buildGroups(catalog) {
   return groups;
 }
 
-function printList(catalog, groups) {
-  console.log(`\n${paint(C.bold, "tonyethera/skills")} ${paint(C.dim, `(${catalog.stats.totalSources} sources · ${catalog.stats.totalSkills} skills)`)}\n`);
+function buildCategoryGroups(catalog) {
+  const sourceById = new Map();
+  for (const src of catalog.sources || []) {
+    sourceById.set(src.id, src);
+  }
+
+  const buckets = new Map();
+  for (const cat of catalog.categories || []) {
+    buckets.set(cat, []);
+  }
+
+  for (const sk of catalog.skills || []) {
+    const src = sourceById.get(sk.sourceId) || null;
+    const cat = sk.category || src?.category || "Other";
+    if (!buckets.has(cat)) buckets.set(cat, []);
+    const srcLabel = src?.name || sk.sourceName || sk.sourceId;
+    buckets.get(cat).push({
+      ...sk,
+      source: src,
+      displayLabel: `${sk.name} ${paint(C.dim, `(${srcLabel})`)}`,
+      searchText: `${sk.name} ${srcLabel} ${cat} ${sk.description || ""}`.toLowerCase(),
+    });
+  }
+
+  const groups = [];
+  for (const [cat, items] of buckets.entries()) {
+    if (!items.length) continue;
+    const uniqueAuthors = [...new Set(items.map((it) => it.source?.name || it.sourceName || it.sourceId))];
+    const previewAuthors =
+      uniqueAuthors.length <= 5
+        ? uniqueAuthors.join(", ")
+        : `${uniqueAuthors.slice(0, 5).join(", ")} +${uniqueAuthors.length - 5} more`;
+    groups.push({
+      id: `cat:${cat}`,
+      label: cat,
+      description: `${items.length} skill${items.length === 1 ? "" : "s"} across ${previewAuthors}.`,
+      source: null,
+      items,
+    });
+  }
+
+  return groups;
+}
+
+function printList(catalog, groups, view) {
+  const viewTag = view === "category" ? " · by category" : " · by author";
+  console.log(`\n${paint(C.bold, "tonyethera/skills")} ${paint(C.dim, `(${catalog.stats.totalSources} sources · ${catalog.stats.totalSkills} skills${viewTag})`)}\n`);
   for (const g of groups) {
     const cmdHint = g.source ? paint(C.dim, `  ${g.source.installCommand}`) : "";
     console.log(`${paint(C.bold, g.label)} ${paint(C.dim, `(${g.items.length})`)}${cmdHint}`);
     for (const item of g.items) {
+      const authorSuffix = view === "category" ? ` ${paint(C.dim, `(${item.source?.name || item.sourceName || item.sourceId})`)}` : "";
       const desc = item.description ? ` — ${item.description}` : "";
-      console.log(`  ${paint(C.cyan, item.name)}${paint(C.dim, desc.slice(0, 96))}`);
+      console.log(`  ${paint(C.cyan, item.name)}${authorSuffix}${paint(C.dim, desc.slice(0, 96))}`);
     }
     console.log("");
   }
@@ -275,14 +326,21 @@ function countWrappedRows(lines, cols) {
   return rows;
 }
 
-function runPicker(groups, totalSkills) {
+function runPicker(authorGroups, categoryGroups, totalSkills, initialView = "author") {
   return new Promise((resolve) => {
-    const selected = new Set(); // skill composite IDs
-    const expanded = new Set(); // collapsed by default
+    const selected = new Set(); // skill composite IDs (preserved across view switches)
+    const expandedByView = {
+      author: new Set(),
+      category: new Set(),
+    };
+    let viewMode = initialView === "category" ? "category" : "author";
     let query = "";
     let cursor = 0;
     let lastRows = 0;
     let settled = false;
+
+    const getGroups = () => (viewMode === "category" ? categoryGroups : authorGroups);
+    const getExpanded = () => expandedByView[viewMode];
 
     const silentOut = new (class {
       write() {}
@@ -299,7 +357,8 @@ function runPicker(groups, totalSkills) {
     function buildEntries() {
       const q = query.trim().toLowerCase();
       const entries = [];
-      for (const group of groups) {
+      const expanded = getExpanded();
+      for (const group of getGroups()) {
         const matched = q ? group.items.filter((it) => it.searchText.includes(q)) : group.items;
         if (!matched.length) continue;
         const isOpen = q ? true : expanded.has(group.id);
@@ -337,9 +396,15 @@ function runPicker(groups, totalSkills) {
       } else if (mode === "cancel") {
         lines.push(`${paint(C.red, "■")}  ${paint(C.dim, "Cancelled")}`);
       } else {
-        lines.push(`${paint(C.cyan, "◆")}  ${paint(C.bold, "tonyethera/skills")} ${paint(C.dim, `(${selected.size}/${totalSkills} selected)`)}`);
+        const authorTab =
+          viewMode === "author" ? paint(C.cyan, paint(C.bold, "[By Author]")) : paint(C.dim, "By Author");
+        const categoryTab =
+          viewMode === "category" ? paint(C.cyan, paint(C.bold, "[By Category]")) : paint(C.dim, "By Category");
+        lines.push(
+          `${paint(C.cyan, "◆")}  ${paint(C.bold, "tonyethera/skills")}  ${authorTab} ${paint(C.dim, "/")} ${categoryTab} ${paint(C.dim, `(${selected.size}/${totalSkills} selected)`)}`
+        );
         lines.push(`${bar}  ${paint(C.dim, "Search:")} ${query}${paint(C.inverse, " ")}`);
-        lines.push(`${bar}  ${paint(C.dim, "↑↓ move · tab/←→ expand · space select · ctrl+a all · enter install")}`);
+        lines.push(`${bar}  ${paint(C.dim, "↑↓ move · tab/←→ expand · space select · shift+tab/ctrl+g view · enter install")}`);
         lines.push(bar);
 
         if (!entries.length) {
@@ -452,8 +517,20 @@ function runPicker(groups, totalSkills) {
         render();
         return;
       }
+      const isViewToggle =
+        (key.name === "tab" && (key.shift || key.ctrl)) ||
+        (key.ctrl && key.name === "g") ||
+        key.sequence === "\x1b[9;5u" ||
+        key.sequence === "\x1b[27;5;9~";
+      if (isViewToggle) {
+        viewMode = viewMode === "author" ? "category" : "author";
+        cursor = 0;
+        render();
+        return;
+      }
       if (key.name === "tab") {
         if (!query && cur) {
+          const expanded = getExpanded();
           const gid = cur.group.id;
           if (expanded.has(gid)) {
             expanded.delete(gid);
@@ -469,13 +546,14 @@ function runPicker(groups, totalSkills) {
       }
       if (key.name === "right") {
         if (!query && cur?.type === "group" && !cur.open) {
-          expanded.add(cur.group.id);
+          getExpanded().add(cur.group.id);
           render();
         }
         return;
       }
       if (key.name === "left") {
         if (!query && cur) {
+          const expanded = getExpanded();
           const gid = cur.group.id;
           if (expanded.has(gid)) {
             expanded.delete(gid);
@@ -749,10 +827,11 @@ async function main() {
   }
 
   const catalog = await loadCatalog(opts.offline);
-  const groups = buildGroups(catalog);
+  const authorGroups = buildAuthorGroups(catalog);
+  const categoryGroups = buildCategoryGroups(catalog);
 
   if (opts.list) {
-    printList(catalog, groups);
+    printList(catalog, opts.view === "category" ? categoryGroups : authorGroups, opts.view);
     return;
   }
 
@@ -761,7 +840,7 @@ async function main() {
     process.exit(1);
   }
 
-  const selectedSet = await runPicker(groups, catalog.stats.totalSkills);
+  const selectedSet = await runPicker(authorGroups, categoryGroups, catalog.stats.totalSkills, opts.view);
   if (!selectedSet || selectedSet.size === 0) {
     process.exit(0);
   }

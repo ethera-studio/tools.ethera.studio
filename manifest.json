@@ -3,12 +3,15 @@
   "owner": "tonyethera",
   "repo": "tonyethera/skills",
   "categories": [
-    "SDLC & Planning",
-    "Design & Motion",
+    "Design & UI",
+    "Video & Motion",
+    "3D, Shaders & Games",
+    "Writing & Notes",
+    "Planning & SDLC",
     "Engineering & Architecture",
-    "Verification & Review",
-    "Cloud & Data",
-    "Knowledge & Discovery"
+    "Testing, Debug & Review",
+    "Cloud & Infra",
+    "Diagrams & Research"
   ],
   "sources": [
     {
@@ -20,7 +23,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "SDLC",
-      "category": "SDLC & Planning",
+      "category": "Planning & SDLC",
       "labels": [
         "daily-driver",
         "planning"
@@ -35,7 +38,8 @@
             "daily-driver",
             "discovery"
           ],
-          "description": "Have the agent interrogate my plan and surface hidden decisions before touching code."
+          "description": "Have the agent interrogate my plan and surface hidden decisions before touching code.",
+          "category": "Planning & SDLC"
         },
         "domain-modeling": {
           "tag": "Architecture",
@@ -57,69 +61,72 @@
         },
         "tdd": {
           "tag": "Testing",
-          "category": "Verification & Review",
           "labels": [
             "daily-driver",
             "testing"
           ],
-          "description": "Red-green-refactor loop for core business logic and deterministic engines."
+          "description": "Red-green-refactor loop for core business logic and deterministic engines.",
+          "category": "Testing, Debug & Review"
         },
         "diagnosing-bugs": {
           "tag": "Debugging",
-          "category": "Verification & Review",
           "labels": [
             "debugging"
           ],
-          "description": "Structured root-cause diagnosis loop for tricky bugs and performance regressions."
+          "description": "Structured root-cause diagnosis loop for tricky bugs and performance regressions.",
+          "category": "Testing, Debug & Review"
         },
         "code-review": {
           "tag": "Review",
-          "category": "Verification & Review",
           "labels": [
             "review"
           ],
-          "description": "Dual-axis branch/PR review checking both repo standards and spec fidelity."
+          "description": "Dual-axis branch/PR review checking both repo standards and spec fidelity.",
+          "category": "Testing, Debug & Review"
         },
         "to-spec": {
           "tag": "Planning",
           "labels": [
             "planning"
           ],
-          "description": "Turn a rough idea or interview into a tight implementation spec."
+          "description": "Turn a rough idea or interview into a tight implementation spec.",
+          "category": "Planning & SDLC"
         },
         "to-tickets": {
           "tag": "Planning",
           "labels": [
             "planning"
           ],
-          "description": "Slice a spec into small, independently shippable vertical tickets."
+          "description": "Slice a spec into small, independently shippable vertical tickets.",
+          "category": "Planning & SDLC"
         },
         "implement-spec": {
           "tag": "Build",
           "labels": [
             "execution"
           ],
-          "description": "Execute a written spec systematically against its acceptance criteria."
+          "description": "Execute a written spec systematically against its acceptance criteria.",
+          "category": "Planning & SDLC"
         },
         "prototype": {
           "tag": "Design",
-          "category": "Design & Motion",
           "labels": [
             "prototyping"
           ],
-          "description": "Spin up a fast throwaway prototype to sanity-check UI feel or state logic."
+          "description": "Spin up a fast throwaway prototype to sanity-check UI feel or state logic.",
+          "category": "Design & UI"
         },
         "research": {
           "tag": "Research",
-          "category": "Knowledge & Discovery",
           "labels": [
             "research"
           ],
-          "description": "Investigate APIs and primary docs thoroughly and capture findings in markdown."
+          "description": "Investigate APIs and primary docs thoroughly and capture findings in markdown.",
+          "category": "Diagrams & Research"
         },
         "pr": {
           "tag": "Shipping",
-          "category": "Engineering & Architecture",
+          "category": "Writing & Notes",
           "labels": [
             "git"
           ],
@@ -127,15 +134,94 @@
         },
         "writing-for-agents": {
           "tag": "Agents",
-          "category": "Knowledge & Discovery",
           "labels": [
             "meta",
             "skills"
           ],
-          "description": "Author and tighten my own SKILL.md, AGENTS.md, and CLAUDE.md instructions."
+          "description": "Author and tighten my own SKILL.md, AGENTS.md, and CLAUDE.md instructions.",
+          "category": "Writing & Notes"
+        },
+        "writing-beats": {
+          "category": "Writing & Notes"
+        },
+        "writing-fragments": {
+          "category": "Writing & Notes"
+        },
+        "writing-shape": {
+          "category": "Writing & Notes"
+        },
+        "perfect-docs": {
+          "category": "Writing & Notes"
+        },
+        "git-guardrails-claude-code": {
+          "category": "Engineering & Architecture"
+        },
+        "improve-codebase-architecture": {
+          "category": "Engineering & Architecture"
+        },
+        "migrate-to-shoehorn": {
+          "category": "Engineering & Architecture"
+        },
+        "scaffold-exercises": {
+          "category": "Engineering & Architecture"
+        },
+        "setup-ts-deep-modules": {
+          "category": "Engineering & Architecture"
+        },
+        "teach": {
+          "category": "Diagrams & Research"
+        },
+        "ask-matt": {
+          "category": "Planning & SDLC"
+        },
+        "claude-handoff": {
+          "category": "Planning & SDLC"
+        },
+        "ea": {
+          "category": "Planning & SDLC"
+        },
+        "grill-with-docs": {
+          "category": "Planning & SDLC"
+        },
+        "grilling": {
+          "category": "Planning & SDLC"
+        },
+        "handoff": {
+          "category": "Planning & SDLC"
+        },
+        "implement": {
+          "category": "Planning & SDLC"
+        },
+        "loop-me": {
+          "category": "Planning & SDLC"
+        },
+        "retro": {
+          "category": "Planning & SDLC"
+        },
+        "setup-matt-pocock-skills": {
+          "category": "Planning & SDLC"
+        },
+        "software-factory": {
+          "category": "Planning & SDLC"
+        },
+        "to-questionnaire": {
+          "category": "Planning & SDLC"
+        },
+        "triage": {
+          "category": "Planning & SDLC"
+        },
+        "wait-what": {
+          "category": "Planning & SDLC"
+        },
+        "wayfinder": {
+          "category": "Planning & SDLC"
+        },
+        "wizard": {
+          "category": "Planning & SDLC"
         }
       },
-      "whenToUse": "Requirements are fuzzy or architecture needs alignment before coding."
+      "whenToUse": "Requirements are fuzzy or architecture needs alignment before coding.",
+      "autoClassify": true
     },
     {
       "id": "addyosmani",
@@ -146,7 +232,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "SDLC",
-      "category": "SDLC & Planning",
+      "category": "Planning & SDLC",
       "labels": [
         "sdlc",
         "production"
@@ -161,7 +247,8 @@
             "sdlc",
             "prd"
           ],
-          "description": "Draft a structured PRD covering objectives, boundaries, code style, and testing before building."
+          "description": "Draft a structured PRD covering objectives, boundaries, code style, and testing before building.",
+          "category": "Planning & SDLC"
         },
         "planning-and-task-breakdown": {
           "tag": "Planning",
@@ -169,7 +256,8 @@
             "sdlc",
             "planning"
           ],
-          "description": "Break a PRD into atomic, verifiable tasks with clear acceptance criteria."
+          "description": "Break a PRD into atomic, verifiable tasks with clear acceptance criteria.",
+          "category": "Planning & SDLC"
         },
         "incremental-implementation": {
           "tag": "Build",
@@ -177,7 +265,8 @@
             "sdlc",
             "execution"
           ],
-          "description": "Ship one thin vertical slice at a time with test-verify-commit discipline."
+          "description": "Ship one thin vertical slice at a time with test-verify-commit discipline.",
+          "category": "Planning & SDLC"
         },
         "constraint-driven-development": {
           "tag": "Planning",
@@ -185,16 +274,17 @@
             "sdlc",
             "quality-bar"
           ],
-          "description": "Interview and lock in explicit quality constraints into constraints.md up front."
+          "description": "Interview and lock in explicit quality constraints into constraints.md up front.",
+          "category": "Planning & SDLC"
         },
         "doubt-driven-development": {
           "tag": "Review",
-          "category": "Verification & Review",
           "labels": [
             "adversarial-review",
             "production"
           ],
-          "description": "Adversarial fresh-context review (claim -> extract -> doubt -> reconcile) on high-stakes decisions."
+          "description": "Adversarial fresh-context review (claim -> extract -> doubt -> reconcile) on high-stakes decisions.",
+          "category": "Testing, Debug & Review"
         },
         "performance-optimization": {
           "tag": "Perf",
@@ -215,12 +305,12 @@
         },
         "security-and-hardening": {
           "tag": "Security",
-          "category": "Verification & Review",
           "labels": [
             "security",
             "production"
           ],
-          "description": "Run a pre-launch security hardening pass on auth, inputs, and irreversible paths."
+          "description": "Run a pre-launch security hardening pass on auth, inputs, and irreversible paths.",
+          "category": "Testing, Debug & Review"
         },
         "shipping-and-launch": {
           "tag": "Shipping",
@@ -228,10 +318,63 @@
             "sdlc",
             "release"
           ],
-          "description": "Final pre-release checklist covering rollout, observability, and launch readiness."
+          "description": "Final pre-release checklist covering rollout, observability, and launch readiness.",
+          "category": "Planning & SDLC"
+        },
+        "accessibility-engineering": {
+          "category": "Design & UI"
+        },
+        "frontend-ui-engineering": {
+          "category": "Design & UI"
+        },
+        "documentation-and-adrs": {
+          "category": "Writing & Notes"
+        },
+        "api-and-interface-design": {
+          "category": "Engineering & Architecture"
+        },
+        "ci-cd-and-automation": {
+          "category": "Engineering & Architecture"
+        },
+        "deprecation-and-migration": {
+          "category": "Engineering & Architecture"
+        },
+        "git-workflow-and-versioning": {
+          "category": "Engineering & Architecture"
+        },
+        "observability-and-instrumentation": {
+          "category": "Engineering & Architecture"
+        },
+        "source-driven-development": {
+          "category": "Engineering & Architecture"
+        },
+        "browser-testing-with-devtools": {
+          "category": "Testing, Debug & Review"
+        },
+        "code-review-and-quality": {
+          "category": "Testing, Debug & Review"
+        },
+        "debugging-and-error-recovery": {
+          "category": "Testing, Debug & Review"
+        },
+        "test-driven-development": {
+          "category": "Testing, Debug & Review"
+        },
+        "context-engineering": {
+          "category": "Planning & SDLC"
+        },
+        "idea-refine": {
+          "category": "Planning & SDLC"
+        },
+        "interview-me": {
+          "category": "Planning & SDLC"
+        },
+        "using-agent-skills": {
+          "category": "Planning & SDLC"
         }
       },
-      "whenToUse": "Production builds needing strict specs, security hardening, and web perf."
+      "whenToUse": "Production builds needing strict specs, security hardening, and web perf.",
+      "autoClassify": true
     },
     {
       "id": "pstack",
@@ -243,7 +386,7 @@
       "license": "MIT",
       "official": true,
       "tag": "SDLC",
-      "category": "Verification & Review",
+      "category": "Planning & SDLC",
       "labels": [
         "cursor",
         "verification"
@@ -266,7 +409,8 @@
             "migrations",
             "risk"
           ],
-          "description": "Map every caller, dependency, and risk zone before touching shared infrastructure or migrations."
+          "description": "Map every caller, dependency, and risk zone before touching shared infrastructure or migrations.",
+          "category": "Engineering & Architecture"
         },
         "interrogate": {
           "tag": "Review",
@@ -274,11 +418,12 @@
             "adversarial-review",
             "multi-model"
           ],
-          "description": "Adversarial multi-model stress test on a change or design where only findings proven by a real run survive."
+          "description": "Adversarial multi-model stress test on a change or design where only findings proven by a real run survive.",
+          "category": "Testing, Debug & Review"
         },
         "statechart": {
           "tag": "Verification",
-          "category": "Engineering & Architecture",
+          "category": "Diagrams & Research",
           "labels": [
             "formal-verification",
             "tla-plus"
@@ -287,12 +432,12 @@
         },
         "sharpen": {
           "tag": "Planning",
-          "category": "SDLC & Planning",
           "labels": [
             "prompting",
             "craft"
           ],
-          "description": "Make a task deeper rather than bigger by rewriting the prompt from a top-practitioner angle."
+          "description": "Make a task deeper rather than bigger by rewriting the prompt from a top-practitioner angle.",
+          "category": "Planning & SDLC"
         },
         "unslop": {
           "tag": "Writing",
@@ -300,14 +445,16 @@
             "daily-driver",
             "writing"
           ],
-          "description": "Cut AI tells and sterile phrasing from commit messages, PR descriptions, docs, and human-facing copy."
+          "description": "Cut AI tells and sterile phrasing from commit messages, PR descriptions, docs, and human-facing copy.",
+          "category": "Writing & Notes"
         },
         "swarm": {
           "tag": "Agents",
           "labels": [
             "multi-agent"
           ],
-          "description": "Coordinate parallel agents on complex multi-part investigations or builds."
+          "description": "Coordinate parallel agents on complex multi-part investigations or builds.",
+          "category": "Planning & SDLC"
         },
         "arena": {
           "tag": "Review",
@@ -315,7 +462,8 @@
             "multi-model",
             "review"
           ],
-          "description": "Run multi-axis / multi-model competitive reviews when stakes are high."
+          "description": "Run multi-axis / multi-model competitive reviews when stakes are high.",
+          "category": "Testing, Debug & Review"
         },
         "principle-prove-it-works": {
           "tag": "Verification",
@@ -323,18 +471,171 @@
             "verification",
             "evidence"
           ],
-          "description": "Require real runtime evidence against the running app rather than trusting green unit tests alone."
+          "description": "Require real runtime evidence against the running app rather than trusting green unit tests alone.",
+          "category": "Testing, Debug & Review"
         },
         "principle-fix-root-causes": {
           "tag": "Debugging",
           "labels": [
             "debugging"
           ],
-          "description": "Enforce fixing underlying failure mechanisms instead of patching symptoms."
+          "description": "Enforce fixing underlying failure mechanisms instead of patching symptoms.",
+          "category": "Testing, Debug & Review"
+        },
+        "ketchup-video": {
+          "category": "Video & Motion"
+        },
+        "make-bot-ui": {
+          "category": "Design & UI"
+        },
+        "principle-exhaust-the-design-space": {
+          "category": "Design & UI"
+        },
+        "principle-experience-first": {
+          "category": "Design & UI"
+        },
+        "technical-writing": {
+          "category": "Writing & Notes"
+        },
+        "no-prose": {
+          "category": "Writing & Notes"
+        },
+        "bro": {
+          "category": "Writing & Notes"
+        },
+        "teach": {
+          "category": "Diagrams & Research"
+        },
+        "how": {
+          "category": "Diagrams & Research"
+        },
+        "why": {
+          "category": "Diagrams & Research"
+        },
+        "reframe": {
+          "category": "Diagrams & Research"
+        },
+        "ketchup": {
+          "category": "Diagrams & Research"
+        },
+        "no-comments": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-boundary-discipline": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-build-the-lever": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-encode-lessons-in-structure": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-foundational-thinking": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-laziness-protocol": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-make-operations-idempotent": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-migrate-callers-then-delete-legacy-apis": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-minimize-reader-load": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-model-the-domain": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-redesign-from-first-principles": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-separate-before-serializing-shared-state": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-subtract-before-you-add": {
+          "category": "Engineering & Architecture"
+        },
+        "principle-type-system-discipline": {
+          "category": "Engineering & Architecture"
+        },
+        "typescript-best-practices": {
+          "category": "Engineering & Architecture"
+        },
+        "benchmark-checklist": {
+          "category": "Testing, Debug & Review"
+        },
+        "correct": {
+          "category": "Testing, Debug & Review"
+        },
+        "create-formal-verification-skill": {
+          "category": "Testing, Debug & Review"
+        },
+        "create-verification-skill": {
+          "category": "Testing, Debug & Review"
+        },
+        "maintain-formal-verification-skill": {
+          "category": "Testing, Debug & Review"
+        },
+        "maintain-verification-skill": {
+          "category": "Testing, Debug & Review"
+        },
+        "principle-attack-the-premise": {
+          "category": "Testing, Debug & Review"
+        },
+        "principle-explain-the-number": {
+          "category": "Testing, Debug & Review"
+        },
+        "principle-test-behavior-not-implementation": {
+          "category": "Testing, Debug & Review"
+        },
+        "tdd": {
+          "category": "Testing, Debug & Review"
+        },
+        "automate-me": {
+          "category": "Planning & SDLC"
+        },
+        "figure-it-out": {
+          "category": "Planning & SDLC"
+        },
+        "in-your-own-words": {
+          "category": "Planning & SDLC"
+        },
+        "poteto-help": {
+          "category": "Planning & SDLC"
+        },
+        "poteto-mode": {
+          "category": "Planning & SDLC"
+        },
+        "principle-guard-the-context-window": {
+          "category": "Planning & SDLC"
+        },
+        "principle-never-block-on-the-human": {
+          "category": "Planning & SDLC"
+        },
+        "principle-outcome-oriented-execution": {
+          "category": "Planning & SDLC"
+        },
+        "principle-sequence-verifiable-units": {
+          "category": "Planning & SDLC"
+        },
+        "recall": {
+          "category": "Planning & SDLC"
+        },
+        "reflect": {
+          "category": "Planning & SDLC"
+        },
+        "setup-pstack": {
+          "category": "Planning & SDLC"
+        },
+        "show-me-your-work": {
+          "category": "Planning & SDLC"
         }
       },
       "installTarget": "https://github.com/cursor/plugins/tree/main/pstack",
-      "whenToUse": "Bugs are gnarly, migrations are risky, or agents need hard runtime proof."
+      "whenToUse": "Bugs are gnarly, migrations are risky, or agents need hard runtime proof.",
+      "autoClassify": true
     },
     {
       "id": "emilkowalski",
@@ -345,7 +646,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Design",
-      "category": "Design & Motion",
+      "category": "Design & UI",
       "labels": [
         "daily-driver",
         "motion"
@@ -360,7 +661,8 @@
             "daily-driver",
             "ui"
           ],
-          "description": "My baseline design-engineering taste and polish checklist for interactive interfaces."
+          "description": "My baseline design-engineering taste and polish checklist for interactive interfaces.",
+          "category": "Design & UI"
         },
         "animate": {
           "tag": "Motion",
@@ -368,7 +670,8 @@
             "motion",
             "web"
           ],
-          "description": "Craft purposeful, responsive web animations with natural easing and timing."
+          "description": "Craft purposeful, responsive web animations with natural easing and timing.",
+          "category": "Video & Motion"
         },
         "animate-expo": {
           "tag": "Motion",
@@ -377,7 +680,8 @@
             "mobile",
             "expo"
           ],
-          "description": "Build fluid 60fps animations in React Native / Expo apps."
+          "description": "Build fluid 60fps animations in React Native / Expo apps.",
+          "category": "Video & Motion"
         },
         "animation-performance": {
           "tag": "Perf",
@@ -385,14 +689,16 @@
             "motion",
             "perf"
           ],
-          "description": "Keep transitions compositor-friendly and jank-free across desktop and mobile."
+          "description": "Keep transitions compositor-friendly and jank-free across desktop and mobile.",
+          "category": "Video & Motion"
         },
         "choreograph": {
           "tag": "Motion",
           "labels": [
             "motion"
           ],
-          "description": "Sequence multi-element motion transitions so screens feel cohesive rather than noisy."
+          "description": "Sequence multi-element motion transitions so screens feel cohesive rather than noisy.",
+          "category": "Video & Motion"
         },
         "gestures": {
           "tag": "Interaction",
@@ -400,7 +706,8 @@
             "mobile",
             "interaction"
           ],
-          "description": "Tune drag, swipe, and spring gesture physics for native-feeling touch interfaces."
+          "description": "Tune drag, swipe, and spring gesture physics for native-feeling touch interfaces.",
+          "category": "Video & Motion"
         },
         "apple-design": {
           "tag": "Design",
@@ -408,7 +715,8 @@
             "ios",
             "craft"
           ],
-          "description": "Apply Apple HIG tactile conventions, spacing, and native visual hierarchy."
+          "description": "Apply Apple HIG tactile conventions, spacing, and native visual hierarchy.",
+          "category": "Design & UI"
         },
         "mobile-native": {
           "tag": "Mobile",
@@ -416,15 +724,16 @@
             "mobile",
             "ios"
           ],
-          "description": "Make mobile web and native apps feel genuinely native instead of shrunk desktop sites."
+          "description": "Make mobile web and native apps feel genuinely native instead of shrunk desktop sites.",
+          "category": "Design & UI"
         },
         "break-ui": {
           "tag": "Testing",
-          "category": "Verification & Review",
           "labels": [
             "ui-qa"
           ],
-          "description": "Stress-test UI edge cases: long strings, empty states, overflow, and rapid interaction."
+          "description": "Stress-test UI edge cases: long strings, empty states, overflow, and rapid interaction.",
+          "category": "Design & UI"
         },
         "pick-ui-library": {
           "tag": "Design",
@@ -432,10 +741,48 @@
             "ui",
             "architecture"
           ],
-          "description": "Choose the right accessible primitive and component library for a given product."
+          "description": "Choose the right accessible primitive and component library for a given product.",
+          "category": "Design & UI"
+        },
+        "animation-vocabulary": {
+          "category": "Video & Motion"
+        },
+        "find-animation-opportunities": {
+          "category": "Video & Motion"
+        },
+        "improve-animations": {
+          "category": "Video & Motion"
+        },
+        "interrupt-ui": {
+          "category": "Video & Motion"
+        },
+        "remove-animations": {
+          "category": "Video & Motion"
+        },
+        "review-animations": {
+          "category": "Video & Motion"
+        },
+        "write-swift": {
+          "category": "Engineering & Architecture"
+        },
+        "ask-emil": {
+          "category": "Design & UI"
+        },
+        "ask-sonner": {
+          "category": "Design & UI"
+        },
+        "fix-layout-shift": {
+          "category": "Design & UI"
+        },
+        "learn-taste": {
+          "category": "Design & UI"
+        },
+        "prototype": {
+          "category": "Design & UI"
         }
       },
-      "whenToUse": "Polishing web or mobile UIs so transitions and interactions feel tactile."
+      "whenToUse": "Polishing web or mobile UIs so transitions and interactions feel tactile.",
+      "autoClassify": true
     },
     {
       "id": "ibelick",
@@ -446,7 +793,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Design",
-      "category": "Design & Motion",
+      "category": "Design & UI",
       "labels": [
         "taste",
         "design-eng"
@@ -461,7 +808,8 @@
             "taste",
             "canvas"
           ],
-          "description": "Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements."
+          "description": "Turn any visual reference (URL, image, video, app) into a live, measured code canvas of its palette, type scale, signature moment, and key UI elements.",
+          "category": "Design & UI"
         },
         "refine-taste": {
           "tag": "Design",
@@ -469,7 +817,8 @@
             "taste",
             "iteration"
           ],
-          "description": "Iterate a taste canvas closer to its source (v2, v3...) by comparing pieces against the original and steering from canvas comments."
+          "description": "Iterate a taste canvas closer to its source (v2, v3...) by comparing pieces against the original and steering from canvas comments.",
+          "category": "Design & UI"
         },
         "baseline-ui": {
           "tag": "Polish",
@@ -477,16 +826,17 @@
             "ui",
             "cleanup"
           ],
-          "description": "Fast deslop pass on UI code fixing spacing, hierarchy, typography, and small layout issues."
+          "description": "Fast deslop pass on UI code fixing spacing, hierarchy, typography, and small layout issues.",
+          "category": "Design & UI"
         },
         "improve-ui": {
           "tag": "Review",
-          "category": "Verification & Review",
           "labels": [
             "ui-audit",
             "design-system"
           ],
-          "description": "Read-only UI audit against a product's own design evidence producing self-contained improvement plans without losing identity."
+          "description": "Read-only UI audit against a product's own design evidence producing self-contained improvement plans without losing identity.",
+          "category": "Design & UI"
         },
         "create-design-md": {
           "tag": "Design",
@@ -494,7 +844,8 @@
             "design-system",
             "tokens"
           ],
-          "description": "Reconstruct a repo or site's visual system, design tokens, and UI guidance into a persistent DESIGN.md for agents."
+          "description": "Reconstruct a repo or site's visual system, design tokens, and UI guidance into a persistent DESIGN.md for agents.",
+          "category": "Design & UI"
         },
         "component-canvas": {
           "tag": "Design",
@@ -502,7 +853,8 @@
             "canvas",
             "components"
           ],
-          "description": "Build a full-screen pan-and-zoom canvas to inspect existing UI components and their variants side by side."
+          "description": "Build a full-screen pan-and-zoom canvas to inspect existing UI components and their variants side by side.",
+          "category": "Design & UI"
         },
         "create-canvas": {
           "tag": "Design",
@@ -510,7 +862,8 @@
             "canvas",
             "exploration"
           ],
-          "description": "Build a freeform interactive canvas to explore, compare, and iterate on visual or product concepts."
+          "description": "Build a freeform interactive canvas to explore, compare, and iterate on visual or product concepts.",
+          "category": "Design & UI"
         },
         "device-frames": {
           "tag": "Media",
@@ -518,7 +871,8 @@
             "mockups",
             "launch"
           ],
-          "description": "Place screenshots, recordings, or live UI inside realistic phone, tablet, laptop, monitor, or browser frames."
+          "description": "Place screenshots, recordings, or live UI inside realistic phone, tablet, laptop, monitor, or browser frames.",
+          "category": "Design & UI"
         },
         "photographing-software": {
           "tag": "Media",
@@ -526,7 +880,8 @@
             "photography",
             "launch"
           ],
-          "description": "Create photographic images of software on real devices with camera depth of field, room light, and film finish."
+          "description": "Create photographic images of software on real devices with camera depth of field, room light, and film finish.",
+          "category": "Design & UI"
         },
         "filming-software": {
           "tag": "Motion",
@@ -534,7 +889,8 @@
             "video",
             "launch"
           ],
-          "description": "Shoot product films and launch loops of software on real screens through a moving lens, rendered frame by frame to MP4."
+          "description": "Shoot product films and launch loops of software on real screens through a moving lens, rendered frame by frame to MP4.",
+          "category": "Video & Motion"
         },
         "session-reels": {
           "tag": "Media",
@@ -542,20 +898,21 @@
             "recap",
             "video"
           ],
-          "description": "Turn past coding-agent sessions into a swipeable local web feed of short visual build reels exportable to MP4."
+          "description": "Turn past coding-agent sessions into a swipeable local web feed of short visual build reels exportable to MP4.",
+          "category": "Video & Motion"
         },
         "fixing-accessibility": {
           "tag": "A11y",
-          "category": "Verification & Review",
           "labels": [
             "accessibility",
             "wcag"
           ],
-          "description": "Audit and fix ARIA labels, keyboard navigation, focus management, contrast, and WCAG issues."
+          "description": "Audit and fix ARIA labels, keyboard navigation, focus management, contrast, and WCAG issues.",
+          "category": "Design & UI"
         },
         "fixing-metadata": {
           "tag": "SEO",
-          "category": "Engineering & Architecture",
+          "category": "Design & UI",
           "labels": [
             "metadata",
             "og"
@@ -568,7 +925,8 @@
             "motion",
             "perf"
           ],
-          "description": "Audit and fix layout thrashing, non-composited animations, scroll-linked jank, and expensive blur effects."
+          "description": "Audit and fix layout thrashing, non-composited animations, scroll-linked jank, and expensive blur effects.",
+          "category": "Video & Motion"
         },
         "ui-skills-root": {
           "tag": "Design",
@@ -576,10 +934,12 @@
             "constraints",
             "cli"
           ],
-          "description": "Select the smallest useful UI Skills context through the ui-skills CLI before starting UI work."
+          "description": "Select the smallest useful UI Skills context through the ui-skills CLI before starting UI work.",
+          "category": "Design & UI"
         }
       },
-      "whenToUse": "Translating visual references into code or auditing UI taste and motion perf."
+      "whenToUse": "Translating visual references into code or auditing UI taste and motion perf.",
+      "autoClassify": true
     },
     {
       "id": "jakubkrehel",
@@ -590,7 +950,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Design",
-      "category": "Design & Motion",
+      "category": "Design & UI",
       "labels": [
         "design-eng",
         "ui",
@@ -601,7 +961,60 @@
       "whenToUse": "Polishing optical alignment, type scales, OKLCH palettes, and responsive interface craft.",
       "sync": "index",
       "include": "*",
-      "skills": {}
+      "skills": {
+        "better-motion": {
+          "category": "Video & Motion"
+        },
+        "better-writing": {
+          "category": "Writing & Notes"
+        },
+        "afk": {
+          "category": "Planning & SDLC"
+        },
+        "upskill": {
+          "category": "Planning & SDLC"
+        },
+        "better-accessibility": {
+          "category": "Design & UI"
+        },
+        "better-colors": {
+          "category": "Design & UI"
+        },
+        "better-interface": {
+          "category": "Design & UI"
+        },
+        "better-layout": {
+          "category": "Design & UI"
+        },
+        "better-typography": {
+          "category": "Design & UI"
+        },
+        "better-ui": {
+          "category": "Design & UI"
+        },
+        "break": {
+          "category": "Design & UI"
+        },
+        "build-design": {
+          "category": "Design & UI"
+        },
+        "explain-interface": {
+          "category": "Design & UI"
+        },
+        "interface-review": {
+          "category": "Design & UI"
+        },
+        "state-machine": {
+          "category": "Design & UI"
+        },
+        "variant": {
+          "category": "Design & UI"
+        },
+        "viewport-audit": {
+          "category": "Design & UI"
+        }
+      },
+      "autoClassify": true
     },
     {
       "id": "aws",
@@ -613,7 +1026,7 @@
       "license": "Apache-2.0",
       "official": true,
       "tag": "Cloud",
-      "category": "Cloud & Data",
+      "category": "Cloud & Infra",
       "labels": [
         "aws",
         "bedrock",
@@ -634,7 +1047,6 @@
         },
         "aws-iam": {
           "tag": "Security",
-          "category": "Verification & Review",
           "labels": [
             "aws",
             "iam"
@@ -643,7 +1055,6 @@
         },
         "aws-secrets-manager": {
           "tag": "Security",
-          "category": "Verification & Review",
           "labels": [
             "aws",
             "secrets"
@@ -652,7 +1063,6 @@
         },
         "aws-security": {
           "tag": "Security",
-          "category": "Verification & Review",
           "labels": [
             "aws",
             "security"
@@ -661,7 +1071,6 @@
         },
         "aws-investigation": {
           "tag": "Debugging",
-          "category": "Verification & Review",
           "labels": [
             "aws",
             "logs",
@@ -743,7 +1152,6 @@
         },
         "aws-sdk-js-v3-usage": {
           "tag": "SDK",
-          "category": "Engineering & Architecture",
           "labels": [
             "aws",
             "typescript",
@@ -753,7 +1161,6 @@
         },
         "aws-sdk-python-usage": {
           "tag": "SDK",
-          "category": "Engineering & Architecture",
           "labels": [
             "aws",
             "python",
@@ -775,7 +1182,7 @@
       "license": "Apache-2.0",
       "official": true,
       "tag": "Cloud",
-      "category": "Cloud & Data",
+      "category": "Cloud & Infra",
       "labels": [
         "cloudflare",
         "workers",
@@ -819,7 +1226,6 @@
         },
         "workers-development": {
           "tag": "Debugging",
-          "category": "Verification & Review",
           "labels": [
             "cloudflare",
             "workers",
@@ -829,7 +1235,6 @@
         },
         "workers-profiling": {
           "tag": "Perf",
-          "category": "Engineering & Architecture",
           "labels": [
             "cloudflare",
             "workers",
@@ -839,7 +1244,6 @@
         },
         "nextjs-on-cloudflare": {
           "tag": "Web",
-          "category": "Engineering & Architecture",
           "labels": [
             "cloudflare",
             "nextjs"
@@ -848,7 +1252,6 @@
         },
         "frameworks-on-cloudflare": {
           "tag": "Web",
-          "category": "Engineering & Architecture",
           "labels": [
             "cloudflare",
             "frameworks"
@@ -873,7 +1276,6 @@
         },
         "turnstile-spin": {
           "tag": "Security",
-          "category": "Verification & Review",
           "labels": [
             "cloudflare",
             "turnstile"
@@ -893,7 +1295,7 @@
       "license": "MIT",
       "official": true,
       "tag": "Cloud",
-      "category": "Cloud & Data",
+      "category": "Cloud & Infra",
       "labels": [
         "daily-driver",
         "postgres"
@@ -933,7 +1335,7 @@
       "license": "MIT",
       "official": true,
       "tag": "Cloud",
-      "category": "Cloud & Data",
+      "category": "Cloud & Infra",
       "labels": [
         "infra",
         "deploy"
@@ -963,7 +1365,7 @@
       "license": "MIT",
       "official": true,
       "tag": "Tools",
-      "category": "Knowledge & Discovery",
+      "category": "Writing & Notes",
       "labels": [
         "vaults",
         "cli"
@@ -978,7 +1380,8 @@
             "obsidian",
             "notes"
           ],
-          "description": "Write and edit Obsidian Flavored Markdown with wikilinks, callouts, and frontmatter."
+          "description": "Write and edit Obsidian Flavored Markdown with wikilinks, callouts, and frontmatter.",
+          "category": "Writing & Notes"
         },
         "obsidian-bases": {
           "tag": "Data",
@@ -986,7 +1389,8 @@
             "obsidian",
             "databases"
           ],
-          "description": "Build structured .base database views, filters, and formulas inside Obsidian."
+          "description": "Build structured .base database views, filters, and formulas inside Obsidian.",
+          "category": "Writing & Notes"
         },
         "obsidian-cli": {
           "tag": "CLI",
@@ -994,7 +1398,8 @@
             "obsidian",
             "cli"
           ],
-          "description": "Search, update, and automate my Obsidian vault directly from the command line."
+          "description": "Search, update, and automate my Obsidian vault directly from the command line.",
+          "category": "Writing & Notes"
         },
         "obsidian-headless": {
           "tag": "Sync",
@@ -1002,7 +1407,8 @@
             "obsidian",
             "sync"
           ],
-          "description": "Run Obsidian Sync and Publish headlessly in CLI or CI workflows."
+          "description": "Run Obsidian Sync and Publish headlessly in CLI or CI workflows.",
+          "category": "Writing & Notes"
         },
         "json-canvas": {
           "tag": "Canvas",
@@ -1010,7 +1416,8 @@
             "obsidian",
             "canvas"
           ],
-          "description": "Create and edit spatial .canvas boards for architecture and visual thinking."
+          "description": "Create and edit spatial .canvas boards for architecture and visual thinking.",
+          "category": "Diagrams & Research"
         },
         "defuddle": {
           "tag": "Research",
@@ -1018,17 +1425,20 @@
             "extraction",
             "research"
           ],
-          "description": "Extract clean markdown and YouTube transcripts from URLs without scraper bloat."
+          "description": "Extract clean markdown and YouTube transcripts from URLs without scraper bloat.",
+          "category": "Writing & Notes"
         },
         "knap": {
           "tag": "Templates",
           "labels": [
             "templates"
           ],
-          "description": "Render structured JSON/CSV or Defuddle output into clean templated markdown notes."
+          "description": "Render structured JSON/CSV or Defuddle output into clean templated markdown notes.",
+          "category": "Writing & Notes"
         }
       },
-      "whenToUse": "Automating vault workflows, visual canvases, or clean web/YouTube extraction."
+      "whenToUse": "Automating vault workflows, visual canvases, or clean web/YouTube extraction.",
+      "autoClassify": true
     },
     {
       "id": "janestreet",
@@ -1040,7 +1450,7 @@
       "license": "MIT",
       "official": true,
       "tag": "Tools",
-      "category": "Knowledge & Discovery",
+      "category": "Diagrams & Research",
       "labels": [
         "learning"
       ],
@@ -1070,7 +1480,7 @@
       "license": "MIT",
       "official": true,
       "tag": "Tools",
-      "category": "Knowledge & Discovery",
+      "category": "Diagrams & Research",
       "labels": [
         "scraping",
         "enrichment",
@@ -1102,7 +1512,7 @@
       "license": "Remotion License",
       "official": true,
       "tag": "Video",
-      "category": "Design & Motion",
+      "category": "Video & Motion",
       "labels": [
         "video",
         "react",
@@ -1199,7 +1609,6 @@
         },
         "remotion-saas": {
           "tag": "Engineering",
-          "category": "Engineering & Architecture",
           "labels": [
             "saas",
             "rendering"
@@ -1208,7 +1617,6 @@
         },
         "remotion-upgrade": {
           "tag": "Maintenance",
-          "category": "Engineering & Architecture",
           "labels": [
             "upgrades"
           ],
@@ -1216,7 +1624,6 @@
         },
         "remotion-license": {
           "tag": "Docs",
-          "category": "Knowledge & Discovery",
           "labels": [
             "licensing"
           ],
@@ -1235,7 +1642,7 @@
       "license": "Apache-2.0",
       "official": true,
       "tag": "Video",
-      "category": "Design & Motion",
+      "category": "Video & Motion",
       "labels": [
         "video",
         "html",
@@ -1329,7 +1736,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Design",
-      "category": "Design & Motion",
+      "category": "Design & UI",
       "labels": [
         "isometric",
         "svg"
@@ -1389,7 +1796,7 @@
       "subdir": "skills",
       "license": "Apache-2.0",
       "tag": "Video",
-      "category": "Design & Motion",
+      "category": "Video & Motion",
       "labels": [
         "video",
         "reverse-engineering",
@@ -1421,7 +1828,7 @@
       "installTarget": "https://github.com/humanlayer/skills/tree/main/plugins/show-me",
       "license": "MIT",
       "tag": "Design",
-      "category": "Knowledge & Discovery",
+      "category": "Diagrams & Research",
       "labels": [
         "diagrams",
         "cli",
@@ -1453,7 +1860,7 @@
       "installTarget": "nicobailon/visual-explainer",
       "license": "MIT",
       "tag": "Design",
-      "category": "Design & Motion",
+      "category": "Diagrams & Research",
       "labels": [
         "diagrams",
         "html",
@@ -1484,7 +1891,7 @@
       "installTarget": "tonyethera/skills",
       "license": "MIT",
       "tag": "Design",
-      "category": "Design & Motion",
+      "category": "Diagrams & Research",
       "labels": [
         "diagrams",
         "ascii",
@@ -1520,7 +1927,7 @@
       "installTarget": "benjitaylor/skills",
       "license": "Unlicensed",
       "tag": "Design",
-      "category": "Design & Motion",
+      "category": "Video & Motion",
       "labels": [
         "faux-ui",
         "demos",
@@ -1541,7 +1948,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Design",
-      "category": "Design & Motion",
+      "category": "Design & UI",
       "labels": [
         "logo",
         "svg",
@@ -1562,7 +1969,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Design",
-      "category": "Design & Motion",
+      "category": "Design & UI",
       "labels": [
         "icons",
         "svg",
@@ -1583,7 +1990,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "3D",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "glsl",
         "webgl",
@@ -1604,7 +2011,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "3D",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "3d",
         "explainers",
@@ -1625,7 +2032,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Video",
-      "category": "Design & Motion",
+      "category": "Video & Motion",
       "labels": [
         "video",
         "reverse-engineering",
@@ -1646,7 +2053,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "3D",
-      "category": "Engineering & Architecture",
+      "category": "3D, Shaders & Games",
       "labels": [
         "cad",
         "3d",
@@ -1667,7 +2074,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "3D",
-      "category": "Design & Motion",
+      "category": "Design & UI",
       "labels": [
         "papercraft",
         "3d",
@@ -1688,7 +2095,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Games",
-      "category": "Design & Motion",
+      "category": "Design & UI",
       "labels": [
         "pixel-art",
         "webgl2",
@@ -1709,7 +2116,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Games",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "pixel-art",
         "sprites",
@@ -1729,7 +2136,7 @@
       "branch": "main",
       "license": "MIT",
       "tag": "3D",
-      "category": "Design & Motion",
+      "category": "Video & Motion",
       "labels": [
         "ascii",
         "threejs",
@@ -1750,7 +2157,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "3D",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "threejs",
         "cinematic",
@@ -1770,7 +2177,7 @@
       "branch": "main",
       "license": "Apache-2.0",
       "tag": "Video",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "gaussian-splatting",
         "video",
@@ -1790,7 +2197,7 @@
       "branch": "main",
       "license": "MIT",
       "tag": "3D",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "3d",
         "sketch",
@@ -1811,7 +2218,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "3D",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "blender",
         "3d",
@@ -1831,7 +2238,7 @@
       "branch": "main",
       "license": "MIT",
       "tag": "3D",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "3d",
         "hardware",
@@ -1854,7 +2261,7 @@
       "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
       "license": "MIT",
       "tag": "Games",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "games",
         "interactive",
@@ -1875,7 +2282,7 @@
       "subdir": "skills",
       "license": "MIT",
       "tag": "Games",
-      "category": "Design & Motion",
+      "category": "3D, Shaders & Games",
       "labels": [
         "games",
         "threejs",

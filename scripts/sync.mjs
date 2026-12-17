@@ -141,6 +141,39 @@ function summarizeUpstream(text, maxLen = 200) {
   return `${clean.slice(0, maxLen).replace(/\s+\S*$/, "")}…`;
 }
 
+function inferSkillCategory(sk, fallbackCategory, validCategories) {
+  const name = String(sk.name || "").toLowerCase();
+  const text = `${name} ${String(sk.upstreamDescription || "").toLowerCase()}`;
+
+  const pick = (cat) => (validCategories.has(cat) ? cat : fallbackCategory);
+
+  if (/\b(video|film|reel|remotion|hyperframes|motion|animat|choreograph|gesture|storyboard|footage|slideshow)\b/.test(text)) {
+    return pick("Video & Motion");
+  }
+  if (/\b(shader|glsl|three\.?js|3d|splat|sculpt|cad|game|sprite|unity|godot)\b/.test(text)) {
+    return pick("3D, Shaders & Games");
+  }
+  if (/\b(writing|write-?copy|prose|unslop|markdown|obsidian|diátaxis|diataxis|docs|documentation|blog|article|copywriting|perfect-docs)\b/.test(text)) {
+    return pick("Writing & Notes");
+  }
+  if (/\b(mermaid|diagram|statechart|canvas|visual-explainer|show-me|research|tutor|socratic|explain)\b/.test(text)) {
+    return pick("Diagrams & Research");
+  }
+  if (/\b(tdd|test|testing|debug|diagnos|review|audit|verif|security|hardening|benchmark|interrogate|arena|bug|root-cause)\b/.test(text)) {
+    return pick("Testing, Debug & Review");
+  }
+  if (/\b(ui|ux|design|typography|color|layout|accessibility|wcag|viewport|component|icon|logo|interface|taste|apple-design|mobile-native)\b/.test(text)) {
+    return pick("Design & UI");
+  }
+  if (/\b(architect|domain-model|codebase|refactor|migration|deprecat|api-and-interface|typescript|swift|ci-cd|observability|performance|deep-module|blast-radius|boundary)\b/.test(text)) {
+    return pick("Engineering & Architecture");
+  }
+  if (/\b(aws|cloudflare|supabase|railway|postgres|wrangler|serverless|cloud|infra|deploy)\b/.test(text)) {
+    return pick("Cloud & Infra");
+  }
+  return fallbackCategory;
+}
+
 function main() {
   const manifest = readJson(MANIFEST_PATH);
   if (!manifest) {
@@ -274,7 +307,9 @@ function main() {
 
       for (const sk of selected) {
         const ov = (source.skills && source.skills[sk.name]) || {};
-        const skillCat = ov.category || source.category;
+        const skillCat =
+          ov.category ||
+          (source.autoClassify ? inferSkillCategory(sk, source.category, validCategories) : source.category);
         if (!validCategories.has(skillCat)) {
           warnings.push(`Skill "${source.id}/${sk.name}" has unknown category "${skillCat}"`);
         }
@@ -466,15 +501,19 @@ function generateReadme(data) {
   lines.push("## Quick Install");
   lines.push("");
   lines.push("```bash");
-  lines.push("# Interactive picker — Tab to expand authors, Space to toggle a pack or individual skills");
+  lines.push("# Interactive picker — Tab to expand, Space to toggle, Shift+Tab / Ctrl+G to switch Author <-> Category view");
   lines.push("# Detects your installed agents once and runs each author's upstream install command directly");
   lines.push(`npx -y github:${data.repo}`);
+  lines.push("");
+  lines.push("# Start directly in Category view (Design & UI, Video & Motion, Writing & Notes, etc.)");
+  lines.push(`npx -y github:${data.repo} --by-category`);
   lines.push("");
   lines.push("# Preview commands without installing");
   lines.push(`npx -y github:${data.repo} --dry-run`);
   lines.push("");
-  lines.push("# List all indexed sources and skills");
+  lines.push("# List all indexed sources or categories and skills");
   lines.push(`npx -y github:${data.repo} --list`);
+  lines.push(`npx -y github:${data.repo} --list --by-category`);
   lines.push("```");
   lines.push("");
   lines.push(

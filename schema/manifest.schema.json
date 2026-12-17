@@ -42,6 +42,10 @@
             "description": "Primary short display tag for the source row (e.g., SDLC, Design, Motion, Data, Infra)."
           },
           "category": { "type": "string" },
+          "autoClassify": {
+            "type": "boolean",
+            "description": "When true, infer per-skill category via keyword rules for newly synced upstream skills that lack an explicit override."
+          },
           "labels": {
             "type": "array",
             "items": { "type": "string" }
