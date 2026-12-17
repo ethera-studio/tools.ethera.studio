@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schema/workflow.schema.json",
+  "id": "create-a-design-system",
+  "title": "How I Create a Design System",
+  "excerpt": "Extract visual taste, lock tokens into DESIGN.md, pick primitives, inspect every component on a canvas, and polish interaction feel.",
+  "category": "Design & UI",
+  "status": "draft",
+  "orchestrator": true,
+  "skills": [
+    {
+      "id": "ibelick/extract-taste",
+      "step": 1,
+      "role": "Pull palette, type scale, spacing, and signature details from visual references onto a live canvas."
+    },
+    {
+      "id": "ibelick/refine-taste",
+      "step": 2,
+      "role": "Iterate the canvas across v2/v3 until generic defaults are stripped out."
+    },
+    {
+      "id": "ibelick/create-design-md",
+      "step": 3,
+      "role": "Lock tokens, surfaces, typography, and guardrails into a persistent DESIGN.md."
+    },
+    {
+      "id": "emilkowalski/pick-ui-library",
+      "step": 4,
+      "role": "Pick the right unstyled primitive base (Base UI, Radix, or React Aria) before writing components."
+    },
+    {
+      "id": "ibelick/component-canvas",
+      "step": 5,
+      "role": "Build and inspect every core component and variant side by side on a pan-and-zoom canvas."
+    },
+    {
+      "id": "emilkowalski/emil-design-eng",
+      "step": 6,
+      "role": "Final craft pass on states, hit targets, focus rings, and tactile motion."
+    }
+  ],
+  "mcps": [
+    {
+      "id": "context7",
+      "name": "Context7",
+      "required": false,
+      "transport": "http",
+      "url": "https://mcp.context7.com/mcp",
+      "auth": "none",
+      "when": "Pull current docs for Base UI, Radix, and Tailwind v4 so generated components never use stale APIs.",
+      "docsUrl": "https://github.com/upstash/context7"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "required": false,
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "auth": "none",
+      "when": "Open the component canvas in a real browser to verify layout, focus order, and mobile breakpoints.",
+      "docsUrl": "https://github.com/microsoft/playwright-mcp"
+    }
+  ]
+}

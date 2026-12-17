@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schema/workflow.schema.json",
+  "id": "refine-ui-fast",
+  "title": "Fast In-App UI Cleanup (Jakub Trio)",
+  "excerpt": "Tight 3-step pass for busy screens directly in code: ranked audit across layout and copy, layout restructuring, and crisp surface polish.",
+  "category": "Design & UI",
+  "status": "draft",
+  "orchestrator": true,
+  "skills": [
+    {
+      "id": "jakubkrehel/better-interface",
+      "step": 1,
+      "role": "Audit the screen across layout, copy, typography, color, and polish into one ranked cut list."
+    },
+    {
+      "id": "jakubkrehel/better-layout",
+      "step": 2,
+      "role": "Restructure grouping, alignment, reading order, and responsive hierarchy directly in code."
+    },
+    {
+      "id": "jakubkrehel/better-ui",
+      "step": 3,
+      "role": "Clean up surfaces, borders, radii, shadows, optical alignment, and icon states directly in code."
+    }
+  ],
+  "mcps": [
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "required": false,
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "auth": "none",
+      "when": "Inspect before/after screenshots across desktop and mobile without leaving the terminal.",
+      "docsUrl": "https://github.com/microsoft/playwright-mcp"
+    }
+  ]
+}

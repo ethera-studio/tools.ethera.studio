@@ -22,6 +22,7 @@ const ROOT = path.resolve(__dirname, "..");
 const MANIFEST_PATH = path.join(ROOT, "manifest.json");
 const SKILLS_JSON_PATH = path.join(ROOT, "skills.json");
 const README_PATH = path.join(ROOT, "README.md");
+const WORKFLOWS_DIR = path.join(ROOT, "workflows");
 
 const args = process.argv.slice(2);
 const DOCS_ONLY = args.includes("--docs-only");
@@ -172,6 +173,227 @@ function inferSkillCategory(sk, fallbackCategory, validCategories) {
     return pick("Cloud & Infra");
   }
   return fallbackCategory;
+}
+
+function stripFrontmatter(markdown) {
+  return String(markdown || "").replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, "").trim();
+}
+
+function buildOrchestratorSkillMd(wf, workflowMdRaw) {
+  const body = stripFrontmatter(workflowMdRaw);
+  const skillList = wf.skills.map((s) => s.name).join(", ");
+  const descRaw = `${wf.title} — ${wf.excerpt || "Multi-step agent workflow."} Orchestrates: ${skillList}.`
+    .replace(/\s+/g, " ")
+    .replace(/"/g, '\\"')
+    .trim();
+
+  const lines = [
+    "---",
+    `name: ${wf.id}`,
+    `description: "${descRaw}"`,
+    "---",
+    "",
+    `<!-- Generated from workflows/${wf.id}/WORKFLOW.md by scripts/sync.mjs — edit WORKFLOW.md instead. -->`,
+    "",
+    "## Workflow Skills (Execution Order)",
+    "",
+  ];
+
+  wf.skills.forEach((s, idx) => {
+    const stepNum = s.step || idx + 1;
+    const role = s.role ? ` — ${s.role}` : "";
+    lines.push(`${stepNum}. \`${s.name}\` (${s.sourceName})${role}`);
+  });
+
+  if (wf.mcps.length) {
+    lines.push("");
+    lines.push("## Workflow MCPs");
+    lines.push("");
+    for (const mcp of wf.mcps) {
+      const req = mcp.required ? "required" : "optional";
+      const when = mcp.when ? ` — ${mcp.when}` : "";
+      lines.push(`- **${mcp.name}** (\`${mcp.id}\`, ${req})${when}`);
+    }
+  }
+
+  lines.push("");
+  lines.push("## Execution Instructions");
+  lines.push("");
+  lines.push("Follow the steps below in order, activating each referenced skill as you reach its step.");
+  lines.push("");
+  lines.push(body);
+  lines.push("");
+
+  return lines.join("\n");
+}
+
+function loadAndValidateWorkflows(manifest, outputSkills, validCategories, warnings) {
+  const workflows = [];
+  if (!fs.existsSync(WORKFLOWS_DIR)) return workflows;
+
+  const skillById = new Map(outputSkills.map((sk) => [sk.id, sk]));
+  const existingSkillNames = new Set(outputSkills.map((sk) => sk.name));
+  const entries = fs
+    .readdirSync(WORKFLOWS_DIR, { withFileTypes: true })
+    .filter((e) => e.isDirectory() && !e.name.startsWith(".") && !e.name.startsWith("_"))
+    .sort((a, b) => a.name.localeCompare(b.name));
+
+  for (const entry of entries) {
+    const dirSlug = entry.name;
+    const wfDir = path.join(WORKFLOWS_DIR, dirSlug);
+    const jsonPath = path.join(wfDir, "workflow.json");
+    const mdPath = path.join(wfDir, "WORKFLOW.md");
+
+    if (!fs.existsSync(jsonPath)) {
+      warnings.push(`Workflow directory "workflows/${dirSlug}" is missing workflow.json.`);
+      continue;
+    }
+    if (!fs.existsSync(mdPath)) {
+      warnings.push(`Workflow "${dirSlug}" is missing workflows/${dirSlug}/WORKFLOW.md.`);
+      continue;
+    }
+
+    let rawWf;
+    try {
+      rawWf = JSON.parse(fs.readFileSync(jsonPath, "utf8"));
+    } catch (err) {
+      warnings.push(`Workflow "${dirSlug}" has invalid JSON in workflow.json: ${err.message}`);
+      continue;
+    }
+
+    const wfId = String(rawWf.id || dirSlug).trim();
+    if (wfId !== dirSlug) {
+      warnings.push(`Workflow "${dirSlug}" has id "${wfId}" that does not match its directory name.`);
+    }
+    if (!rawWf.title) {
+      warnings.push(`Workflow "${wfId}" is missing required field "title".`);
+    }
+    if (!validCategories.has(rawWf.category)) {
+      warnings.push(`Workflow "${wfId}" has unknown category "${rawWf.category}".`);
+    }
+
+    const rawSkills = Array.isArray(rawWf.skills) ? rawWf.skills : [];
+    if (!rawSkills.length) {
+      warnings.push(`Workflow "${wfId}" must declare at least one skill.`);
+    }
+
+    const normalizedSkills = [];
+    const seenSkillIds = new Set();
+    rawSkills.forEach((item, idx) => {
+      const refId = typeof item === "string" ? item : item?.id;
+      if (!refId) {
+        warnings.push(`Workflow "${wfId}" has an invalid skill entry at index ${idx}.`);
+        return;
+      }
+      const resolved = skillById.get(refId);
+      if (!resolved) {
+        warnings.push(`Workflow "${wfId}" references unknown skill "${refId}" (not found in skills.json).`);
+        return;
+      }
+      if (seenSkillIds.has(refId)) return;
+      seenSkillIds.add(refId);
+
+      normalizedSkills.push({
+        id: resolved.id,
+        name: resolved.name,
+        sourceId: resolved.sourceId,
+        sourceName: resolved.sourceName,
+        step: typeof item === "object" && item.step ? Number(item.step) : idx + 1,
+        role: (typeof item === "object" && item.role) || resolved.description || "",
+        installTarget: resolved.installTarget,
+        installCommand: resolved.installCommand,
+        upstreamSkillUrl: resolved.upstreamSkillUrl,
+      });
+    });
+
+    const normalizedMcps = [];
+    for (const mcp of Array.isArray(rawWf.mcps) ? rawWf.mcps : []) {
+      if (!mcp?.id || !mcp?.name || !mcp?.transport) {
+        warnings.push(`Workflow "${wfId}" has an MCP missing id, name, or transport.`);
+        continue;
+      }
+      if (mcp.transport === "stdio" && !mcp.command) {
+        warnings.push(`Workflow "${wfId}" stdio MCP "${mcp.id}" is missing "command".`);
+        continue;
+      }
+      if (mcp.transport === "http" && !mcp.url) {
+        warnings.push(`Workflow "${wfId}" http MCP "${mcp.id}" is missing "url".`);
+        continue;
+      }
+      normalizedMcps.push({
+        id: mcp.id,
+        name: mcp.name,
+        required: mcp.required !== false,
+        transport: mcp.transport,
+        ...(mcp.command ? { command: mcp.command } : {}),
+        ...(Array.isArray(mcp.args) ? { args: mcp.args } : {}),
+        ...(mcp.url ? { url: mcp.url } : {}),
+        auth: mcp.auth || (Array.isArray(mcp.envVars) && mcp.envVars.length ? "env" : "none"),
+        ...(Array.isArray(mcp.envVars) && mcp.envVars.length ? { envVars: mcp.envVars } : {}),
+        when: mcp.when || "",
+        ...(mcp.docsUrl ? { docsUrl: mcp.docsUrl } : {}),
+      });
+    }
+
+    const orchestrator = rawWf.orchestrator !== false;
+    if (orchestrator && existingSkillNames.has(wfId)) {
+      warnings.push(
+        `Workflow "${wfId}" orchestrator skill name collides with existing skill "${wfId}". Rename the workflow or set "orchestrator": false.`
+      );
+    }
+
+    const workflowMdRaw = fs.readFileSync(mdPath, "utf8");
+    const mdFm = parseFrontmatter(workflowMdRaw);
+    const status = rawWf.status || "draft";
+
+    const wfRecord = {
+      id: wfId,
+      title: rawWf.title || mdFm.name || wfId,
+      excerpt: rawWf.excerpt || "",
+      category: rawWf.category || "",
+      status,
+      orchestrator,
+      orchestratorSkill: orchestrator ? wfId : null,
+      orchestratorInstallTarget: orchestrator ? manifest.repo : null,
+      orchestratorInstallCommand: orchestrator ? `npx skills add ${manifest.repo} --skill ${wfId}` : null,
+      installCommand: `npx -y github:${manifest.repo} --workflow ${wfId}`,
+      workflowRelPath: `workflows/${wfId}/WORKFLOW.md`,
+      workflowMdUrl: `https://github.com/${manifest.repo}/blob/main/workflows/${wfId}/WORKFLOW.md`,
+      articleUrl: `https://tony.ethera.studio/writing/${wfId}`,
+      skillCount: normalizedSkills.length,
+      mcpCount: normalizedMcps.length,
+      skillIds: normalizedSkills.map((s) => s.id),
+      skills: normalizedSkills,
+      mcps: normalizedMcps,
+    };
+
+    if (orchestrator && normalizedSkills.length) {
+      const targetSkillDir = path.join(ROOT, "skills", wfId);
+      const targetSkillMd = path.join(targetSkillDir, "SKILL.md");
+      const expectedMd = buildOrchestratorSkillMd(wfRecord, workflowMdRaw);
+
+      if (CHECK_ONLY) {
+        if (!fs.existsSync(targetSkillMd)) {
+          warnings.push(`Missing compiled orchestrator skill at skills/${wfId}/SKILL.md (run \`npm run build\`).`);
+        } else {
+          const currentMd = fs.readFileSync(targetSkillMd, "utf8");
+          if (currentMd !== expectedMd) {
+            warnings.push(`Compiled orchestrator skill skills/${wfId}/SKILL.md is out of date (run \`npm run build\`).`);
+          }
+        }
+      } else {
+        fs.mkdirSync(targetSkillDir, { recursive: true });
+        const currentMd = fs.existsSync(targetSkillMd) ? fs.readFileSync(targetSkillMd, "utf8") : "";
+        if (currentMd !== expectedMd) {
+          fs.writeFileSync(targetSkillMd, expectedMd, "utf8");
+        }
+      }
+    }
+
+    workflows.push(wfRecord);
+  }
+
+  return workflows;
 }
 
 function main() {
@@ -396,6 +618,8 @@ function main() {
     description: lib.description || "",
   }));
 
+  const normalizedWorkflows = loadAndValidateWorkflows(manifest, outputSkills, validCategories, warnings);
+
   if (CHECK_ONLY) {
     if (warnings.length) {
       console.error("Validation failed with issues:");
@@ -407,7 +631,7 @@ function main() {
       process.exit(1);
     }
     console.log(
-      `Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries.`
+      `Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedWorkflows.length} workflows, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries.`
     );
     return;
   }
@@ -431,6 +655,7 @@ function main() {
     stats: {
       totalSources: outputSources.length,
       totalSkills: outputSkills.length,
+      totalWorkflows: normalizedWorkflows.length,
       totalDirectories: normalizedDirectories.length,
       totalUiLibraries: normalizedUiLibraries.length,
       byCategory,
@@ -439,6 +664,7 @@ function main() {
     categories: manifest.categories,
     sources: outputSources,
     skills: outputSkills,
+    workflows: normalizedWorkflows,
     directories: normalizedDirectories,
     uiLibraries: normalizedUiLibraries,
   };
@@ -467,7 +693,7 @@ function main() {
 
   if (!indexChanged && !readmeChanged) {
     console.log(
-      `\nNo changes detected — skills.json and README.md are already up to date (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
+      `\nNo changes detected — skills.json and README.md are already up to date (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedWorkflows.length} workflows, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
     );
   } else {
     if (indexChanged) {
@@ -477,7 +703,7 @@ function main() {
       fs.writeFileSync(README_PATH, nextReadme, "utf8");
     }
     console.log(
-      `\nUpdated ${[indexChanged && "skills.json", readmeChanged && "README.md"].filter(Boolean).join(" and ")} (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
+      `\nUpdated ${[indexChanged && "skills.json", readmeChanged && "README.md"].filter(Boolean).join(" and ")} (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedWorkflows.length} workflows, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
     );
   }
   if (warnings.length) {
@@ -495,20 +721,41 @@ function generateReadme(data) {
   );
   lines.push("");
   lines.push(
-    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} skills** · **${data.stats.totalDirectories} directories** · **${data.stats.totalUiLibraries} UI libraries** · Machine-readable index: [\`skills.json\`](./skills.json)`
+    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} skills** · **${data.stats.totalWorkflows || 0} workflow${(data.stats.totalWorkflows || 0) === 1 ? "" : "s"}** · **${data.stats.totalDirectories} directories** · **${data.stats.totalUiLibraries} UI libraries** · Machine-readable index: [\`skills.json\`](./skills.json)`
   );
   lines.push("");
   lines.push("## Quick Install");
   lines.push("");
   lines.push("```bash");
-  lines.push("# One command — guides you through Install/Remove -> Project/Global -> By Author/By Category -> Skills -> Agents");
+  lines.push("# One command — guides you through Install/Remove -> Project/Global -> By Author / By Category / By Workflow -> Agents");
   lines.push(`npx -y github:${data.repo}`);
+  lines.push("");
+  lines.push("# Or jump straight to a workflow (installs its upstream skills + /workflow playbook + MCP setup)");
+  lines.push(`npx -y github:${data.repo} --workflow create-a-design-system`);
   lines.push("```");
   lines.push("");
   lines.push(
-    `> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running \`npx -y github:${data.repo}\` lets you pick authors or individual skills, then executes each author's own \`npx skills add <upstream>\` command so lockfiles, plugins, and updates stay native.`
+    `> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running \`npx -y github:${data.repo}\` lets you pick authors, categories, or end-to-end workflows, then executes each author's own \`npx skills add <upstream>\` command so lockfiles, plugins, and updates stay native.`
   );
   lines.push("");
+
+  // Section 0: Workflows
+  if (data.workflows && data.workflows.length) {
+    lines.push("## Workflows");
+    lines.push("");
+    lines.push("| Workflow | Category | Stack | Install |");
+    lines.push("| --- | --- | --- | --- |");
+    for (const wf of data.workflows) {
+      const titleCell = `[**${escapeMd(wf.title)}**](./${wf.workflowRelPath})`;
+      const catCell = escapeMd(wf.category);
+      const mcpPart = wf.mcpCount ? ` + ${wf.mcpCount} MCP${wf.mcpCount === 1 ? "" : "s"}` : "";
+      const orchPart = wf.orchestrator ? ` + \`/${wf.id}\`` : "";
+      const stackCell = `${wf.skillCount} skills${orchPart}${mcpPart}`;
+      const cmdCell = `\`${wf.installCommand}\``;
+      lines.push(`| ${titleCell} | ${catCell} | ${stackCell} | ${cmdCell} |`);
+    }
+    lines.push("");
+  }
 
   // Section 1: Sources
   lines.push("## Sources");
