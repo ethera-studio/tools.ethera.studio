@@ -151,7 +151,7 @@
         "sdlc",
         "production"
       ],
-      "description": "Full 6-stage SDLC (Define -> Ship) with reviewer personas and checklists.",
+      "description": "Full 6-stage SDLC (Define → Ship) with reviewer personas and checklists.",
       "sync": "index",
       "include": "*",
       "skills": {

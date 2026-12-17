@@ -25,7 +25,7 @@ npx github:tonyethera/skills --list
 | Title | Category | Description | When to use |
 | --- | --- | --- | --- |
 | [**Matt Pocock**](https://github.com/mattpocock/skills) | SDLC & Planning | Composable planning, domain modeling, TDD, and PR review skills. | Requirements are fuzzy or architecture needs alignment before coding. |
-| [**Addy Osmani**](https://github.com/addyosmani/agent-skills) | SDLC & Planning | Full 6-stage SDLC (Define -> Ship) with reviewer personas and checklists. | Production builds needing strict specs, security hardening, and web perf. |
+| [**Addy Osmani**](https://github.com/addyosmani/agent-skills) | SDLC & Planning | Full 6-stage SDLC (Define → Ship) with reviewer personas and checklists. | Production builds needing strict specs, security hardening, and web perf. |
 | [**Lauren Tan Pstack**](https://github.com/cursor/plugins/tree/main/pstack) | Verification & Review | Evidence-first engineering, verification, and adversarial multi-model review. | Bugs are gnarly, migrations are risky, or agents need hard runtime proof. |
 | [**Emil Kowalski**](https://github.com/emilkowalski/skills) | Design & Motion | Design engineering craft, spring physics, touch gestures, and animation restraint. | Polishing web or mobile UIs so transitions and interactions feel tactile. |
 | [**ibelick**](https://github.com/ibelick/skills) | Design & Motion | Taste extraction, UI audits, spatial canvases, product media, and a11y/SEO fixes. | Translating visual references into code or auditing UI taste and motion perf. |
@@ -42,7 +42,7 @@ npx github:tonyethera/skills --list
 | [**REA**](https://github.com/morluto/rea/tree/main/.cursor-plugin) | Engineering & Architecture | Reverse Engineer Anything — decompile and inspect shipped binaries, JS, and apps. | Claims require analyzing a compiled binary, Electron bundle, or runtime app. |
 | [**REA Video**](https://github.com/JuneYaooo/rea-video) | Design & Motion | Shot-by-shot video reverse engineering outputting structured VIDEO.md remake plans. | Dissecting a reference video's shots, overlays, audio, and exact remake steps. |
 | [**Show Me**](https://github.com/humanlayer/skills/tree/main/plugins/show-me) | Knowledge & Discovery | Fast inline chat visuals — call trees, file trees, component trees, diffs, and Mermaid. | Want a quick 5-second diagram right in CLI chat instead of walls of prose. |
-| [**Visual Explainer**](nicobailon/visual-explainer) | Design & Motion | Rich standalone HTML pages, animated explainers, slide decks, and browser layout checks. | Deep architecture reviews, PR diffs, or motion explainers opened in a browser. |
+| [**Visual Explainer**](https://github.com/nicobailon/visual-explainer) | Design & Motion | Rich standalone HTML pages, animated explainers, slide decks, and browser layout checks. | Deep architecture reviews, PR diffs, or motion explainers opened in a browser. |
 | [**Beautiful Mermaid**](https://github.com/lukilabs/beautiful-mermaid) | Design & Motion | Zero-DOM renderer turning Mermaid into crisp Unicode/ASCII terminal boxes or themed SVGs. | Need clean terminal ASCII diagrams or fast synchronous SVGs without ugly defaults. |
 
 ## Directories

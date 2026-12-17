@@ -174,7 +174,10 @@ function main() {
       const prevSource = prevSourceById.get(source.id);
       const branch = source.branch || "main";
       const installTarget = source.installTarget || source.repo;
-      const repoUrl = source.url || source.installTarget || (source.repo ? `https://github.com/${source.repo}` : null);
+      const repoUrl =
+        source.url ||
+        (source.installTarget && /^https?:\/\//.test(source.installTarget) ? source.installTarget : null) ||
+        (source.repo ? `https://github.com/${source.repo}` : null);
       const sourceInstallCommand = source.installCommand || `npx skills add ${installTarget}`;
 
       const shouldFetch = !DOCS_ONLY && !CHECK_ONLY && (!ONLY_SOURCE || ONLY_SOURCE === source.id);
