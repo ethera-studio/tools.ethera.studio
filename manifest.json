@@ -1528,6 +1528,14 @@
       "url": "https://mcp.so",
       "author": "MCP.so",
       "description": "Searchable directory of official and community Model Context Protocol (MCP) servers."
+    },
+    {
+      "id": "codrops-discover",
+      "title": "Codrops Discover",
+      "shortTitle": "tympanus.net/codrops/discover",
+      "url": "https://tympanus.net/codrops/discover/",
+      "author": "Codrops",
+      "description": "Curated directory of creative frontend experiments, WebGL demos, open-source libraries, and design engineering tools."
     }
   ],
   "uiLibraries": [

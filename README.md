@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, directories, and UI libraries I use across design engineering, architecture, and shipping software — live at [tony.ethera.studio/#stack](https://tony.ethera.studio/#stack).
 
-**20 sources** · **259 skills** · **5 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
+**20 sources** · **259 skills** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -54,6 +54,7 @@ npx -y github:tonyethera/skills --list
 | [**getdesign.md**](https://getdesign.md) _(getdesign.md)_ | Curated collection of DESIGN.md design-system breakdowns from top sites to drop into coding agents. |
 | [**Context7**](https://context7.com) _(Upstash)_ | Live, version-specific library documentation directory and MCP server for coding agents. |
 | [**MCP.so**](https://mcp.so) _(MCP.so)_ | Searchable directory of official and community Model Context Protocol (MCP) servers. |
+| [**Codrops Discover**](https://tympanus.net/codrops/discover/) _(Codrops)_ | Curated directory of creative frontend experiments, WebGL demos, open-source libraries, and design engineering tools. |
 
 ## UI Libraries
 
