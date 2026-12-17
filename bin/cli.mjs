@@ -250,11 +250,28 @@ function buildAuthorGroups(catalog) {
 
   const groups = [];
   const otherItems = [];
+  const etheraItems = [];
+  const seenEtheraNames = new Set();
 
   for (const src of catalog.sources || []) {
     const ids = src.skillIds || (src.skillNames || []).map((n) => `${src.id}/${n}`);
     const items = ids.map((id) => skillsById.get(id)).filter(Boolean);
     if (!items.length) continue;
+
+    // Collect any future custom local skills under id "ethera" into the top Ethera group
+    if (src.id === "ethera") {
+      for (const sk of items) {
+        if (seenEtheraNames.has(sk.name)) continue;
+        seenEtheraNames.add(sk.name);
+        etheraItems.push({
+          ...sk,
+          source: src,
+          displayLabel: sk.name,
+          searchText: `${sk.name} ethera tonyethera ${sk.category || ""} ${sk.description || ""}`.toLowerCase(),
+        });
+      }
+      continue;
+    }
 
     if (items.length === 1) {
       otherItems.push({
@@ -277,6 +294,42 @@ function buildAuthorGroups(catalog) {
         })),
       });
     }
+  }
+
+  // Include Tony's own workflow skills under Ethera
+  for (const wf of catalog.workflows || []) {
+    if (wf.orchestrator === false) continue;
+    if (seenEtheraNames.has(wf.id)) continue;
+    seenEtheraNames.add(wf.id);
+    etheraItems.push({
+      id: `__workflow__/${wf.id}`,
+      name: wf.id,
+      sourceId: "ethera",
+      sourceName: "Ethera",
+      category: wf.category || "",
+      isOrchestrator: true,
+      workflowId: wf.id,
+      installTarget: wf.orchestratorInstallTarget || catalog.repo,
+      installCommand: wf.orchestratorInstallCommand || `npx skills add ${catalog.repo} --skill ${wf.id}`,
+      description: wf.excerpt || wf.title || `Custom Ethera skill (/${wf.id}).`,
+      source: null,
+      displayLabel: wf.id,
+      searchText: `${wf.id} ${wf.title} ethera tonyethera ${wf.category || ""} ${wf.excerpt || ""}`.toLowerCase(),
+    });
+  }
+
+  if (etheraItems.length) {
+    groups.unshift({
+      id: "ethera",
+      label: "Ethera",
+      description: "Custom skills & workflows created by Tony Ethera (auto-checks and installs nested skills on run).",
+      source: {
+        id: "ethera",
+        name: "Ethera",
+        installCommand: `npx skills add ${catalog.repo || "tonyethera/skills"} --skill <name>`,
+      },
+      items: etheraItems,
+    });
   }
 
   if (otherItems.length) {
@@ -606,7 +659,7 @@ function printList(catalog, groups, view, headerMeta = null) {
         (view === "category" || view === "workflow") && item.sourceName && !item.isOrchestrator
           ? ` ${paint(C.dim, `(${item.source?.name || item.sourceName})`)}`
           : "";
-      const prefix = item.isOrchestrator ? `${paint(C.cyan, "★")} /` : "";
+      const prefix = view === "workflow" && item.isOrchestrator ? `${paint(C.cyan, "★")} /` : "";
       const desc = item.description ? ` — ${item.description}` : "";
       console.log(`  ${prefix}${paint(C.cyan, item.name)}${authorSuffix}${paint(C.dim, desc.slice(0, 96))}`);
     }
@@ -1073,7 +1126,7 @@ function promptScope(action = "install") {
 
 function promptView(hasWorkflows = false) {
   const choices = [
-    { value: "author", label: "By Author", hint: "Matt Pocock, Pstack, AWS, Remotion, Other…" },
+    { value: "author", label: "By Author", hint: "Ethera, Matt Pocock, Pstack, AWS, Remotion, Other…" },
     { value: "category", label: "By Category", hint: "Design & UI, Video & Motion, Writing & Notes…" },
   ];
   if (hasWorkflows) {
@@ -1247,11 +1300,11 @@ function buildAuthorPlans(catalog, selectedSet, opts) {
 
     plans.push({
       source: {
-        id: "__workflow__",
+        id: "ethera",
         name:
           pickedWorkflowPlaybooks.length === 1
-            ? `Workflow Playbook (/${pickedWorkflowPlaybooks[0].id})`
-            : "Workflow Playbooks",
+            ? `Ethera (/${pickedWorkflowPlaybooks[0].id})`
+            : "Ethera",
       },
       pickedCount: pickedWorkflowPlaybooks.length,
       allInSource: false,
@@ -1789,10 +1842,11 @@ async function main() {
   const categoryGroups = buildCategoryGroups(catalog);
   const scopeScan = scanInstalledSkills(opts.scope);
   const installedIds = resolveInstalledMatches(catalog, scopeScan).matchedIds;
+  const totalSelectable = new Set(authorGroups.flatMap((g) => g.items.map((it) => it.id))).size;
 
   const pickRes = await runPicker(
     { author: authorGroups, category: categoryGroups, workflow: workflowGroups },
-    catalog.stats.totalSkills,
+    totalSelectable,
     {
       initialView: opts.view,
       mode: "install",
