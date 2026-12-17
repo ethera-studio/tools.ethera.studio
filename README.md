@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, directories, and UI libraries I use across design engineering, architecture, and shipping software — live at [tony.ethera.studio/#stack](https://tony.ethera.studio/#stack).
 
-**39 sources** · **336 skills** · **4 workflows** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
+**39 sources** · **336 skills** · **4 workflows** · **4 MCPs** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -68,6 +68,15 @@ npx -y github:tonyethera/skills --workflow create-a-design-system
 | [**See-Through**](https://github.com/Mariaareadne1/see-through) | 3D, Shaders & Games | Build explodable 3D interactive gadgets in clear late-90s plastic or chrome as single HTML. | Mocking up tactile hand-sized hardware with working buttons and exploded internal parts. |
 | [**Game-Anything**](https://github.com/HKUDS/Game-Anything) | 3D, Shaders & Games | Agent-native game creation suite turning any topic or domain into an original playable game. | Building full playable interactive learning or domain-rule games with playtest loops. |
 | [**Reference to Game**](https://github.com/gokayfem/reference-to-game) | 3D, Shaders & Games | Convert visual references, clips, or asset sheets into style-faithful Three.js web games. | Prototyping a playable Three.js game that preserves a reference's exact art direction. |
+
+## MCPs
+
+| MCP | Description |
+| --- | --- |
+| [**Executor**](https://executor.sh) _(Useful Software Co)_ | Unified MCP tool gateway to search, inspect, and run connected integrations through one endpoint without bloating agent context. |
+| [**Paper**](https://paper.design/docs/mcp) _(Paper)_ | Read, inspect, and write HTML/CSS-native layouts, artboards, and design tokens directly on Paper canvases. |
+| [**Figma**](https://developers.figma.com/docs/figma-mcp-server/) _(Figma)_ | Pull Figma frames, variables, design tokens, and Code Connect component mappings straight into coding agents. |
+| [**Supabase**](https://supabase.com/docs/guides/ai-tools/mcp) _(Supabase)_ | Manage Postgres schemas, SQL queries, migrations, edge functions, logs, and preview branches directly from agents. |
 
 ## Directories
 

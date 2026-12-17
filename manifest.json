@@ -2295,6 +2295,40 @@
       "skills": {}
     }
   ],
+  "mcps": [
+    {
+      "id": "executor",
+      "title": "Executor",
+      "shortTitle": "executor.sh",
+      "url": "https://executor.sh",
+      "author": "Useful Software Co",
+      "description": "Unified MCP tool gateway to search, inspect, and run connected integrations through one endpoint without bloating agent context."
+    },
+    {
+      "id": "paper",
+      "title": "Paper",
+      "shortTitle": "paper.design/docs/mcp",
+      "url": "https://paper.design/docs/mcp",
+      "author": "Paper",
+      "description": "Read, inspect, and write HTML/CSS-native layouts, artboards, and design tokens directly on Paper canvases."
+    },
+    {
+      "id": "figma",
+      "title": "Figma",
+      "shortTitle": "developers.figma.com",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/",
+      "author": "Figma",
+      "description": "Pull Figma frames, variables, design tokens, and Code Connect component mappings straight into coding agents."
+    },
+    {
+      "id": "supabase",
+      "title": "Supabase",
+      "shortTitle": "supabase.com/docs/guides/ai-tools/mcp",
+      "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "author": "Supabase",
+      "description": "Manage Postgres schemas, SQL queries, migrations, edge functions, logs, and preview branches directly from agents."
+    }
+  ],
   "directories": [
     {
       "id": "ui-skills",

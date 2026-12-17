@@ -646,6 +646,15 @@ function main() {
     }
   }
 
+  const normalizedMcps = (manifest.mcps || []).map((m) => ({
+    id: m.id,
+    title: m.title,
+    shortTitle: m.shortTitle || m.title,
+    url: m.url || null,
+    author: m.author || null,
+    description: m.description || "",
+  }));
+
   const normalizedDirectories = (manifest.directories || []).map((d) => ({
     id: d.id,
     title: d.title,
@@ -677,7 +686,7 @@ function main() {
       process.exit(1);
     }
     console.log(
-      `Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedWorkflows.length} workflows, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries.`
+      `Check passed: ${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedWorkflows.length} workflows, ${normalizedMcps.length} MCPs, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries.`
     );
     return;
   }
@@ -702,6 +711,7 @@ function main() {
       totalSources: outputSources.length,
       totalSkills: outputSkills.length,
       totalWorkflows: normalizedWorkflows.length,
+      totalMcps: normalizedMcps.length,
       totalDirectories: normalizedDirectories.length,
       totalUiLibraries: normalizedUiLibraries.length,
       byCategory,
@@ -711,6 +721,7 @@ function main() {
     sources: outputSources,
     skills: outputSkills,
     workflows: normalizedWorkflows,
+    mcps: normalizedMcps,
     directories: normalizedDirectories,
     uiLibraries: normalizedUiLibraries,
   };
@@ -739,7 +750,7 @@ function main() {
 
   if (!indexChanged && !readmeChanged) {
     console.log(
-      `\nNo changes detected — skills.json and README.md are already up to date (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedWorkflows.length} workflows, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
+      `\nNo changes detected — skills.json and README.md are already up to date (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedWorkflows.length} workflows, ${normalizedMcps.length} MCPs, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
     );
   } else {
     if (indexChanged) {
@@ -749,7 +760,7 @@ function main() {
       fs.writeFileSync(README_PATH, nextReadme, "utf8");
     }
     console.log(
-      `\nUpdated ${[indexChanged && "skills.json", readmeChanged && "README.md"].filter(Boolean).join(" and ")} (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedWorkflows.length} workflows, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
+      `\nUpdated ${[indexChanged && "skills.json", readmeChanged && "README.md"].filter(Boolean).join(" and ")} (${outputSources.length} sources, ${outputSkills.length} skills, ${normalizedWorkflows.length} workflows, ${normalizedMcps.length} MCPs, ${normalizedDirectories.length} directories, ${normalizedUiLibraries.length} UI libraries).`
     );
   }
   if (warnings.length) {
@@ -767,7 +778,7 @@ function generateReadme(data) {
   );
   lines.push("");
   lines.push(
-    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} skills** · **${data.stats.totalWorkflows || 0} workflow${(data.stats.totalWorkflows || 0) === 1 ? "" : "s"}** · **${data.stats.totalDirectories} directories** · **${data.stats.totalUiLibraries} UI libraries** · Machine-readable index: [\`skills.json\`](./skills.json)`
+    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} skills** · **${data.stats.totalWorkflows || 0} workflow${(data.stats.totalWorkflows || 0) === 1 ? "" : "s"}** · **${data.stats.totalMcps || 0} MCPs** · **${data.stats.totalDirectories} directories** · **${data.stats.totalUiLibraries} UI libraries** · Machine-readable index: [\`skills.json\`](./skills.json)`
   );
   lines.push("");
   lines.push("## Quick Install");
@@ -818,7 +829,22 @@ function generateReadme(data) {
   }
   lines.push("");
 
-  // Section 2: Directories
+  // Section 2: MCPs
+  if (data.mcps && data.mcps.length) {
+    lines.push("## MCPs");
+    lines.push("");
+    lines.push("| MCP | Description |");
+    lines.push("| --- | --- |");
+    for (const mcp of data.mcps) {
+      const titleCell = mcp.url ? `[**${escapeMd(mcp.title)}**](${mcp.url})` : `**${escapeMd(mcp.title)}**`;
+      const authorSuffix = mcp.author ? ` _(${escapeMd(mcp.author)})_` : "";
+      const descCell = escapeMd(mcp.description || "—");
+      lines.push(`| ${titleCell}${authorSuffix} | ${descCell} |`);
+    }
+    lines.push("");
+  }
+
+  // Section 3: Directories
   lines.push("## Directories");
   lines.push("");
   lines.push("| Directory | Description |");
