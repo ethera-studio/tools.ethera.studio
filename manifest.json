@@ -582,6 +582,28 @@
       "whenToUse": "Translating visual references into code or auditing UI taste and motion perf."
     },
     {
+      "id": "jakubkrehel",
+      "name": "Jakub Krehel",
+      "kind": "skill-repo",
+      "repo": "jakubkrehel/skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "design-eng",
+        "ui",
+        "typography",
+        "motion"
+      ],
+      "description": "Modular interface craft covering UI surfaces, motion, typography, OKLCH color, and a11y.",
+      "whenToUse": "Polishing optical alignment, type scales, OKLCH palettes, and responsive interface craft.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
       "id": "aws",
       "name": "AWS",
       "kind": "plugin",
@@ -1486,6 +1508,384 @@
           "description": "Render Mermaid flowcharts, sequence, state, class, ER, and XY charts into terminal ASCII or themed zero-DOM SVGs."
         }
       }
+    },
+    {
+      "id": "stageshow",
+      "name": "Stageshow",
+      "kind": "skill-repo",
+      "repo": "benjitaylor/skills",
+      "branch": "main",
+      "subdir": "stageshow",
+      "url": "https://github.com/benjitaylor/skills",
+      "installTarget": "benjitaylor/skills",
+      "license": "Unlicensed",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "faux-ui",
+        "demos",
+        "marketing"
+      ],
+      "description": "Animated faux product UI, bento grids, and cursor walkthroughs in React and plain CSS.",
+      "whenToUse": "Mocking polished hero product shots, feature cards, or animated marketing demos.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "logo-design",
+      "name": "Logo Design",
+      "kind": "skill-repo",
+      "repo": "kaankiziltug/logo-design-skill",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "Brand",
+      "category": "Design & Motion",
+      "labels": [
+        "logo",
+        "svg",
+        "brand"
+      ],
+      "description": "Structured SVG brand identity workflow backed by a 1,400+ real-world logo reference set.",
+      "whenToUse": "Designing geometric vector marks with real SVG craft audits and review gates.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "icon-design",
+      "name": "Icon Design",
+      "kind": "skill-repo",
+      "repo": "Jaksenc/icon-design",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "Design",
+      "category": "Design & Motion",
+      "labels": [
+        "icons",
+        "svg",
+        "ui"
+      ],
+      "description": "Match existing app icon sets (Lucide, Heroicons, Radix) or draw crisp custom SVG sets.",
+      "whenToUse": "Auditing mismatched SVG folders or drawing custom 16px/24px icons cleanly.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "shaders",
+      "name": "Shaders",
+      "kind": "skill-repo",
+      "repo": "gokayfem/shader-skills",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "WebGL",
+      "category": "Design & Motion",
+      "labels": [
+        "glsl",
+        "webgl",
+        "shaders"
+      ],
+      "description": "Procedural GLSL for Shadertoy and WebGL2 with 275 functions, 25 modules, and a bundler.",
+      "whenToUse": "Writing, debugging, and bundling custom WebGL2 or Shadertoy fragment shaders.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "inkworks",
+      "name": "Inkworks",
+      "kind": "skill-repo",
+      "repo": "Moh4696/inkworks-skill",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "3D",
+      "category": "Design & Motion",
+      "labels": [
+        "3d",
+        "explainers",
+        "threejs"
+      ],
+      "description": "Interactive animated 3D how-it-works explainers drawn like technical engineering sheets.",
+      "whenToUse": "Explaining mechanical systems or hardware flows as interactive 3D line drawings.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "reav",
+      "name": "reav",
+      "kind": "skill-repo",
+      "repo": "kunchenguid/reav",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "Video",
+      "category": "Design & Motion",
+      "labels": [
+        "video",
+        "reverse-engineering",
+        "pacing"
+      ],
+      "description": "Timecoded video craft analyzer measuring hooks, pacing, cuts, audio, and framing into recipes.",
+      "whenToUse": "Extracting measurable pacing, cut timing, loudness, and framing rules from a video.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "text-to-cad",
+      "name": "Text to CAD",
+      "kind": "skill-repo",
+      "repo": "earthtojake/text-to-cad",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "CAD",
+      "category": "Engineering & Architecture",
+      "labels": [
+        "cad",
+        "3d",
+        "hardware"
+      ],
+      "description": "Parametric 3D CAD, engineering drawings, FEA, PCBs, and 3D printing via build123d.",
+      "whenToUse": "Designing physical parts exported as STEP, STL, GLB, or DXF with manufacturing checks.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "papercraft",
+      "name": "Papercraft",
+      "kind": "skill-repo",
+      "repo": "xikhar/papercraft",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "3D",
+      "category": "Design & Motion",
+      "labels": [
+        "papercraft",
+        "3d",
+        "scenes"
+      ],
+      "description": "Handcrafted pop-up book and folded cardstock 3D scenes, web pages, and animations.",
+      "whenToUse": "Giving interactive scenes or web stories a tactile folded-paper diorama aesthetic.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "pixelcore",
+      "name": "Pixelcore",
+      "kind": "skill-repo",
+      "repo": "xikhar/pixelcore",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "Pixel",
+      "category": "Design & Motion",
+      "labels": [
+        "pixel-art",
+        "webgl2",
+        "games"
+      ],
+      "description": "Lit pixel-art games, loops, and UI screens on a zero-dependency WebGL2 deferred engine.",
+      "whenToUse": "Building pixel art with real-time 2D shadows, bloom, reflections, and controlled palettes.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "sprite-stacking",
+      "name": "Sprite Stacking",
+      "kind": "skill-repo",
+      "repo": "danielwh2/sprite-stacking",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "Pixel",
+      "category": "Design & Motion",
+      "labels": [
+        "pixel-art",
+        "sprites",
+        "2.5d"
+      ],
+      "description": "Carve four orthographic pixel-art views into rotatable fake-3D sprite stacks and turntables.",
+      "whenToUse": "Turning 2D pixel art into rotatable 2.5D sprites for Canvas, Godot, Unity, or Phaser.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "living-ascii",
+      "name": "Living ASCII",
+      "kind": "skill-repo",
+      "repo": "yusen-dev/living-ascii",
+      "branch": "main",
+      "license": "MIT",
+      "tag": "Motion",
+      "category": "Design & Motion",
+      "labels": [
+        "ascii",
+        "threejs",
+        "shaders"
+      ],
+      "description": "Turn still images into seamless looping 3D ASCII strand animations in Three.js and shaders.",
+      "whenToUse": "Making static artwork breathe as looping kinetic ASCII motion video (MP4).",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "threejs-cinematic",
+      "name": "Three.js Cinematic",
+      "kind": "skill-repo",
+      "repo": "michaelheina/threejs-cinematic-skill-for-agents",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "3D",
+      "category": "Design & Motion",
+      "labels": [
+        "threejs",
+        "cinematic",
+        "webgl"
+      ],
+      "description": "Turn reference images into real-time cinematic Three.js trailer scenes with post-processing.",
+      "whenToUse": "Directing multi-shot WebGL trailers with volumetric atmosphere, lens FX, and camera cuts.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "splat-walkthrough",
+      "name": "Splat Walkthrough",
+      "kind": "skill-repo",
+      "repo": "michaelrubloff/splat-walkthrough",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "tag": "Video",
+      "category": "Design & Motion",
+      "labels": [
+        "gaussian-splatting",
+        "video",
+        "3d"
+      ],
+      "description": "Direct 3D Gaussian Splat scans (.ply/.spz) into realistic handheld walkthrough videos.",
+      "whenToUse": "Turning real-world splat scans into cinematic walkthroughs via Remotion or HyperFrames.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "sketch-to-3d",
+      "name": "Sketch to 3D",
+      "kind": "skill-repo",
+      "repo": "dannystuart/sketch-to-3d",
+      "branch": "main",
+      "license": "MIT",
+      "tag": "3D",
+      "category": "Design & Motion",
+      "labels": [
+        "3d",
+        "sketch",
+        "reveal"
+      ],
+      "description": "Animate any 3D model as a self-drawing marker sketch that wipes into the real render.",
+      "whenToUse": "Creating hand-drawn product reveal animations for video or interactive web embeds.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "image-to-sculpt",
+      "name": "Image to Sculpt",
+      "kind": "skill-repo",
+      "repo": "gokayfem/image-to-sculpt",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "3D",
+      "category": "Design & Motion",
+      "labels": [
+        "blender",
+        "3d",
+        "sculpt"
+      ],
+      "description": "Convert one image into a watertight, measured 3D Blender sculpt with build timelapse.",
+      "whenToUse": "Reconstructing an object photo into a verified 3D mesh with replayable Blender steps.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "see-through",
+      "name": "See-Through",
+      "kind": "skill-repo",
+      "repo": "Mariaareadne1/see-through",
+      "branch": "main",
+      "license": "MIT",
+      "tag": "3D",
+      "category": "Design & Motion",
+      "labels": [
+        "3d",
+        "hardware",
+        "retro"
+      ],
+      "description": "Build explodable 3D interactive gadgets in clear late-90s plastic or chrome as single HTML.",
+      "whenToUse": "Mocking up tactile hand-sized hardware with working buttons and exploded internal parts.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "game-anything",
+      "name": "Game-Anything",
+      "kind": "skill-repo",
+      "repo": "HKUDS/Game-Anything",
+      "branch": "main",
+      "subdir": "modes/guided/skills",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
+      "license": "MIT",
+      "tag": "Games",
+      "category": "Design & Motion",
+      "labels": [
+        "games",
+        "interactive",
+        "learning"
+      ],
+      "description": "Agent-native game creation suite turning any topic or domain into an original playable game.",
+      "whenToUse": "Building full playable interactive learning or domain-rule games with playtest loops.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
+    },
+    {
+      "id": "reference-to-game",
+      "name": "Reference to Game",
+      "kind": "skill-repo",
+      "repo": "gokayfem/reference-to-game",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "Games",
+      "category": "Design & Motion",
+      "labels": [
+        "games",
+        "threejs",
+        "prototyping"
+      ],
+      "description": "Convert visual references, clips, or asset sheets into style-faithful Three.js web games.",
+      "whenToUse": "Prototyping a playable Three.js game that preserves a reference's exact art direction.",
+      "sync": "index",
+      "include": "*",
+      "skills": {}
     }
   ],
   "directories": [

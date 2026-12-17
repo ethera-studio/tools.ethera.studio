@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, directories, and UI libraries I use across design engineering, architecture, and shipping software — live at [tony.ethera.studio/#stack](https://tony.ethera.studio/#stack).
 
-**20 sources** · **259 skills** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
+**39 sources** · **336 skills** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -29,6 +29,7 @@ npx -y github:tonyethera/skills --list
 | [**Lauren Tan Pstack**](https://github.com/cursor/plugins/tree/main/pstack) | Verification & Review | Evidence-first engineering, verification, and adversarial multi-model review. | Bugs are gnarly, migrations are risky, or agents need hard runtime proof. |
 | [**Emil Kowalski**](https://github.com/emilkowalski/skills) | Design & Motion | Design engineering craft, spring physics, touch gestures, and animation restraint. | Polishing web or mobile UIs so transitions and interactions feel tactile. |
 | [**ibelick**](https://github.com/ibelick/skills) | Design & Motion | Taste extraction, UI audits, spatial canvases, product media, and a11y/SEO fixes. | Translating visual references into code or auditing UI taste and motion perf. |
+| [**Jakub Krehel**](https://github.com/jakubkrehel/skills) | Design & Motion | Modular interface craft covering UI surfaces, motion, typography, OKLCH color, and a11y. | Polishing optical alignment, type scales, OKLCH palettes, and responsive interface craft. |
 | [**AWS**](https://github.com/aws/agent-toolkit-for-aws/tree/main/plugins/aws-core) | Cloud & Data | Official AWS toolkit for CLI auth, live inspection, IAM, Bedrock, CDK, and SDKs. | Operating existing AWS accounts, debugging deployed stacks, or wiring Bedrock. |
 | [**Cloudflare**](https://github.com/cloudflare/skills) | Cloud & Data | Official skills for Workers, Pages, Wrangler/cf CLI, Next.js, Durable Objects, and Turnstile. | Deploying edge apps, debugging 52x/403 errors, or building Cloudflare agents. |
 | [**Supabase**](https://github.com/supabase/agent-skills) | Cloud & Data | Official Supabase and Postgres guardrails for schemas, RLS, Auth, and SQL perf. | Before altering tables, writing migrations, indexing, or auditing RLS policies. |
@@ -44,6 +45,24 @@ npx -y github:tonyethera/skills --list
 | [**Show Me**](https://github.com/humanlayer/skills/tree/main/plugins/show-me) | Knowledge & Discovery | Fast inline chat visuals — call trees, file trees, component trees, diffs, and Mermaid. | Want a quick 5-second diagram right in CLI chat instead of walls of prose. |
 | [**Visual Explainer**](https://github.com/nicobailon/visual-explainer) | Design & Motion | Rich standalone HTML pages, animated explainers, slide decks, and browser layout checks. | Deep architecture reviews, PR diffs, or motion explainers opened in a browser. |
 | [**Beautiful Mermaid**](https://github.com/lukilabs/beautiful-mermaid) | Design & Motion | Zero-DOM renderer turning Mermaid into crisp Unicode/ASCII terminal boxes or themed SVGs. | Need clean terminal ASCII diagrams or fast synchronous SVGs without ugly defaults. |
+| [**Stageshow**](https://github.com/benjitaylor/skills) | Design & Motion | Animated faux product UI, bento grids, and cursor walkthroughs in React and plain CSS. | Mocking polished hero product shots, feature cards, or animated marketing demos. |
+| [**Logo Design**](https://github.com/kaankiziltug/logo-design-skill) | Design & Motion | Structured SVG brand identity workflow backed by a 1,400+ real-world logo reference set. | Designing geometric vector marks with real SVG craft audits and review gates. |
+| [**Icon Design**](https://github.com/Jaksenc/icon-design) | Design & Motion | Match existing app icon sets (Lucide, Heroicons, Radix) or draw crisp custom SVG sets. | Auditing mismatched SVG folders or drawing custom 16px/24px icons cleanly. |
+| [**Shaders**](https://github.com/gokayfem/shader-skills) | Design & Motion | Procedural GLSL for Shadertoy and WebGL2 with 275 functions, 25 modules, and a bundler. | Writing, debugging, and bundling custom WebGL2 or Shadertoy fragment shaders. |
+| [**Inkworks**](https://github.com/Moh4696/inkworks-skill) | Design & Motion | Interactive animated 3D how-it-works explainers drawn like technical engineering sheets. | Explaining mechanical systems or hardware flows as interactive 3D line drawings. |
+| [**reav**](https://github.com/kunchenguid/reav) | Design & Motion | Timecoded video craft analyzer measuring hooks, pacing, cuts, audio, and framing into recipes. | Extracting measurable pacing, cut timing, loudness, and framing rules from a video. |
+| [**Text to CAD**](https://github.com/earthtojake/text-to-cad) | Engineering & Architecture | Parametric 3D CAD, engineering drawings, FEA, PCBs, and 3D printing via build123d. | Designing physical parts exported as STEP, STL, GLB, or DXF with manufacturing checks. |
+| [**Papercraft**](https://github.com/xikhar/papercraft) | Design & Motion | Handcrafted pop-up book and folded cardstock 3D scenes, web pages, and animations. | Giving interactive scenes or web stories a tactile folded-paper diorama aesthetic. |
+| [**Pixelcore**](https://github.com/xikhar/pixelcore) | Design & Motion | Lit pixel-art games, loops, and UI screens on a zero-dependency WebGL2 deferred engine. | Building pixel art with real-time 2D shadows, bloom, reflections, and controlled palettes. |
+| [**Sprite Stacking**](https://github.com/danielwh2/sprite-stacking) | Design & Motion | Carve four orthographic pixel-art views into rotatable fake-3D sprite stacks and turntables. | Turning 2D pixel art into rotatable 2.5D sprites for Canvas, Godot, Unity, or Phaser. |
+| [**Living ASCII**](https://github.com/yusen-dev/living-ascii) | Design & Motion | Turn still images into seamless looping 3D ASCII strand animations in Three.js and shaders. | Making static artwork breathe as looping kinetic ASCII motion video (MP4). |
+| [**Three.js Cinematic**](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) | Design & Motion | Turn reference images into real-time cinematic Three.js trailer scenes with post-processing. | Directing multi-shot WebGL trailers with volumetric atmosphere, lens FX, and camera cuts. |
+| [**Splat Walkthrough**](https://github.com/michaelrubloff/splat-walkthrough) | Design & Motion | Direct 3D Gaussian Splat scans (.ply/.spz) into realistic handheld walkthrough videos. | Turning real-world splat scans into cinematic walkthroughs via Remotion or HyperFrames. |
+| [**Sketch to 3D**](https://github.com/dannystuart/sketch-to-3d) | Design & Motion | Animate any 3D model as a self-drawing marker sketch that wipes into the real render. | Creating hand-drawn product reveal animations for video or interactive web embeds. |
+| [**Image to Sculpt**](https://github.com/gokayfem/image-to-sculpt) | Design & Motion | Convert one image into a watertight, measured 3D Blender sculpt with build timelapse. | Reconstructing an object photo into a verified 3D mesh with replayable Blender steps. |
+| [**See-Through**](https://github.com/Mariaareadne1/see-through) | Design & Motion | Build explodable 3D interactive gadgets in clear late-90s plastic or chrome as single HTML. | Mocking up tactile hand-sized hardware with working buttons and exploded internal parts. |
+| [**Game-Anything**](https://github.com/HKUDS/Game-Anything) | Design & Motion | Agent-native game creation suite turning any topic or domain into an original playable game. | Building full playable interactive learning or domain-rule games with playtest loops. |
+| [**Reference to Game**](https://github.com/gokayfem/reference-to-game) | Design & Motion | Convert visual references, clips, or asset sheets into style-faithful Three.js web games. | Prototyping a playable Three.js game that preserves a reference's exact art direction. |
 
 ## Directories
 
