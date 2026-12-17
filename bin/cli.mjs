@@ -37,8 +37,27 @@ const C = {
   red: "\x1b[31m",
 };
 
+const LOGO_LINES = [
+  "███████╗████████╗██╗  ██╗███████╗██████╗  █████╗ ",
+  "██╔════╝╚══██╔══╝██║  ██║██╔════╝██╔══██╗██╔══██╗",
+  "█████╗     ██║   ███████║█████╗  ██████╔╝███████║",
+  "██╔══╝     ██║   ██╔══██║██╔══╝  ██╔══██╗██╔══██║",
+  "███████╗   ██║   ██║  ██║███████╗██║  ██║██║  ██║",
+  "╚══════╝   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝",
+];
+const LOGO_GRAYS = [250, 248, 245, 243, 240, 238];
+
 const useColor = process.stdout.isTTY && !process.env.NO_COLOR;
 const paint = (code, text) => (useColor ? `${code}${text}${C.reset}` : text);
+
+function showLogo() {
+  console.log("");
+  LOGO_LINES.forEach((line, i) => {
+    const code = `\x1b[38;5;${LOGO_GRAYS[i]}m`;
+    console.log(useColor ? `${code}${line}${C.reset}` : line);
+  });
+  console.log("");
+}
 
 function parseArgs(argv) {
   const opts = {
@@ -82,8 +101,8 @@ function parseArgs(argv) {
 }
 
 function printHelp() {
-  console.log(`
-${paint(C.bold, "tonyethera/skills")} — Interactive upstream agent skills installer & uninstaller
+  showLogo();
+  console.log(`${paint(C.bold, "tonyethera/skills")} — Interactive upstream agent skills installer & uninstaller
 
 ${paint(C.bold, "Usage:")}
   npx -y github:tonyethera/skills
@@ -1164,6 +1183,8 @@ async function main() {
     console.error("Interactive picker requires a TTY. Run with --list to inspect available skills.");
     process.exit(1);
   }
+
+  showLogo();
 
   if (!opts.mode) {
     const mode = await promptAction();
