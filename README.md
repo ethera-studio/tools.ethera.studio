@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, directories, and UI libraries I use across design engineering, architecture, and shipping software — live at [tony.ethera.studio/#stack](https://tony.ethera.studio/#stack).
 
-**39 sources** · **336 skills** · **4 workflows** · **4 MCPs** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
+**39 sources** · **337 skills** · **4 workflows** · **4 MCPs** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
