@@ -107,8 +107,38 @@
             "type": "string",
             "description": "Short explanation of why this workflow uses this MCP."
           },
-          "docsUrl": { "type": "string" }
+          "docsUrl": { "type": "string" },
+          "deps": {
+            "type": "array",
+            "description": "Runtime binaries or system prerequisites required for this MCP to actually run.",
+            "items": { "$ref": "#/$defs/dep" }
+          }
         }
+      }
+    },
+    "deps": {
+      "type": "array",
+      "description": "Workflow-level CLI or runtime prerequisites checked during Step 0 preflight.",
+      "items": { "$ref": "#/$defs/dep" }
+    }
+  },
+  "$defs": {
+    "dep": {
+      "type": "object",
+      "required": ["id", "name", "check", "install"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "required": { "type": "boolean", "default": true },
+        "check": {
+          "type": "string",
+          "description": "Shell command exiting 0 when this dependency is already installed and ready."
+        },
+        "install": {
+          "type": "string",
+          "description": "Exact command to install this dependency after user approval."
+        },
+        "when": { "type": "string" }
       }
     }
   }

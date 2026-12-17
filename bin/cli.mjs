@@ -1584,6 +1584,85 @@ async function handleWorkflowMcps(workflows, opts) {
   }
 }
 
+function collectWorkflowDeps(workflows) {
+  const byId = new Map();
+  for (const wf of workflows) {
+    for (const dep of wf.deps || []) {
+      if (!byId.has(dep.id)) byId.set(dep.id, { ...dep, owner: wf.title });
+    }
+    for (const mcp of wf.mcps || []) {
+      for (const dep of mcp.deps || []) {
+        if (!byId.has(dep.id)) byId.set(dep.id, { ...dep, owner: `${mcp.name} MCP` });
+      }
+    }
+  }
+  return [...byId.values()];
+}
+
+function checkRuntimeDep(dep) {
+  try {
+    const res = spawnSync(dep.check, { shell: true, stdio: "ignore" });
+    return res.status === 0;
+  } catch {
+    return false;
+  }
+}
+
+async function handleWorkflowDeps(workflows, opts) {
+  if (!workflows.length) return;
+  const deps = collectWorkflowDeps(workflows);
+  if (!deps.length) return;
+
+  console.log("");
+  console.log(paint(C.bold, `Runtime dependencies (${deps.length}):`));
+  const missing = [];
+  for (const dep of deps) {
+    const ok = checkRuntimeDep(dep);
+    if (!ok) missing.push(dep);
+    const icon = ok ? paint(C.green, "✓") : paint(C.yellow, "✗");
+    const reqTag = dep.required === false ? "optional" : "required";
+    console.log(`  ${icon} ${paint(C.bold, dep.name)} ${paint(C.dim, `(${reqTag} · for ${dep.owner})`)}`);
+    if (!ok && dep.when) console.log(`    ${paint(C.dim, dep.when)}`);
+  }
+
+  if (!missing.length) {
+    console.log(paint(C.green, "  All runtime dependencies are installed."));
+    return;
+  }
+
+  if (opts.dryRun || !process.stdin.isTTY) {
+    console.log(paint(C.dim, "\nMissing runtime dependency install commands:"));
+    for (const dep of missing) {
+      console.log(`  ${paint(C.cyan, "$")} ${dep.install}`);
+    }
+    return;
+  }
+
+  const labelList = missing.map((d) => d.name).join(", ");
+  console.log("");
+  const choice = await promptSelect({
+    title: `You need ${labelList} to run this workflow cleanly — install now?`,
+    submitPrefix: "Dependencies",
+    choices: [
+      { value: "install", label: "Install now", hint: missing.map((d) => d.install).join(" && ") },
+      { value: "skip", label: "Skip for now", hint: "continue without installing" },
+    ],
+    defaultIdx: 0,
+  });
+
+  if (choice !== "install") return;
+
+  for (const dep of missing) {
+    console.log(`\n${paint(C.cyan, "$")} ${dep.install}`);
+    const res = spawnSync(dep.install, { shell: true, stdio: "inherit" });
+    if (res.status !== 0 || !checkRuntimeDep(dep)) {
+      console.error(paint(C.yellow, `Warning: ${dep.name} still did not pass check (exit ${res.status ?? 1}).`));
+    } else {
+      console.log(paint(C.green, `✓ ${dep.name} installed and verified.`));
+    }
+  }
+}
+
 async function runRemoveMode(catalog, opts) {
   if (!opts.scope) {
     if (opts.list || !process.stdin.isTTY) {
@@ -1772,6 +1851,7 @@ async function main() {
 
     if (opts.dryRun) {
       await handleWorkflowMcps([wf], opts);
+      await handleWorkflowDeps([wf], opts);
       console.log("");
       console.log(paint(C.dim, "Dry run complete — nothing installed."));
       return;
@@ -1796,6 +1876,7 @@ async function main() {
     if (failures > 0) process.exit(1);
 
     await handleWorkflowMcps([wf], opts);
+    await handleWorkflowDeps([wf], opts);
     console.log("");
     console.log(paint(C.green, `Done — installed "${wf.title}" workflow.`));
     if (wf.orchestrator && opts.orchestrator) {
@@ -1887,6 +1968,7 @@ async function main() {
 
   if (opts.dryRun) {
     await handleWorkflowMcps(activeWorkflows, opts);
+    await handleWorkflowDeps(activeWorkflows, opts);
     console.log("");
     console.log(paint(C.dim, "Dry run complete — nothing installed."));
     return;
@@ -1910,6 +1992,7 @@ async function main() {
     process.exit(1);
   }
   await handleWorkflowMcps(activeWorkflows, opts);
+  await handleWorkflowDeps(activeWorkflows, opts);
   console.log("");
   console.log(paint(C.green, "Done — installed directly from each upstream author."));
   console.log(paint(C.dim, "Open a new agent conversation to load newly installed skills."));

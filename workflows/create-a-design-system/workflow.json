@@ -58,7 +58,17 @@
       "args": ["-y", "@playwright/mcp@latest"],
       "auth": "none",
       "when": "Open the component canvas in a real browser to verify layout, focus order, and mobile breakpoints.",
-      "docsUrl": "https://github.com/microsoft/playwright-mcp"
+      "docsUrl": "https://github.com/microsoft/playwright-mcp",
+      "deps": [
+        {
+          "id": "playwright-chrome",
+          "name": "Chrome browser (for Playwright MCP)",
+          "required": false,
+          "check": "test -x /opt/google/chrome/chrome || test -x \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+          "install": "npx --yes playwright install chrome",
+          "when": "Playwright MCP requires Chrome installed locally to open pages and capture screenshots."
+        }
+      ]
     }
   ]
 }

@@ -5,25 +5,41 @@ description: "Fast In-App UI Cleanup (Jakub Trio) — Tight 3-step pass for busy
 
 <!-- Generated from workflows/refine-ui-fast/WORKFLOW.md by scripts/sync.mjs — edit WORKFLOW.md instead. -->
 
-## Step 0 · Preflight Check (Auto-Install Missing Skills & MCPs)
+## Step 0 · Mandatory Preflight Check (Check All Dependencies & Ask First)
 
-Before starting Step 1, verify every nested skill and MCP listed below is available:
+**HARD RULE:** Before reading app code, calling any MCP tool, or starting Step 1, check **every** dependency below in one fast read-only pass. **Never install anything silently, and never call an MCP whose runtime dependencies are missing.**
 
-1. **Check nested skills:** For each skill below, check whether it is already loaded in your available skills list or present on disk in `.agents/skills/<name>/SKILL.md`, `.claude/skills/<name>/SKILL.md`, `~/.agents/skills/<name>/SKILL.md`, `~/.gemini/config/skills/<name>/SKILL.md`, or `~/.claude/skills/<name>/SKILL.md`.
-2. **Install any missing skills immediately:** If any nested skill is missing, run the exact upstream install command(s) below for the missing skill(s) only (project scope `-p -y`, or global `-g -y` if the user prefers):
+### 1. Audit Every Dependency First
+
+- **Nested skills:** Check whether every skill listed under `Workflow Skills` is already loaded in your available skills list or present on disk in `.agents/skills/<name>/SKILL.md`, `.claude/skills/<name>/SKILL.md`, `~/.agents/skills/<name>/SKILL.md`, `~/.gemini/config/skills/<name>/SKILL.md`, or `~/.claude/skills/<name>/SKILL.md`.
+- **Workflow MCPs:** Check whether each MCP below is both active in your current toolset and configured in the user's MCP config (`~/.gemini/config/mcp_config.json`, `.mcp.json`, `~/.claude.json`, `.cursor/mcp.json`, `~/.cursor/mcp.json`, `opencode.json`, or `~/.config/opencode/opencode.json`).
+- **Runtime dependencies:** Run each `check` command below to verify required binaries/browsers/tools actually exist on this machine (do not assume an active MCP server has its browser/binary installed!).
+
+### 2. Ask Before Installing (Stop If Anything Is Missing)
+
+- If **everything is ready**: print a compact 1-line preflight summary (`Preflight ✓`) and proceed directly to Step 1.
+- If **anything is missing** (skills, MCP configs, or runtime binaries): **STOP before Step 1**, show a short `✓ ready / ✗ missing` checklist, and ask explicitly:
+  > *"You need [missing item(s)] to run `/refine-ui-fast`. Do you want me to install them now (or skip optional items and continue without them)?"*
+- **Wait for the user's answer before running any install command.**
+
+### 3. Install Only Approved Items & Re-Verify
+
+- **Missing nested skills** (install ONLY the missing ones after approval):
 
 ```bash
 npx --yes skills add jakubkrehel/skills --skill better-interface better-layout better-ui -p -y
 ```
 
-3. **Load newly installed skills without restarting:** After installing any missing skill, read its `SKILL.md` directly from `.agents/skills/<name>/SKILL.md` (or `~/.agents/skills/<name>/SKILL.md`) when you reach that step so this workflow runs end-to-end in the current session.
-4. **Check workflow MCPs:** Verify whether each MCP below is already active in your tools or configured in the user's MCP config (`~/.gemini/config/mcp_config.json`, `.mcp.json`, `~/.claude.json`, `.cursor/mcp.json`, `~/.cursor/mcp.json`, `opencode.json`, or `~/.config/opencode/opencode.json`).
-   - If a **required** MCP is missing: install/add its entry below (preserving existing JSON keys) and tell the user if a session reload is needed to expose its tools.
-   - If an **optional** MCP is missing: ask in one short line whether to wire it now or continue without it.
+  After installing, read each newly installed skill's `SKILL.md` straight from `.agents/skills/<name>/SKILL.md` (or `~/.agents/skills/<name>/SKILL.md`) so the workflow continues in this same conversation without restarting.
+- **Missing workflow MCPs** (wire ONLY after approval, preserving existing JSON keys; note that newly added MCPs require a new session/reload to expose their tools):
 
-### Workflow MCPs
+  - **Playwright** (`playwright`, optional, stdio) — Inspect before/after screenshots across desktop and mobile without leaving the terminal. · Config: `{ "command": "npx", "args": ["-y","@playwright/mcp@latest"] }`
+- **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0):
 
-- **Playwright** (`playwright`, optional, stdio) — Inspect before/after screenshots across desktop and mobile without leaving the terminal. · Config: `{ "command": "npx", "args": ["-y","@playwright/mcp@latest"] }`
+  - **Chrome browser (for Playwright MCP)** (optional, for Playwright MCP) — Playwright MCP requires Chrome installed locally to open pages and capture desktop/mobile screenshots.
+    - Check: `test -x /opt/google/chrome/chrome || test -x "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`
+    - Install: `npx --yes playwright install chrome`
+- **Skipped optional items:** If the user declines an optional MCP or runtime dependency (or an MCP needs a session reload), **do not call that MCP later in the workflow** — proceed cleanly using source inspection / local fallbacks instead of crashing mid-run.
 
 ## Workflow Skills (Execution Order)
 

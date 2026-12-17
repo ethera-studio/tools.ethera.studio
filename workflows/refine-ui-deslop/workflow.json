@@ -43,7 +43,17 @@
       "args": ["-y", "@playwright/mcp@latest"],
       "auth": "none",
       "when": "Inspect desktop and mobile screens after deslopping to verify clean hierarchy and zero overflow.",
-      "docsUrl": "https://github.com/microsoft/playwright-mcp"
+      "docsUrl": "https://github.com/microsoft/playwright-mcp",
+      "deps": [
+        {
+          "id": "playwright-chrome",
+          "name": "Chrome browser (for Playwright MCP)",
+          "required": false,
+          "check": "test -x /opt/google/chrome/chrome || test -x \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+          "install": "npx --yes playwright install chrome",
+          "when": "Playwright MCP requires Chrome installed locally to open pages and capture desktop/mobile screenshots."
+        }
+      ]
     }
   ]
 }

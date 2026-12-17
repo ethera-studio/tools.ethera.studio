@@ -179,6 +179,25 @@ function stripFrontmatter(markdown) {
   return String(markdown || "").replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, "").trim();
 }
 
+function normalizeDeps(rawDeps, ownerLabel, warnings) {
+  const out = [];
+  for (const dep of Array.isArray(rawDeps) ? rawDeps : []) {
+    if (!dep?.id || !dep?.name || !dep?.check || !dep?.install) {
+      warnings.push(`${ownerLabel} has a dependency missing id, name, check, or install.`);
+      continue;
+    }
+    out.push({
+      id: dep.id,
+      name: dep.name,
+      required: dep.required !== false,
+      check: dep.check,
+      install: dep.install,
+      when: dep.when || "",
+    });
+  }
+  return out;
+}
+
 function buildOrchestratorSkillMd(wf, workflowMdRaw) {
   const body = stripFrontmatter(workflowMdRaw);
   const skillList = wf.skills.map((s) => s.name).join(", ");
@@ -186,6 +205,22 @@ function buildOrchestratorSkillMd(wf, workflowMdRaw) {
     .replace(/\s+/g, " ")
     .replace(/"/g, '\\"')
     .trim();
+
+  // Gather all runtime deps (workflow-level + per-MCP)
+  const allDeps = [];
+  const seenDepIds = new Set();
+  for (const dep of wf.deps || []) {
+    if (seenDepIds.has(dep.id)) continue;
+    seenDepIds.add(dep.id);
+    allDeps.push({ ...dep, scopeLabel: "workflow" });
+  }
+  for (const mcp of wf.mcps || []) {
+    for (const dep of mcp.deps || []) {
+      if (seenDepIds.has(dep.id)) continue;
+      seenDepIds.add(dep.id);
+      allDeps.push({ ...dep, scopeLabel: `${mcp.name} MCP` });
+    }
+  }
 
   const lines = [
     "---",
@@ -195,17 +230,46 @@ function buildOrchestratorSkillMd(wf, workflowMdRaw) {
     "",
     `<!-- Generated from workflows/${wf.id}/WORKFLOW.md by scripts/sync.mjs — edit WORKFLOW.md instead. -->`,
     "",
-    "## Step 0 · Preflight Check (Auto-Install Missing Skills & MCPs)",
+    "## Step 0 · Mandatory Preflight Check (Check All Dependencies & Ask First)",
     "",
-    "Before starting Step 1, verify every nested skill and MCP listed below is available:",
+    "**HARD RULE:** Before reading app code, calling any MCP tool, or starting Step 1, check **every** dependency below in one fast read-only pass. **Never install anything silently, and never call an MCP whose runtime dependencies are missing.**",
     "",
-    "1. **Check nested skills:** For each skill below, check whether it is already loaded in your available skills list or present on disk in `.agents/skills/<name>/SKILL.md`, `.claude/skills/<name>/SKILL.md`, `~/.agents/skills/<name>/SKILL.md`, `~/.gemini/config/skills/<name>/SKILL.md`, or `~/.claude/skills/<name>/SKILL.md`.",
-    "2. **Install any missing skills immediately:** If any nested skill is missing, run the exact upstream install command(s) below for the missing skill(s) only (project scope `-p -y`, or global `-g -y` if the user prefers):",
+    "### 1. Audit Every Dependency First",
     "",
-    "```bash",
+    "- **Nested skills:** Check whether every skill listed under `Workflow Skills` is already loaded in your available skills list or present on disk in `.agents/skills/<name>/SKILL.md`, `.claude/skills/<name>/SKILL.md`, `~/.agents/skills/<name>/SKILL.md`, `~/.gemini/config/skills/<name>/SKILL.md`, or `~/.claude/skills/<name>/SKILL.md`.",
   ];
 
-  // Group nested skills by upstream installTarget for clean one-shot install commands
+  if (wf.mcps.length) {
+    lines.push(
+      "- **Workflow MCPs:** Check whether each MCP below is both active in your current toolset and configured in the user's MCP config (`~/.gemini/config/mcp_config.json`, `.mcp.json`, `~/.claude.json`, `.cursor/mcp.json`, `~/.cursor/mcp.json`, `opencode.json`, or `~/.config/opencode/opencode.json`)."
+    );
+  }
+  if (allDeps.length) {
+    lines.push(
+      "- **Runtime dependencies:** Run each `check` command below to verify required binaries/browsers/tools actually exist on this machine (do not assume an active MCP server has its browser/binary installed!)."
+    );
+  }
+
+  lines.push("");
+  lines.push("### 2. Ask Before Installing (Stop If Anything Is Missing)");
+  lines.push("");
+  lines.push(
+    "- If **everything is ready**: print a compact 1-line preflight summary (`Preflight ✓`) and proceed directly to Step 1."
+  );
+  lines.push(
+    "- If **anything is missing** (skills, MCP configs, or runtime binaries): **STOP before Step 1**, show a short `✓ ready / ✗ missing` checklist, and ask explicitly:"
+  );
+  lines.push(
+    `  > *"You need [missing item(s)] to run \`/${wf.id}\`. Do you want me to install them now (or skip optional items and continue without them)?"*`
+  );
+  lines.push("- **Wait for the user's answer before running any install command.**");
+  lines.push("");
+  lines.push("### 3. Install Only Approved Items & Re-Verify");
+  lines.push("");
+  lines.push("- **Missing nested skills** (install ONLY the missing ones after approval):");
+  lines.push("");
+  lines.push("```bash");
+
   const byTarget = new Map();
   for (const s of wf.skills) {
     const target = s.installTarget || s.sourceId;
@@ -219,21 +283,11 @@ function buildOrchestratorSkillMd(wf, workflowMdRaw) {
   lines.push("```");
   lines.push("");
   lines.push(
-    "3. **Load newly installed skills without restarting:** After installing any missing skill, read its `SKILL.md` directly from `.agents/skills/<name>/SKILL.md` (or `~/.agents/skills/<name>/SKILL.md`) when you reach that step so this workflow runs end-to-end in the current session."
+    "  After installing, read each newly installed skill's `SKILL.md` straight from `.agents/skills/<name>/SKILL.md` (or `~/.agents/skills/<name>/SKILL.md`) so the workflow continues in this same conversation without restarting."
   );
 
   if (wf.mcps.length) {
-    lines.push(
-      "4. **Check workflow MCPs:** Verify whether each MCP below is already active in your tools or configured in the user's MCP config (`~/.gemini/config/mcp_config.json`, `.mcp.json`, `~/.claude.json`, `.cursor/mcp.json`, `~/.cursor/mcp.json`, `opencode.json`, or `~/.config/opencode/opencode.json`)."
-    );
-    lines.push(
-      "   - If a **required** MCP is missing: install/add its entry below (preserving existing JSON keys) and tell the user if a session reload is needed to expose its tools."
-    );
-    lines.push(
-      "   - If an **optional** MCP is missing: ask in one short line whether to wire it now or continue without it."
-    );
-    lines.push("");
-    lines.push("### Workflow MCPs");
+    lines.push("- **Missing workflow MCPs** (wire ONLY after approval, preserving existing JSON keys; note that newly added MCPs require a new session/reload to expose their tools):");
     lines.push("");
     for (const mcp of wf.mcps) {
       const req = mcp.required ? "required" : "optional";
@@ -246,9 +300,25 @@ function buildOrchestratorSkillMd(wf, workflowMdRaw) {
         Array.isArray(mcp.envVars) && mcp.envVars.length
           ? ` (requires env: ${mcp.envVars.map((v) => `\`${v}\``).join(", ")})`
           : "";
-      lines.push(`- **${mcp.name}** (\`${mcp.id}\`, ${req}, ${mcp.transport})${when} · Config: ${spec}${envNote}`);
+      lines.push(`  - **${mcp.name}** (\`${mcp.id}\`, ${req}, ${mcp.transport})${when} · Config: ${spec}${envNote}`);
     }
   }
+
+  if (allDeps.length) {
+    lines.push("- **Missing runtime dependencies** (run ONLY after approval, then re-run `check` to confirm exit 0):");
+    lines.push("");
+    for (const dep of allDeps) {
+      const req = dep.required ? "required" : "optional";
+      const when = dep.when ? ` — ${dep.when}` : "";
+      lines.push(`  - **${dep.name}** (${req}, for ${dep.scopeLabel})${when}`);
+      lines.push(`    - Check: \`${dep.check}\``);
+      lines.push(`    - Install: \`${dep.install}\``);
+    }
+  }
+
+  lines.push(
+    "- **Skipped optional items:** If the user declines an optional MCP or runtime dependency (or an MCP needs a session reload), **do not call that MCP later in the workflow** — proceed cleanly using source inspection / local fallbacks instead of crashing mid-run."
+  );
 
   lines.push("");
   lines.push("## Workflow Skills (Execution Order)");
@@ -366,6 +436,7 @@ function loadAndValidateWorkflows(manifest, outputSkills, validCategories, warni
         warnings.push(`Workflow "${wfId}" http MCP "${mcp.id}" is missing "url".`);
         continue;
       }
+      const mcpDeps = normalizeDeps(mcp.deps, `Workflow "${wfId}" MCP "${mcp.id}"`, warnings);
       normalizedMcps.push({
         id: mcp.id,
         name: mcp.name,
@@ -378,8 +449,11 @@ function loadAndValidateWorkflows(manifest, outputSkills, validCategories, warni
         ...(Array.isArray(mcp.envVars) && mcp.envVars.length ? { envVars: mcp.envVars } : {}),
         when: mcp.when || "",
         ...(mcp.docsUrl ? { docsUrl: mcp.docsUrl } : {}),
+        ...(mcpDeps.length ? { deps: mcpDeps } : {}),
       });
     }
+
+    const normalizedDeps = normalizeDeps(rawWf.deps, `Workflow "${wfId}"`, warnings);
 
     const orchestrator = rawWf.orchestrator !== false;
     if (orchestrator && existingSkillNames.has(wfId)) {
@@ -411,6 +485,7 @@ function loadAndValidateWorkflows(manifest, outputSkills, validCategories, warni
       skillIds: normalizedSkills.map((s) => s.id),
       skills: normalizedSkills,
       mcps: normalizedMcps,
+      ...(normalizedDeps.length ? { deps: normalizedDeps } : {}),
     };
 
     if (orchestrator && normalizedSkills.length) {
