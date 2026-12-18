@@ -25,8 +25,8 @@
     "cli"
   ],
   "bin": {
-    "ethera-skills": "./bin/cli.mjs",
-    "ethera": "./bin/cli.mjs"
+    "ethera-skills": "bin/cli.mjs",
+    "ethera": "bin/cli.mjs"
   },
   "files": [
     "bin/cli.mjs",
