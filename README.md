@@ -8,22 +8,22 @@
 
 ```bash
 # One command — guides you through Install/Remove -> Project/Global -> By Author / By Category / By Workflow -> Agents
-npx -y github:tonyethera/skills
+npx ethera-skills
 
 # Or jump straight to a workflow (installs its upstream skills + /workflow playbook + MCP setup)
-npx -y github:tonyethera/skills --workflow create-a-design-system
+npx ethera-skills --workflow create-a-design-system
 ```
 
-> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running `npx -y github:tonyethera/skills` lets you pick authors, categories, or end-to-end workflows, then executes each author's own `npx skills add <upstream>` command so lockfiles, plugins, and updates stay native.
+> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running `npx ethera-skills` lets you pick authors, categories, or end-to-end workflows, then executes each author's own `npx skills add <upstream>` command so lockfiles, plugins, and updates stay native.
 
 ## Workflows
 
 | Workflow | Category | Stack | Install |
 | --- | --- | --- | --- |
-| [**How I Create a Design System**](./workflows/create-a-design-system/WORKFLOW.md) | Design & UI | 6 skills + `/create-a-design-system` + 2 MCPs | `npx -y github:tonyethera/skills --workflow create-a-design-system` |
-| [**How I Reduce a Busy AI UI into Core Components**](./workflows/refine-ui/WORKFLOW.md) | Design & UI | 7 skills + `/refine-ui` + 1 MCP | `npx -y github:tonyethera/skills --workflow refine-ui` |
-| [**Deslop & Strip AI UI Noise**](./workflows/refine-ui-deslop/WORKFLOW.md) | Design & UI | 5 skills + `/refine-ui-deslop` + 1 MCP | `npx -y github:tonyethera/skills --workflow refine-ui-deslop` |
-| [**Fast In-App UI Cleanup (Jakub Trio)**](./workflows/refine-ui-fast/WORKFLOW.md) | Design & UI | 3 skills + `/refine-ui-fast` + 1 MCP | `npx -y github:tonyethera/skills --workflow refine-ui-fast` |
+| [**How I Create a Design System**](./workflows/create-a-design-system/WORKFLOW.md) | Design & UI | 6 skills + `/create-a-design-system` + 2 MCPs | `npx ethera-skills --workflow create-a-design-system` |
+| [**How I Reduce a Busy AI UI into Core Components**](./workflows/refine-ui/WORKFLOW.md) | Design & UI | 7 skills + `/refine-ui` + 1 MCP | `npx ethera-skills --workflow refine-ui` |
+| [**Deslop & Strip AI UI Noise**](./workflows/refine-ui-deslop/WORKFLOW.md) | Design & UI | 5 skills + `/refine-ui-deslop` + 1 MCP | `npx ethera-skills --workflow refine-ui-deslop` |
+| [**Fast In-App UI Cleanup (Jakub Trio)**](./workflows/refine-ui-fast/WORKFLOW.md) | Design & UI | 3 skills + `/refine-ui-fast` + 1 MCP | `npx ethera-skills --workflow refine-ui-fast` |
 
 ## Sources
 

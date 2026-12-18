@@ -20,6 +20,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const MANIFEST_PATH = path.join(ROOT, "manifest.json");
+const PACKAGE_JSON_PATH = path.join(ROOT, "package.json");
 const SKILLS_JSON_PATH = path.join(ROOT, "skills.json");
 const README_PATH = path.join(ROOT, "README.md");
 const WORKFLOWS_DIR = path.join(ROOT, "workflows");
@@ -29,6 +30,15 @@ const DOCS_ONLY = args.includes("--docs-only");
 const CHECK_ONLY = args.includes("--check");
 const onlyIdx = args.indexOf("--only");
 const ONLY_SOURCE = onlyIdx !== -1 ? args[onlyIdx + 1] : null;
+
+function normalizeLf(str) {
+  return String(str).replace(/\r\n/g, "\n");
+}
+
+function getCliCommand(manifest) {
+  const pkg = readJson(PACKAGE_JSON_PATH, {});
+  return pkg?.name && !pkg.name.startsWith("@") ? `npx ${pkg.name}` : `npx -y github:${manifest.repo}`;
+}
 
 function readJson(filePath, fallback = null) {
   if (!fs.existsSync(filePath)) return fallback;
@@ -345,6 +355,7 @@ function buildOrchestratorSkillMd(wf, workflowMdRaw) {
 
 function loadAndValidateWorkflows(manifest, outputSkills, validCategories, warnings) {
   const workflows = [];
+  const cliCommand = getCliCommand(manifest);
   if (!fs.existsSync(WORKFLOWS_DIR)) return workflows;
 
   const skillById = new Map(outputSkills.map((sk) => [sk.id, sk]));
@@ -476,7 +487,7 @@ function loadAndValidateWorkflows(manifest, outputSkills, validCategories, warni
       orchestratorSkill: orchestrator ? wfId : null,
       orchestratorInstallTarget: orchestrator ? manifest.repo : null,
       orchestratorInstallCommand: orchestrator ? `npx skills add ${manifest.repo} --skill ${wfId}` : null,
-      installCommand: `npx -y github:${manifest.repo} --workflow ${wfId}`,
+      installCommand: `${cliCommand} --workflow ${wfId}`,
       workflowRelPath: `workflows/${wfId}/WORKFLOW.md`,
       workflowMdUrl: `https://github.com/${manifest.repo}/blob/main/workflows/${wfId}/WORKFLOW.md`,
       articleUrl: `https://tony.ethera.studio/writing/${wfId}`,
@@ -497,15 +508,15 @@ function loadAndValidateWorkflows(manifest, outputSkills, validCategories, warni
         if (!fs.existsSync(targetSkillMd)) {
           warnings.push(`Missing compiled orchestrator skill at skills/${wfId}/SKILL.md (run \`npm run build\`).`);
         } else {
-          const currentMd = fs.readFileSync(targetSkillMd, "utf8");
-          if (currentMd !== expectedMd) {
+          const currentMd = normalizeLf(fs.readFileSync(targetSkillMd, "utf8"));
+          if (currentMd !== normalizeLf(expectedMd)) {
             warnings.push(`Compiled orchestrator skill skills/${wfId}/SKILL.md is out of date (run \`npm run build\`).`);
           }
         }
       } else {
         fs.mkdirSync(targetSkillDir, { recursive: true });
-        const currentMd = fs.existsSync(targetSkillMd) ? fs.readFileSync(targetSkillMd, "utf8") : "";
-        if (currentMd !== expectedMd) {
+        const currentMd = fs.existsSync(targetSkillMd) ? normalizeLf(fs.readFileSync(targetSkillMd, "utf8")) : "";
+        if (currentMd !== normalizeLf(expectedMd)) {
           fs.writeFileSync(targetSkillMd, expectedMd, "utf8");
         }
       }
@@ -519,6 +530,7 @@ function loadAndValidateWorkflows(manifest, outputSkills, validCategories, warni
 
 function main() {
   const manifest = readJson(MANIFEST_PATH);
+  const cliCommand = getCliCommand(manifest);
   if (!manifest) {
     console.error("Missing manifest.json");
     process.exit(1);
@@ -781,7 +793,7 @@ function main() {
     owner: manifest.owner,
     repo: manifest.repo,
     repoUrl: `https://github.com/${manifest.repo}`,
-    installCommand: `npx -y github:${manifest.repo}`,
+    installCommand: cliCommand,
     stats: {
       totalSources: outputSources.length,
       totalSkills: outputSkills.length,
@@ -819,9 +831,9 @@ function main() {
     })),
   });
 
-  const prevReadme = fs.existsSync(README_PATH) ? fs.readFileSync(README_PATH, "utf8") : "";
+  const prevReadme = fs.existsSync(README_PATH) ? normalizeLf(fs.readFileSync(README_PATH, "utf8")) : "";
   const indexChanged = JSON.stringify(stripVolatile(prevIndex)) !== JSON.stringify(stripVolatile(indexData));
-  const readmeChanged = prevReadme !== nextReadme;
+  const readmeChanged = prevReadme !== normalizeLf(nextReadme);
 
   if (!indexChanged && !readmeChanged) {
     console.log(
@@ -860,14 +872,15 @@ function generateReadme(data) {
   lines.push("");
   lines.push("```bash");
   lines.push("# One command — guides you through Install/Remove -> Project/Global -> By Author / By Category / By Workflow -> Agents");
-  lines.push(`npx -y github:${data.repo}`);
+  const installCmd = data.installCommand || `npx -y github:${data.repo}`;
+  lines.push(installCmd);
   lines.push("");
   lines.push("# Or jump straight to a workflow (installs its upstream skills + /workflow playbook + MCP setup)");
-  lines.push(`npx -y github:${data.repo} --workflow create-a-design-system`);
+  lines.push(`${installCmd} --workflow create-a-design-system`);
   lines.push("```");
   lines.push("");
   lines.push(
-    `> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running \`npx -y github:${data.repo}\` lets you pick authors, categories, or end-to-end workflows, then executes each author's own \`npx skills add <upstream>\` command so lockfiles, plugins, and updates stay native.`
+    `> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running \`${installCmd}\` lets you pick authors, categories, or end-to-end workflows, then executes each author's own \`npx skills add <upstream>\` command so lockfiles, plugins, and updates stay native.`
   );
   lines.push("");
 

@@ -2,8 +2,8 @@
 /**
  * Interactive upstream-first installer & uninstaller for Tony Ethera's Agent Skills Library.
  * Run via:
- *   npx -y github:tonyethera/skills         (install)
- *   npx -y github:tonyethera/skills remove  (uninstall installed groups or skills)
+ *   npx ethera-skills         (install)
+ *   npx ethera-skills remove  (uninstall installed groups or skills)
  *
  * - Auto-fetches latest skills.json from GitHub (2s timeout, falls back to local bundle)
  * - Groups multi-skill sources in manifest order (Authors -> Companies -> Standalone)
@@ -116,8 +116,8 @@ function printHelp() {
   console.log(`${paint(C.bold, "tonyethera/skills")} — Interactive upstream agent skills & workflows installer
 
 ${paint(C.bold, "Usage:")}
-  npx -y github:tonyethera/skills
-  npx -y github:tonyethera/skills --workflow create-a-design-system
+  npx ethera-skills
+  npx ethera-skills --workflow create-a-design-system
 
   Walks you through: Action (Install / Remove) → Scope (Project / Global) →
   Browse by (Author / Category / Workflow) → Picker → Agents → Workflow MCPs.
@@ -1599,6 +1599,35 @@ function collectWorkflowDeps(workflows) {
   return [...byId.values()];
 }
 
+function resolveWindowsNpxCli() {
+  const candidates = [
+    path.join(path.dirname(process.execPath), "node_modules", "npm", "bin", "npx-cli.js"),
+    process.env.npm_execpath
+      ? path.join(path.dirname(process.env.npm_execpath), "npx-cli.js")
+      : null,
+  ].filter(Boolean);
+  for (const candidate of candidates) {
+    if (fs.existsSync(candidate)) return candidate;
+  }
+  return null;
+}
+
+function runNpx(args) {
+  if (process.platform === "win32") {
+    const npxCli = resolveWindowsNpxCli();
+    if (npxCli) {
+      return spawnSync(process.execPath, [npxCli, ...args], { stdio: "inherit" });
+    }
+    return spawnSync("cmd.exe", ["/d", "/s", "/c", "npx", ...args], { stdio: "inherit" });
+  }
+  return spawnSync("npx", args, { stdio: "inherit" });
+}
+
+function formatSpawnFailure(res) {
+  if (res.error) return res.error.message;
+  return `exit ${res.status ?? 1}`;
+}
+
 function checkRuntimeDep(dep) {
   try {
     const res = spawnSync(dep.check, { shell: true, stdio: "ignore" });
@@ -1748,10 +1777,9 @@ async function runRemoveMode(catalog, opts) {
     return;
   }
 
-  const npxCmd = process.platform === "win32" ? "npx.cmd" : "npx";
-  const res = spawnSync(npxCmd, args, { stdio: "inherit" });
+  const res = runNpx(args);
   if (res.status !== 0) {
-    console.error(paint(C.red, `Failed removing skills (exit ${res.status ?? 1}).`));
+    console.error(paint(C.red, `Failed removing skills (${formatSpawnFailure(res)}).`));
     process.exit(res.status ?? 1);
   }
   console.log("");
@@ -1790,7 +1818,7 @@ async function main() {
     return;
   }
 
-  // Direct workflow install path: `npx -y github:tonyethera/skills --workflow <slug>`
+  // Direct workflow install path: `npx ethera-skills --workflow <slug>`
   if (opts.workflow) {
     const wf = (catalog.workflows || []).find(
       (w) => w.id.toLowerCase() === opts.workflow.toLowerCase()
@@ -1858,7 +1886,6 @@ async function main() {
     }
 
     console.log("");
-    const npxCmd = process.platform === "win32" ? "npx.cmd" : "npx";
     let failures = 0;
     for (let i = 0; i < plans.length; i++) {
       const plan = plans[i];
@@ -1866,10 +1893,10 @@ async function main() {
         paint(C.bold, `[${i + 1}/${plans.length}] ${plan.source.name}`) +
           paint(C.dim, ` (${plan.pickedCount} skill${plan.pickedCount === 1 ? "" : "s"})`)
       );
-      const res = spawnSync(npxCmd, plan.args, { stdio: "inherit" });
+      const res = runNpx(plan.args);
       if (res.status !== 0) {
         failures++;
-        console.error(paint(C.red, `Failed installing from ${plan.source.name} (exit ${res.status ?? 1}).`));
+        console.error(paint(C.red, `Failed installing from ${plan.source.name} (${formatSpawnFailure(res)}).`));
       }
       console.log("");
     }
@@ -1974,16 +2001,15 @@ async function main() {
     return;
   }
 
-  const npxCmd = process.platform === "win32" ? "npx.cmd" : "npx";
   let failures = 0;
 
   for (let i = 0; i < plans.length; i++) {
     const plan = plans[i];
     console.log(paint(C.bold, `[${i + 1}/${plans.length}] ${plan.source.name}`) + paint(C.dim, ` (${plan.pickedCount} skill${plan.pickedCount === 1 ? "" : "s"})`));
-    const res = spawnSync(npxCmd, plan.args, { stdio: "inherit" });
+    const res = runNpx(plan.args);
     if (res.status !== 0) {
       failures++;
-      console.error(paint(C.red, `Failed installing from ${plan.source.name} (exit ${res.status ?? 1}).`));
+      console.error(paint(C.red, `Failed installing from ${plan.source.name} (${formatSpawnFailure(res)}).`));
     }
     console.log("");
   }

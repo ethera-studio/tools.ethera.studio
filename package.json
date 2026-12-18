@@ -1,9 +1,33 @@
 {
-  "name": "@tonyethera/skills",
+  "name": "ethera-skills",
   "version": "2.0.0",
   "type": "module",
-  "description": "Tony Ethera's curated agent skills catalog & interactive installer — runs each author's upstream install command via npx -y github:tonyethera/skills.",
-  "bin": "./bin/cli.mjs",
+  "description": "Tony Ethera's curated agent skills catalog & interactive installer — runs each author's upstream install command via npx ethera-skills.",
+  "license": "MIT",
+  "author": "Tony Ethera",
+  "homepage": "https://github.com/tonyethera/skills#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tonyethera/skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tonyethera/skills/issues"
+  },
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "cursor",
+    "codex",
+    "antigravity",
+    "opencode",
+    "cli"
+  ],
+  "bin": {
+    "ethera-skills": "./bin/cli.mjs",
+    "ethera": "./bin/cli.mjs"
+  },
   "files": [
     "bin/cli.mjs",
     "skills.json",
