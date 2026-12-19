@@ -1,17 +1,17 @@
 {
   "name": "ethera-skills",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "type": "module",
   "description": "Tony Ethera's curated agent skills catalog & interactive installer — runs each author's upstream install command via npx ethera-skills.",
   "license": "MIT",
   "author": "Tony Ethera",
-  "homepage": "https://github.com/tonyethera/skills#readme",
+  "homepage": "https://github.com/ethera-studio/tools.ethera.studio#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tonyethera/skills.git"
+    "url": "git+https://github.com/ethera-studio/tools.ethera.studio.git"
   },
   "bugs": {
-    "url": "https://github.com/tonyethera/skills/issues"
+    "url": "https://github.com/ethera-studio/tools.ethera.studio/issues"
   },
   "keywords": [
     "skills",

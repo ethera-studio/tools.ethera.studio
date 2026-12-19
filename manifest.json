@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/manifest.schema.json",
-  "owner": "tonyethera",
-  "repo": "tonyethera/skills",
+  "owner": "ethera-studio",
+  "repo": "ethera-studio/tools.ethera.studio",
   "categories": [
     "Design & UI",
     "Video & Motion",
@@ -1888,7 +1888,7 @@
       "kind": "skill",
       "repo": "lukilabs/beautiful-mermaid",
       "url": "https://github.com/lukilabs/beautiful-mermaid",
-      "installTarget": "tonyethera/skills",
+      "installTarget": "ethera-studio/tools.ethera.studio",
       "license": "MIT",
       "tag": "Design",
       "category": "Diagrams & Research",

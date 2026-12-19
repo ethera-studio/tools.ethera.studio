@@ -23,7 +23,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SKILLS_JSON_PATH = path.resolve(__dirname, "..", "skills.json");
-const RAW_SKILLS_URL = "https://raw.githubusercontent.com/tonyethera/skills/refs/heads/main/skills.json";
+const RAW_SKILLS_URL = "https://raw.githubusercontent.com/ethera-studio/tools.ethera.studio/refs/heads/main/skills.json";
 
 const C = {
   reset: "\x1b[0m",
@@ -113,7 +113,7 @@ function parseArgs(argv) {
 
 function printHelp() {
   showLogo();
-  console.log(`${paint(C.bold, "tonyethera/skills")} — Interactive upstream agent skills & workflows installer
+  console.log(`${paint(C.bold, "ethera-studio/tools.ethera.studio")} — Interactive upstream agent skills & workflows installer
 
 ${paint(C.bold, "Usage:")}
   npx ethera-skills
@@ -326,7 +326,7 @@ function buildAuthorGroups(catalog) {
       source: {
         id: "ethera",
         name: "Ethera",
-        installCommand: `npx skills add ${catalog.repo || "tonyethera/skills"} --skill <name>`,
+        installCommand: `npx skills add ${catalog.repo || "ethera-studio/tools.ethera.studio"} --skill <name>`,
       },
       items: etheraItems,
     });
@@ -567,8 +567,8 @@ function resolveInstalledMatches(catalog, scan) {
         sourceName: originLabel,
         category: "Unindexed / Local",
         description: lockEntry?.source
-          ? `Installed from ${lockEntry.source} (not in tonyethera/skills).`
-          : "Locally installed skill (not in tonyethera/skills).",
+          ? `Installed from ${lockEntry.source} (not in ethera-studio/tools.ethera.studio).`
+          : "Locally installed skill (not in ethera-studio/tools.ethera.studio).",
         source: null,
         displayLabel: `${name} ${paint(C.dim, `(${originLabel})`)}`,
         searchText: `${name} ${originLabel} unindexed local`.toLowerCase(),
@@ -606,7 +606,7 @@ function buildInstalledGroups(catalog, scan) {
       out.push({
         id: "__unindexed__",
         label: "Unindexed / Local",
-        description: "Installed skills not listed in tonyethera/skills (safe to remove via npx skills remove).",
+        description: "Installed skills not listed in ethera-studio/tools.ethera.studio (safe to remove via npx skills remove).",
         source: null,
         items: unindexedItems,
       });
@@ -641,7 +641,7 @@ function printList(catalog, groups, view, headerMeta = null) {
     (view === "workflow"
       ? `${wfCount} workflow${wfCount === 1 ? "" : "s"} · ${catalog.stats.totalSkills} skills${viewTag}`
       : `${catalog.stats.totalSources} sources · ${catalog.stats.totalSkills} skills${viewTag}`);
-  console.log(`\n${paint(C.bold, "tonyethera/skills")} ${paint(C.dim, `(${summary})`)}\n`);
+  console.log(`\n${paint(C.bold, "ethera-studio/tools.ethera.studio")} ${paint(C.dim, `(${summary})`)}\n`);
   if (!groups.length) {
     console.log(paint(C.dim, view === "workflow" ? "No workflows found." : "No skills found."));
     return;
@@ -792,8 +792,8 @@ function runPicker(groupsByView, totalSkills, pickerOpts = {}) {
           : `${authorTab} ${paint(C.dim, "/")} ${categoryTab}`;
         const scopeTag = scope ? ` (${scope === "global" ? "Global" : "Project"})` : "";
         const titleBrand = isRemove
-          ? `${paint(C.bold, "tonyethera/skills")} ${paint(C.red, paint(C.bold, `remove${scopeTag}`))}`
-          : `${paint(C.bold, "tonyethera/skills")}${scopeTag ? paint(C.dim, scopeTag) : ""}`;
+          ? `${paint(C.bold, "ethera-studio/tools.ethera.studio")} ${paint(C.red, paint(C.bold, `remove${scopeTag}`))}`
+          : `${paint(C.bold, "ethera-studio/tools.ethera.studio")}${scopeTag ? paint(C.dim, scopeTag) : ""}`;
         const diamond = isRemove ? paint(C.red, "◆") : paint(C.cyan, "◆");
         const actionVerb = isRemove ? "remove" : "install";
         lines.push(
@@ -1101,7 +1101,7 @@ function promptSelect({ title, submitPrefix, choices, defaultIdx = 0 }) {
 
 function promptAction() {
   return promptSelect({
-    title: "tonyethera/skills — What do you want to do?",
+    title: "ethera-studio/tools.ethera.studio — What do you want to do?",
     submitPrefix: "Action",
     choices: [
       { value: "install", label: "Install", hint: "browse and install skills from upstream repos" },
@@ -1255,7 +1255,7 @@ function buildAuthorPlans(catalog, selectedSet, opts) {
     const target = src.installTarget || src.repo;
     const args = ["--yes", "skills", "add", target];
 
-    // Never pass `--skill *` for local tonyethera/skills sources so unrelated local skills/playbooks aren't swept in
+    // Never pass `--skill *` for local ethera-studio/tools.ethera.studio sources so unrelated local skills/playbooks aren't swept in
     if (allInSource && !isLocalSource) {
       args.push("--skill", "*");
     } else {
@@ -1289,7 +1289,7 @@ function buildAuthorPlans(catalog, selectedSet, opts) {
     }
   }
   if (pickedWorkflowPlaybooks.length) {
-    const target = catalog.repo || "tonyethera/skills";
+    const target = catalog.repo || "ethera-studio/tools.ethera.studio";
     const args = ["--yes", "skills", "add", target, "--skill", ...pickedWorkflowPlaybooks.map((w) => w.id)];
     if (opts.scope === "global") args.push("-g");
     else if (opts.scope === "project") args.push("-p");
