@@ -2,7 +2,7 @@
 
 > Running collection of the agent skills, plugins, directories, and UI libraries I use across design engineering, architecture, and shipping software — live at [tony.ethera.studio/#stack](https://tony.ethera.studio/#stack).
 
-**39 sources** · **339 skills** · **4 workflows** · **4 MCPs** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
+**40 sources** · **345 skills** · **4 workflows** · **4 MCPs** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
@@ -32,6 +32,7 @@ npx ethera-skills --workflow create-a-design-system
 | [**Matt Pocock**](https://github.com/mattpocock/skills) | Planning & SDLC | Composable planning, domain modeling, TDD, and PR review skills. | Requirements are fuzzy or architecture needs alignment before coding. |
 | [**Addy Osmani**](https://github.com/addyosmani/agent-skills) | Planning & SDLC | Full 6-stage SDLC (Define → Ship) with reviewer personas and checklists. | Production builds needing strict specs, security hardening, and web perf. |
 | [**Lauren Tan Pstack**](https://github.com/cursor/plugins/tree/main/pstack) | Planning & SDLC | Evidence-first engineering, verification, and adversarial multi-model review. | Bugs are gnarly, migrations are risky, or agents need hard runtime proof. |
+| [**Michael Shimeles (rstack)**](https://github.com/michaelshimeles/rstack) | Planning & SDLC | Worktree feature isolation, service-layer code structure, evidence-driven testing, visual before/after diffs, and Greptile PR review loops. | Shipping features in isolated worktrees with evidence-backed testing, visual proof, and bounded Greptile review loops. |
 | [**Emil Kowalski**](https://github.com/emilkowalski/skills) | Design & UI | Design engineering craft, spring physics, touch gestures, and animation restraint. | Polishing web or mobile UIs so transitions and interactions feel tactile. |
 | [**ibelick**](https://github.com/ibelick/skills) | Design & UI | Taste extraction, UI audits, spatial canvases, product media, and a11y/SEO fixes. | Translating visual references into code or auditing UI taste and motion perf. |
 | [**Jakub Krehel**](https://github.com/jakubkrehel/skills) | Design & UI | Modular interface craft covering UI surfaces, motion, typography, OKLCH color, and a11y. | Polishing optical alignment, type scales, OKLCH palettes, and responsive interface craft. |

@@ -638,6 +638,89 @@
       "autoClassify": true
     },
     {
+      "id": "rstack",
+      "name": "Michael Shimeles (rstack)",
+      "kind": "skill-repo",
+      "repo": "michaelshimeles/rstack",
+      "branch": "main",
+      "license": "MIT",
+      "tag": "SDLC",
+      "category": "Planning & SDLC",
+      "labels": [
+        "sdlc",
+        "worktrees",
+        "testing",
+        "review"
+      ],
+      "description": "Worktree feature isolation, service-layer code structure, evidence-driven testing, visual before/after diffs, and Greptile PR review loops.",
+      "whenToUse": "Shipping features in isolated worktrees with evidence-backed testing, visual proof, and bounded Greptile review loops.",
+      "sync": "index",
+      "include": "*",
+      "exclude": [
+        "unslop"
+      ],
+      "skills": {
+        "new-feature": {
+          "tag": "SDLC",
+          "category": "Planning & SDLC",
+          "labels": [
+            "git",
+            "worktrees"
+          ],
+          "description": "Isolate repository edits in a fresh Git worktree and branch from origin/main before starting a feature, fix, or doc change."
+        },
+        "code-structure": {
+          "tag": "Architecture",
+          "category": "Engineering & Architecture",
+          "labels": [
+            "architecture",
+            "service-layer"
+          ],
+          "description": "Separate orchestrating actions from shared domain services to keep multi-flow operational logic clean and deduplicated."
+        },
+        "evidence-driven-testing": {
+          "tag": "Testing",
+          "category": "Testing, Debug & Review",
+          "labels": [
+            "testing",
+            "verification",
+            "proof"
+          ],
+          "description": "Verify runtime behavior hands-on with screen recordings, structured assertions, screenshots, or measured probes before claiming done."
+        },
+        "before-and-after": {
+          "tag": "Review",
+          "category": "Testing, Debug & Review",
+          "labels": [
+            "screenshots",
+            "visual-diff",
+            "pr"
+          ],
+          "description": "Capture before/after screenshots of web pages or UI elements for side-by-side visual PR verification."
+        },
+        "greploop": {
+          "tag": "Review",
+          "category": "Testing, Debug & Review",
+          "labels": [
+            "code-review",
+            "greptile",
+            "pr"
+          ],
+          "description": "Address Greptile PR/MR feedback through bounded review-and-fix cycles."
+        },
+        "greploop-apps": {
+          "tag": "Review",
+          "category": "Testing, Debug & Review",
+          "labels": [
+            "code-review",
+            "greptile",
+            "pr"
+          ],
+          "description": "Run the Greptile review loop with the @greptile-apps trigger for large PRs."
+        }
+      }
+    },
+    {
       "id": "emilkowalski",
       "name": "Emil Kowalski",
       "kind": "skill-repo",
