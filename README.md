@@ -2,28 +2,16 @@
 
 > Running collection of the agent skills, plugins, directories, and UI libraries I use across design engineering, architecture, and shipping software — live at [tony.ethera.studio/#stack](https://tony.ethera.studio/#stack).
 
-**40 sources** · **345 skills** · **4 workflows** · **4 MCPs** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
+**41 sources** · **355 skills** · **4 MCPs** · **6 directories** · **25 UI libraries** · Machine-readable index: [`skills.json`](./skills.json)
 
 ## Quick Install
 
 ```bash
-# One command — guides you through Install/Remove -> Project/Global -> By Author / By Category / By Workflow -> Agents
+# One command — guides you through Install/Remove -> Project/Global -> By Author / By Category -> Agents
 npx ethera-skills
-
-# Or jump straight to a workflow (installs its upstream skills + /workflow playbook + MCP setup)
-npx ethera-skills --workflow create-a-design-system
 ```
 
-> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running `npx ethera-skills` lets you pick authors, categories, or end-to-end workflows, then executes each author's own `npx skills add <upstream>` command so lockfiles, plugins, and updates stay native.
-
-## Workflows
-
-| Workflow | Category | Stack | Install |
-| --- | --- | --- | --- |
-| [**How I Create a Design System**](./workflows/create-a-design-system/WORKFLOW.md) | Design & UI | 6 skills + `/create-a-design-system` + 2 MCPs | `npx ethera-skills --workflow create-a-design-system` |
-| [**How I Reduce a Busy AI UI into Core Components**](./workflows/refine-ui/WORKFLOW.md) | Design & UI | 7 skills + `/refine-ui` + 1 MCP | `npx ethera-skills --workflow refine-ui` |
-| [**Deslop & Strip AI UI Noise**](./workflows/refine-ui-deslop/WORKFLOW.md) | Design & UI | 5 skills + `/refine-ui-deslop` + 1 MCP | `npx ethera-skills --workflow refine-ui-deslop` |
-| [**Fast In-App UI Cleanup (Jakub Trio)**](./workflows/refine-ui-fast/WORKFLOW.md) | Design & UI | 3 skills + `/refine-ui-fast` + 1 MCP | `npx ethera-skills --workflow refine-ui-fast` |
+> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running `npx ethera-skills` lets you pick authors or categories, then executes each author's own `npx skills add <upstream>` command so lockfiles, plugins, and updates stay native.
 
 ## Sources
 
@@ -33,6 +21,7 @@ npx ethera-skills --workflow create-a-design-system
 | [**Addy Osmani**](https://github.com/addyosmani/agent-skills) | Planning & SDLC | Full 6-stage SDLC (Define → Ship) with reviewer personas and checklists. | Production builds needing strict specs, security hardening, and web perf. |
 | [**Lauren Tan Pstack**](https://github.com/cursor/plugins/tree/main/pstack) | Planning & SDLC | Evidence-first engineering, verification, and adversarial multi-model review. | Bugs are gnarly, migrations are risky, or agents need hard runtime proof. |
 | [**Michael Shimeles (rstack)**](https://github.com/michaelshimeles/rstack) | Planning & SDLC | Worktree feature isolation, service-layer code structure, evidence-driven testing, visual before/after diffs, and Greptile PR review loops. | Shipping features in isolated worktrees with evidence-backed testing, visual proof, and bounded Greptile review loops. |
+| [**Theo Browne (tstack)**](https://github.com/t3dotgg/tstack) | Planning & SDLC | Autonomous PR shipping, multi-model council review, CI babysitting, stale branch modernization, and thread handoffs for Claude Code, Codex, and T3 Code. | End-to-end PR shipping (full send / full stop), cross-provider multi-model reviews, CI monitoring, or taking over and rebasing stale PRs. |
 | [**Emil Kowalski**](https://github.com/emilkowalski/skills) | Design & UI | Design engineering craft, spring physics, touch gestures, and animation restraint. | Polishing web or mobile UIs so transitions and interactions feel tactile. |
 | [**ibelick**](https://github.com/ibelick/skills) | Design & UI | Taste extraction, UI audits, spatial canvases, product media, and a11y/SEO fixes. | Translating visual references into code or auditing UI taste and motion perf. |
 | [**Jakub Krehel**](https://github.com/jakubkrehel/skills) | Design & UI | Modular interface craft covering UI surfaces, motion, typography, OKLCH color, and a11y. | Polishing optical alignment, type scales, OKLCH palettes, and responsive interface craft. |

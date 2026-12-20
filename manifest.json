@@ -721,6 +721,129 @@
       }
     },
     {
+      "id": "tstack",
+      "name": "Theo Browne (tstack)",
+      "kind": "skill-repo",
+      "repo": "t3dotgg/tstack",
+      "branch": "main",
+      "subdir": "skills",
+      "license": "MIT",
+      "tag": "SDLC",
+      "category": "Planning & SDLC",
+      "labels": [
+        "sdlc",
+        "pr",
+        "review",
+        "multi-model"
+      ],
+      "description": "Autonomous PR shipping, multi-model council review, CI babysitting, stale branch modernization, and thread handoffs for Claude Code, Codex, and T3 Code.",
+      "whenToUse": "End-to-end PR shipping (full send / full stop), cross-provider multi-model reviews, CI monitoring, or taking over and rebasing stale PRs.",
+      "sync": "index",
+      "include": "*",
+      "skills": {
+        "full-send": {
+          "tag": "SDLC",
+          "category": "Planning & SDLC",
+          "labels": [
+            "pr",
+            "automation",
+            "shipping"
+          ],
+          "description": "Take a change end-to-end to a merged PR unattended: prove it, review it, file it, babysit CI, and merge it."
+        },
+        "full-stop": {
+          "tag": "SDLC",
+          "category": "Planning & SDLC",
+          "labels": [
+            "pr",
+            "automation",
+            "shipping"
+          ],
+          "description": "Run the full-send workflow end-to-end but pause when the PR is ready for human merge approval."
+        },
+        "council": {
+          "tag": "Review",
+          "category": "Testing, Debug & Review",
+          "labels": [
+            "multi-model",
+            "code-review",
+            "pr"
+          ],
+          "description": "Run parallel code reviews across three flagship models from different providers and loop until they reach consensus."
+        },
+        "sol-loop": {
+          "tag": "Review",
+          "category": "Testing, Debug & Review",
+          "labels": [
+            "multi-model",
+            "code-review",
+            "pr"
+          ],
+          "description": "Iterate a code diff with a second model reviewer in a loop until both agents agree with minimal scope creep."
+        },
+        "file-pr": {
+          "tag": "PR",
+          "category": "Planning & SDLC",
+          "labels": [
+            "pr",
+            "git",
+            "github"
+          ],
+          "description": "Open a concise pull request that leads with the problem instead of an inventory of diff lines."
+        },
+        "babysit-pr": {
+          "tag": "PR",
+          "category": "Testing, Debug & Review",
+          "labels": [
+            "pr",
+            "ci",
+            "review"
+          ],
+          "description": "Watch an open PR through CI checks and automated review bots, fixing real findings and explaining false positives."
+        },
+        "takeover": {
+          "tag": "SDLC",
+          "category": "Planning & SDLC",
+          "labels": [
+            "pr",
+            "handoff",
+            "git"
+          ],
+          "description": "Take over an existing PR, branch, or stalled agent thread to finish the goal while keeping original author credit."
+        },
+        "modernize": {
+          "tag": "SDLC",
+          "category": "Planning & SDLC",
+          "labels": [
+            "pr",
+            "rebase",
+            "git"
+          ],
+          "description": "Evaluate whether an old PR still belongs and rebase or update it around its current intent."
+        },
+        "catch-up": {
+          "tag": "SDLC",
+          "category": "Planning & SDLC",
+          "labels": [
+            "threads",
+            "cleanup",
+            "pr"
+          ],
+          "description": "Bring a stale thread back into flow by dropping obsolete work or modernizing active branches with a concise status."
+        },
+        "leaving-pr-comments": {
+          "tag": "Writing",
+          "category": "Writing & Notes",
+          "labels": [
+            "pr",
+            "github",
+            "writing"
+          ],
+          "description": "Format agent-authored GitHub PR comments with a clear attribution callout when posting on the user's behalf."
+        }
+      }
+    },
+    {
       "id": "emilkowalski",
       "name": "Emil Kowalski",
       "kind": "skill-repo",

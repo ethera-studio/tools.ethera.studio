@@ -864,23 +864,34 @@ function generateReadme(data) {
     "> Running collection of the agent skills, plugins, directories, and UI libraries I use across design engineering, architecture, and shipping software — live at [tony.ethera.studio/#stack](https://tony.ethera.studio/#stack)."
   );
   lines.push("");
+  const hasWorkflows = Boolean(data.workflows && data.workflows.length);
+  const workflowStat = hasWorkflows
+    ? ` · **${data.stats.totalWorkflows} workflow${data.stats.totalWorkflows === 1 ? "" : "s"}**`
+    : "";
   lines.push(
-    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} skills** · **${data.stats.totalWorkflows || 0} workflow${(data.stats.totalWorkflows || 0) === 1 ? "" : "s"}** · **${data.stats.totalMcps || 0} MCPs** · **${data.stats.totalDirectories} directories** · **${data.stats.totalUiLibraries} UI libraries** · Machine-readable index: [\`skills.json\`](./skills.json)`
+    `**${data.stats.totalSources} sources** · **${data.stats.totalSkills} skills**${workflowStat} · **${data.stats.totalMcps || 0} MCPs** · **${data.stats.totalDirectories} directories** · **${data.stats.totalUiLibraries} UI libraries** · Machine-readable index: [\`skills.json\`](./skills.json)`
   );
   lines.push("");
   lines.push("## Quick Install");
   lines.push("");
   lines.push("```bash");
-  lines.push("# One command — guides you through Install/Remove -> Project/Global -> By Author / By Category / By Workflow -> Agents");
   const installCmd = data.installCommand || `npx -y github:${data.repo}`;
-  lines.push(installCmd);
-  lines.push("");
-  lines.push("# Or jump straight to a workflow (installs its upstream skills + /workflow playbook + MCP setup)");
-  lines.push(`${installCmd} --workflow create-a-design-system`);
+  if (hasWorkflows) {
+    lines.push("# One command — guides you through Install/Remove -> Project/Global -> By Author / By Category / By Workflow -> Agents");
+    lines.push(installCmd);
+    lines.push("");
+    lines.push("# Or jump straight to a workflow (installs its upstream skills + /workflow playbook + MCP setup)");
+    lines.push(`${installCmd} --workflow ${data.workflows[0].id}`);
+  } else {
+    lines.push("# One command — guides you through Install/Remove -> Project/Global -> By Author / By Category -> Agents");
+    lines.push(installCmd);
+  }
   lines.push("```");
   lines.push("");
   lines.push(
-    `> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running \`${installCmd}\` lets you pick authors, categories, or end-to-end workflows, then executes each author's own \`npx skills add <upstream>\` command so lockfiles, plugins, and updates stay native.`
+    hasWorkflows
+      ? `> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running \`${installCmd}\` lets you pick authors, categories, or end-to-end workflows, then executes each author's own \`npx skills add <upstream>\` command so lockfiles, plugins, and updates stay native.`
+      : `> **Upstream-first:** Nothing is forked or vendored into a flat directory. Running \`${installCmd}\` lets you pick authors or categories, then executes each author's own \`npx skills add <upstream>\` command so lockfiles, plugins, and updates stay native.`
   );
   lines.push("");
 

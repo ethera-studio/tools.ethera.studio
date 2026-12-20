@@ -113,21 +113,21 @@ function parseArgs(argv) {
 
 function printHelp() {
   showLogo();
-  console.log(`${paint(C.bold, "ethera-studio/tools.ethera.studio")} — Interactive upstream agent skills & workflows installer
+  console.log(`${paint(C.bold, "ethera-studio/tools.ethera.studio")} — Interactive upstream agent skills catalog installer
 
 ${paint(C.bold, "Usage:")}
   npx ethera-skills
-  npx ethera-skills --workflow create-a-design-system
+  npx ethera-skills remove
 
   Walks you through: Action (Install / Remove) → Scope (Project / Global) →
-  Browse by (Author / Category / Workflow) → Picker → Agents → Workflow MCPs.
+  Browse by (Author / Category) → Picker → Agents.
 
 ${paint(C.bold, "Picker controls:")}
   ↑ / ↓               Move cursor
   Tab / → / ←         Expand or collapse group
-  Shift+Tab / Ctrl+G  Cycle between By Author, By Category, and By Workflow
+  Shift+Tab / Ctrl+G  Cycle between By Author and By Category
   Space               Toggle entire group or individual skill
-  Type                Live-filter across all repos, categories, and workflows
+  Type                Live-filter across all repos and categories
   Ctrl+A              Toggle all visible skills
   Enter               Confirm
 
@@ -135,13 +135,10 @@ ${paint(C.bold, "Optional flags (skip prompts):")}
   install / remove      Skip action prompt
   -p / -g               Skip scope prompt (Project / Global)
   --by-author / -c      Skip view prompt (By Author / By Category)
-  -w, --workflow [id]   Open By Workflow view, or jump straight to a workflow slug
-  --no-orchestrator     Skip installing the /<workflow> orchestrator skill
-  --skip-mcp            Skip workflow MCP detection & setup
   -a, --agent <list>    Skip agent prompt (e.g. antigravity cursor opencode)
   --copy / --symlink    Forward placement mode to npx skills add
-  --dry-run             Print upstream commands & MCP config without executing
-  -l, --list            List skills or workflows non-interactively
+  --dry-run             Print upstream commands without executing
+  -l, --list            List skills non-interactively
   --offline             Use bundled skills.json without checking GitHub
   -h, --help            Show help
 `);
@@ -267,7 +264,7 @@ function buildAuthorGroups(catalog) {
           ...sk,
           source: src,
           displayLabel: sk.name,
-          searchText: `${sk.name} ethera tonyethera ${sk.category || ""} ${sk.description || ""}`.toLowerCase(),
+          searchText: `${sk.name} ethera-studio ${sk.category || ""} ${sk.description || ""}`.toLowerCase(),
         });
       }
       continue;
@@ -314,7 +311,7 @@ function buildAuthorGroups(catalog) {
       description: wf.excerpt || wf.title || `Custom Ethera skill (/${wf.id}).`,
       source: null,
       displayLabel: wf.id,
-      searchText: `${wf.id} ${wf.title} ethera tonyethera ${wf.category || ""} ${wf.excerpt || ""}`.toLowerCase(),
+      searchText: `${wf.id} ${wf.title} ethera-studio ${wf.category || ""} ${wf.excerpt || ""}`.toLowerCase(),
     });
   }
 
