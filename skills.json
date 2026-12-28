@@ -1,13 +1,13 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-21T15:44:52.787Z",
+  "generatedAt": "2026-12-28T15:19:01.285Z",
   "owner": "ethera-studio",
   "repo": "ethera-studio/tools.ethera.studio",
   "repoUrl": "https://github.com/ethera-studio/tools.ethera.studio",
   "installCommand": "npx ethera-skills",
   "stats": {
     "totalSources": 41,
-    "totalSkills": 355,
+    "totalSkills": 356,
     "totalWorkflows": 0,
     "totalMcps": 4,
     "totalDirectories": 6,
@@ -21,7 +21,7 @@
       "Diagrams & Research": 15,
       "Video & Motion": 45,
       "Cloud & Infra": 57,
-      "3D, Shaders & Games": 54
+      "3D, Shaders & Games": 55
     },
     "byKind": {
       "skill-repo": 33,
@@ -66,7 +66,7 @@
       "status": "synced",
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "commitDate": "2026-12-19T08:54:59Z",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 39,
       "skillIds": [
         "mattpocock/ask-matt",
@@ -176,7 +176,7 @@
       "status": "synced",
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "commitDate": "2026-12-19T10:46:24-08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 26,
       "skillIds": [
         "addyosmani/accessibility-engineering",
@@ -260,7 +260,7 @@
       "status": "synced",
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "commitDate": "2026-12-20T00:45:42-05:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 60,
       "skillIds": [
         "pstack/architect",
@@ -400,7 +400,8 @@
       "url": "https://github.com/michaelshimeles/rstack",
       "repoUrl": "https://github.com/michaelshimeles/rstack",
       "installTarget": "michaelshimeles/rstack",
-      "installCommand": "npx skills add michaelshimeles/rstack",
+      "installCommand": "npx skills add michaelshimeles/rstack --skill before-and-after code-structure evidence-driven-testing greploop greploop-apps new-feature",
+      "hasExcludedSkills": true,
       "license": "MIT",
       "category": "Planning & SDLC",
       "labels": [
@@ -414,7 +415,7 @@
       "status": "synced",
       "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
       "commitDate": "2026-12-07T20:52:22-05:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 6,
       "skillIds": [
         "rstack/before-and-after",
@@ -460,7 +461,7 @@
       "status": "synced",
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "commitDate": "2026-12-13T21:15:07-08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 10,
       "skillIds": [
         "tstack/babysit-pr",
@@ -512,7 +513,7 @@
       "status": "synced",
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "commitDate": "2026-12-17T16:15:43+01:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 23,
       "skillIds": [
         "emilkowalski/animate",
@@ -590,7 +591,7 @@
       "status": "synced",
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "commitDate": "2026-12-21T11:58:07+01:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 16,
       "skillIds": [
         "ibelick/baseline-ui",
@@ -656,7 +657,7 @@
       "status": "synced",
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "commitDate": "2026-12-19T15:47:54+01:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 17,
       "skillIds": [
         "jakubkrehel/afk",
@@ -723,7 +724,7 @@
       "status": "synced",
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "commitDate": "2026-12-21T13:08:17Z",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 29,
       "skillIds": [
         "aws/amazon-bedrock",
@@ -814,7 +815,7 @@
       "status": "synced",
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "commitDate": "2026-12-17T15:34:57-03:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 25,
       "skillIds": [
         "cloudflare/agents-sdk",
@@ -896,7 +897,7 @@
       "status": "synced",
       "commitSha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "commitDate": "2026-10-02T14:34:48+02:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 2,
       "skillIds": [
         "supabase/supabase",
@@ -932,7 +933,7 @@
       "status": "synced",
       "commitSha": "a4064f24f16d856f74d4183abacb876533776c82",
       "commitDate": "2026-12-16T11:20:09-08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "railway/use-railway"
@@ -966,7 +967,7 @@
       "status": "synced",
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "commitDate": "2026-12-14T09:50:54-08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 7,
       "skillIds": [
         "obsidian/defuddle",
@@ -1011,7 +1012,7 @@
       "status": "synced",
       "commitSha": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
       "commitDate": "2026-11-30T10:10:45-05:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "janestreet/socratic-tutor"
@@ -1046,7 +1047,7 @@
       "status": "synced",
       "commitSha": "be16513362a8c8c6869e6a1d74d9a99231210c8f",
       "commitDate": "2026-12-20T21:14:43-08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "monid/monid"
@@ -1081,7 +1082,7 @@
       "status": "synced",
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "commitDate": "2026-12-21T16:11:14+01:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 14,
       "skillIds": [
         "remotion/remotion-best-practices",
@@ -1142,7 +1143,7 @@
       "status": "synced",
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "commitDate": "2026-12-21T11:38:36Z",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 10,
       "skillIds": [
         "hyperframes/agent-wrapped",
@@ -1194,7 +1195,7 @@
       "status": "synced",
       "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
       "commitDate": "2026-11-13T17:50:35-03:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 2,
       "skillIds": [
         "hairline/hairline-adopt",
@@ -1230,7 +1231,7 @@
       "status": "synced",
       "commitSha": "c3454dfdb720861f8baa34c1b41eb44f1a16f44a",
       "commitDate": "2026-12-21T14:59:22Z",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "rea/reverse-engineer-anything"
@@ -1265,7 +1266,7 @@
       "status": "synced",
       "commitSha": "951275620a906f2aa16bd071af1c50aecc89be0d",
       "commitDate": "2026-12-18T18:03:35-08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "rea-video/rea-video"
@@ -1300,7 +1301,7 @@
       "status": "synced",
       "commitSha": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
       "commitDate": "2026-11-01T13:13:09-08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "show-me/show-me"
@@ -1335,7 +1336,7 @@
       "status": "synced",
       "commitSha": "916b21212eac7ed002d00ef5dd12695099775521",
       "commitDate": "2026-11-25T16:24:41-07:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "visual-explainer/visual-explainer"
@@ -1371,7 +1372,7 @@
       "status": "local",
       "commitSha": null,
       "commitDate": null,
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "beautiful-mermaid/beautiful-mermaid"
@@ -1406,7 +1407,7 @@
       "status": "synced",
       "commitSha": "299140fafd08df55a9c234e610c3f64af3f45531",
       "commitDate": "2026-11-04T19:24:25-08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "stageshow/stageshow"
@@ -1441,7 +1442,7 @@
       "status": "synced",
       "commitSha": "9e92d677c1c4b971c13f492d62d81a3de7d27442",
       "commitDate": "2026-12-07T16:44:52+03:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "logo-design/logo-design"
@@ -1476,7 +1477,7 @@
       "status": "synced",
       "commitSha": "da41f91f2d72e467571eb4332a8c0d113279b795",
       "commitDate": "2026-12-09T18:07:55-05:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "icon-design/icon-design"
@@ -1511,7 +1512,7 @@
       "status": "synced",
       "commitSha": "6b5b79a60355a65126fede68501b22306bfc43be",
       "commitDate": "2026-12-14T14:37:05+03:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "shaders/shader-art-coding"
@@ -1546,7 +1547,7 @@
       "status": "synced",
       "commitSha": "8769b7d4191088a94448294d7bd28ae84d34906c",
       "commitDate": "2026-11-25T14:53:29+01:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "inkworks/inkworks"
@@ -1581,7 +1582,7 @@
       "status": "synced",
       "commitSha": "47d114553590e635e307c5e730adf52bfeeb77f6",
       "commitDate": "2026-12-16T22:22:10-08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "reav/reav"
@@ -1616,7 +1617,7 @@
       "status": "synced",
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "commitDate": "2026-12-20T22:59:31-05:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 9,
       "skillIds": [
         "text-to-cad/cad",
@@ -1667,7 +1668,7 @@
       "status": "synced",
       "commitSha": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
       "commitDate": "2026-12-20T08:34:56+05:30",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "papercraft/papercraft"
@@ -1702,7 +1703,7 @@
       "status": "synced",
       "commitSha": "8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac",
       "commitDate": "2026-12-19T21:40:34+05:30",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "pixelcore/pixelcore"
@@ -1737,7 +1738,7 @@
       "status": "synced",
       "commitSha": "d375859b6950fd9b33c91dbf69a991bbf1e4a784",
       "commitDate": "2026-12-17T23:12:34Z",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "sprite-stacking/sprite-stacking"
@@ -1772,7 +1773,7 @@
       "status": "synced",
       "commitSha": "510bd644e88d37a40a0143e8c926ad989f60da32",
       "commitDate": "2026-11-04T20:01:49+08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "living-ascii/living-ascii"
@@ -1807,7 +1808,7 @@
       "status": "synced",
       "commitSha": "97cabb3a2703d4793ac7ae94aba950fd8318267a",
       "commitDate": "2026-12-10T18:16:11+02:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "threejs-cinematic/threejs-cinematic-scenes"
@@ -1842,7 +1843,7 @@
       "status": "synced",
       "commitSha": "cbf73ce6deeb043cf1d735b2a4fe6610bddb541e",
       "commitDate": "2026-12-17T15:24:28-05:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "splat-walkthrough/splat-walkthrough"
@@ -1877,7 +1878,7 @@
       "status": "synced",
       "commitSha": "7c471f0a7ec0d88ec7037985774c2dbe4e400078",
       "commitDate": "2026-11-09T15:54:05Z",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "sketch-to-3d/sketch-to-3d"
@@ -1912,7 +1913,7 @@
       "status": "synced",
       "commitSha": "0fc2e072d9dd7023e0827630adf498ff605cfc16",
       "commitDate": "2026-12-06T21:45:15+03:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "image-to-sculpt/image-to-sculpt"
@@ -1947,7 +1948,7 @@
       "status": "synced",
       "commitSha": "912f5ca549932dc909fa59197e5dfa152e473d4e",
       "commitDate": "2026-12-14T01:51:02-05:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "see-through/see-through"
@@ -1965,11 +1966,12 @@
       "tag": "Games",
       "repo": "HKUDS/Game-Anything",
       "branch": "main",
-      "subdir": "modes/guided/skills",
+      "subdir": "integrations/skills",
       "url": "https://github.com/HKUDS/Game-Anything",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-accessibility ga-animation ga-art-direction ga-art-review ga-assets ga-audio ga-blind-playtest ga-build ga-camera-feel ga-domain ga-economy-balance ga-engine-godot ga-engine-unity ga-environment ga-game-design ga-input-controls ga-interactions ga-level-design ga-localization ga-multi-seat ga-narrative ga-npc-behavior ga-performance ga-physics-tuning ga-playtest-research ga-procedural-content ga-production ga-project ga-qa ga-release ga-review ga-save-progression ga-start ga-threejs ga-ux-flow game-anything game-tools",
+      "hasExcludedSkills": true,
       "license": "MIT",
       "category": "3D, Shaders & Games",
       "labels": [
@@ -1980,15 +1982,14 @@
       "description": "Agent-native game creation suite turning any topic or domain into an original playable game.",
       "whenToUse": "Building full playable interactive learning or domain-rule games with playtest loops.",
       "status": "synced",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
-      "commitDate": "2026-12-21T23:28:29+08:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
-      "skillCount": 36,
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
+      "commitDate": "2026-12-28T15:36:48+08:00",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
+      "skillCount": 37,
       "skillIds": [
         "game-anything/ga-accessibility",
         "game-anything/ga-animation",
         "game-anything/ga-art-direction",
-        "game-anything/ga-art-polish",
         "game-anything/ga-art-review",
         "game-anything/ga-assets",
         "game-anything/ga-audio",
@@ -2005,7 +2006,6 @@
         "game-anything/ga-interactions",
         "game-anything/ga-level-design",
         "game-anything/ga-localization",
-        "game-anything/ga-mod",
         "game-anything/ga-multi-seat",
         "game-anything/ga-narrative",
         "game-anything/ga-npc-behavior",
@@ -2014,19 +2014,21 @@
         "game-anything/ga-playtest-research",
         "game-anything/ga-procedural-content",
         "game-anything/ga-production",
+        "game-anything/ga-project",
         "game-anything/ga-qa",
         "game-anything/ga-release",
         "game-anything/ga-review",
         "game-anything/ga-save-progression",
         "game-anything/ga-start",
+        "game-anything/ga-threejs",
         "game-anything/ga-ux-flow",
-        "game-anything/game-anything"
+        "game-anything/game-anything",
+        "game-anything/game-tools"
       ],
       "skillNames": [
         "ga-accessibility",
         "ga-animation",
         "ga-art-direction",
-        "ga-art-polish",
         "ga-art-review",
         "ga-assets",
         "ga-audio",
@@ -2043,7 +2045,6 @@
         "ga-interactions",
         "ga-level-design",
         "ga-localization",
-        "ga-mod",
         "ga-multi-seat",
         "ga-narrative",
         "ga-npc-behavior",
@@ -2052,13 +2053,16 @@
         "ga-playtest-research",
         "ga-procedural-content",
         "ga-production",
+        "ga-project",
         "ga-qa",
         "ga-release",
         "ga-review",
         "ga-save-progression",
         "ga-start",
+        "ga-threejs",
         "ga-ux-flow",
-        "game-anything"
+        "game-anything",
+        "game-tools"
       ]
     },
     {
@@ -2087,7 +2091,7 @@
       "status": "synced",
       "commitSha": "6a00e491f578bbfcbdba45f0c7bddf4693016e61",
       "commitDate": "2026-11-22T23:17:34+03:00",
-      "lastSynced": "2026-12-21T15:44:52.787Z",
+      "lastSynced": "2026-12-28T15:19:01.285Z",
       "skillCount": 1,
       "skillIds": [
         "reference-to-game/reference-to-game"
@@ -2123,7 +2127,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/claude-handoff",
@@ -2150,7 +2154,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/code-review",
@@ -2178,7 +2182,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/codebase-design",
@@ -2207,7 +2211,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/diagnosing-bugs",
@@ -2235,7 +2239,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/domain-modeling",
@@ -2264,7 +2268,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/ea",
@@ -2291,7 +2295,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/git-guardrails-claude-code",
@@ -2318,7 +2322,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/grill-me",
@@ -2346,7 +2350,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/grill-with-docs",
@@ -2373,7 +2377,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/grilling",
@@ -2400,7 +2404,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/handoff",
@@ -2427,7 +2431,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/implement",
@@ -2454,7 +2458,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/implement-spec",
@@ -2482,7 +2486,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/improve-codebase-architecture",
@@ -2509,7 +2513,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/loop-me",
@@ -2536,7 +2540,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/migrate-to-shoehorn",
@@ -2563,7 +2567,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/perfect-docs",
@@ -2590,7 +2594,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/pr",
@@ -2618,7 +2622,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/prototype",
@@ -2646,7 +2650,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/research",
@@ -2674,7 +2678,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/retro",
@@ -2701,7 +2705,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/scaffold-exercises",
@@ -2728,7 +2732,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/setup-matt-pocock-skills",
@@ -2755,7 +2759,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/setup-ts-deep-modules",
@@ -2782,7 +2786,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/software-factory",
@@ -2809,7 +2813,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/tdd",
@@ -2837,7 +2841,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/teach",
@@ -2864,7 +2868,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/to-questionnaire",
@@ -2891,7 +2895,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/to-spec",
@@ -2918,7 +2922,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/to-tickets",
@@ -2945,7 +2949,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/triage",
@@ -2972,7 +2976,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/wait-what",
@@ -2999,7 +3003,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/wayfinder",
@@ -3026,7 +3030,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/wizard",
@@ -3053,7 +3057,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/writing-beats",
@@ -3080,7 +3084,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/writing-for-agents",
@@ -3109,7 +3113,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/writing-fragments",
@@ -3136,7 +3140,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "mattpocock/writing-shape",
@@ -3163,7 +3167,7 @@
       "commitSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/accessibility-engineering",
@@ -3190,7 +3194,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/api-and-interface-design",
@@ -3217,7 +3221,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/browser-testing-with-devtools",
@@ -3244,7 +3248,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/ci-cd-and-automation",
@@ -3271,7 +3275,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/code-review-and-quality",
@@ -3298,7 +3302,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/code-simplification",
@@ -3326,7 +3330,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/constraint-driven-development",
@@ -3354,7 +3358,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/context-engineering",
@@ -3381,7 +3385,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/debugging-and-error-recovery",
@@ -3408,7 +3412,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/deprecation-and-migration",
@@ -3435,7 +3439,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/documentation-and-adrs",
@@ -3462,7 +3466,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/doubt-driven-development",
@@ -3490,7 +3494,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/frontend-ui-engineering",
@@ -3517,7 +3521,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/git-workflow-and-versioning",
@@ -3544,7 +3548,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/idea-refine",
@@ -3571,7 +3575,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/incremental-implementation",
@@ -3599,7 +3603,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/interview-me",
@@ -3626,7 +3630,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/observability-and-instrumentation",
@@ -3653,7 +3657,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/performance-optimization",
@@ -3682,7 +3686,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/planning-and-task-breakdown",
@@ -3710,7 +3714,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/security-and-hardening",
@@ -3738,7 +3742,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/shipping-and-launch",
@@ -3766,7 +3770,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/source-driven-development",
@@ -3793,7 +3797,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/spec-driven-development",
@@ -3821,7 +3825,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/test-driven-development",
@@ -3848,7 +3852,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "addyosmani/using-agent-skills",
@@ -3875,7 +3879,7 @@
       "commitSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/architect",
@@ -3903,7 +3907,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/arena",
@@ -3932,7 +3936,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/automate-me",
@@ -3959,7 +3963,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/benchmark-checklist",
@@ -3986,7 +3990,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/blast-radius",
@@ -4015,7 +4019,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/bro",
@@ -4042,7 +4046,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/correct",
@@ -4069,7 +4073,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/create-formal-verification-skill",
@@ -4096,7 +4100,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/create-verification-skill",
@@ -4123,7 +4127,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/figure-it-out",
@@ -4150,7 +4154,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/how",
@@ -4177,7 +4181,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/in-your-own-words",
@@ -4204,7 +4208,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/interrogate",
@@ -4233,7 +4237,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/ketchup",
@@ -4260,7 +4264,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/ketchup-video",
@@ -4287,7 +4291,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/maintain-formal-verification-skill",
@@ -4314,7 +4318,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/maintain-verification-skill",
@@ -4341,7 +4345,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/make-bot-ui",
@@ -4368,7 +4372,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/no-comments",
@@ -4395,7 +4399,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/no-prose",
@@ -4422,7 +4426,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/poteto-help",
@@ -4449,7 +4453,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/poteto-mode",
@@ -4476,7 +4480,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-attack-the-premise",
@@ -4503,7 +4507,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-boundary-discipline",
@@ -4530,7 +4534,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-build-the-lever",
@@ -4557,7 +4561,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-encode-lessons-in-structure",
@@ -4584,7 +4588,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-exhaust-the-design-space",
@@ -4611,7 +4615,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-experience-first",
@@ -4638,7 +4642,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-explain-the-number",
@@ -4665,7 +4669,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-fix-root-causes",
@@ -4693,7 +4697,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-foundational-thinking",
@@ -4720,7 +4724,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-guard-the-context-window",
@@ -4747,7 +4751,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-laziness-protocol",
@@ -4774,7 +4778,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-make-operations-idempotent",
@@ -4801,7 +4805,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-migrate-callers-then-delete-legacy-apis",
@@ -4828,7 +4832,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-minimize-reader-load",
@@ -4855,7 +4859,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-model-the-domain",
@@ -4882,7 +4886,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-never-block-on-the-human",
@@ -4909,7 +4913,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-outcome-oriented-execution",
@@ -4936,7 +4940,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-prove-it-works",
@@ -4964,7 +4968,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-redesign-from-first-principles",
@@ -4991,7 +4995,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-separate-before-serializing-shared-state",
@@ -5018,7 +5022,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-sequence-verifiable-units",
@@ -5045,7 +5049,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-subtract-before-you-add",
@@ -5072,7 +5076,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-test-behavior-not-implementation",
@@ -5099,7 +5103,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/principle-type-system-discipline",
@@ -5126,7 +5130,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/recall",
@@ -5153,7 +5157,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/reflect",
@@ -5180,7 +5184,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/reframe",
@@ -5207,7 +5211,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/setup-pstack",
@@ -5234,7 +5238,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/sharpen",
@@ -5263,7 +5267,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/show-me-your-work",
@@ -5290,7 +5294,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/statechart",
@@ -5319,7 +5323,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/swarm",
@@ -5347,7 +5351,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/tdd",
@@ -5374,7 +5378,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/teach",
@@ -5401,7 +5405,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/technical-writing",
@@ -5428,7 +5432,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/typescript-best-practices",
@@ -5455,7 +5459,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/unslop",
@@ -5484,7 +5488,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pstack/why",
@@ -5511,7 +5515,7 @@
       "commitSha": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "rstack/before-and-after",
@@ -5543,7 +5547,7 @@
       "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "rstack/code-structure",
@@ -5574,7 +5578,7 @@
       "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "rstack/evidence-driven-testing",
@@ -5605,7 +5609,7 @@
       "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "rstack/greploop",
@@ -5637,7 +5641,7 @@
       "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "rstack/greploop-apps",
@@ -5669,7 +5673,7 @@
       "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "rstack/new-feature",
@@ -5699,7 +5703,7 @@
       "commitSha": "9ea894f3f56600d39de2f00a842f1e804a081ed7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/babysit-pr",
@@ -5729,7 +5733,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/catch-up",
@@ -5760,7 +5764,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/council",
@@ -5790,7 +5794,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/file-pr",
@@ -5821,7 +5825,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/full-send",
@@ -5852,7 +5856,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/full-stop",
@@ -5883,7 +5887,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/leaving-pr-comments",
@@ -5914,7 +5918,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/modernize",
@@ -5945,7 +5949,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/sol-loop",
@@ -5975,7 +5979,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "tstack/takeover",
@@ -6006,7 +6010,7 @@
       "commitSha": "b4260d887cf22bd26617cdf86847138577d46414",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/animate",
@@ -6034,7 +6038,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/animate-expo",
@@ -6063,7 +6067,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/animation-performance",
@@ -6091,7 +6095,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/animation-vocabulary",
@@ -6118,7 +6122,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/apple-design",
@@ -6147,7 +6151,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/ask-emil",
@@ -6174,7 +6178,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/ask-sonner",
@@ -6201,7 +6205,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/break-ui",
@@ -6229,7 +6233,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/choreograph",
@@ -6256,7 +6260,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/emil-design-eng",
@@ -6284,7 +6288,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/find-animation-opportunities",
@@ -6311,7 +6315,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/fix-layout-shift",
@@ -6338,7 +6342,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/gestures",
@@ -6367,7 +6371,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/improve-animations",
@@ -6394,7 +6398,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/interrupt-ui",
@@ -6421,7 +6425,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/learn-taste",
@@ -6448,7 +6452,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/mobile-native",
@@ -6477,7 +6481,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/pick-ui-library",
@@ -6506,7 +6510,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/prototype",
@@ -6533,7 +6537,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/remove-animations",
@@ -6560,7 +6564,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/review-animations",
@@ -6587,7 +6591,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/ui-research",
@@ -6614,7 +6618,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "emilkowalski/write-swift",
@@ -6641,7 +6645,7 @@
       "commitSha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/baseline-ui",
@@ -6670,7 +6674,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/component-canvas",
@@ -6699,7 +6703,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/create-canvas",
@@ -6728,7 +6732,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/create-design-md",
@@ -6757,7 +6761,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/device-frames",
@@ -6786,7 +6790,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/extract-taste",
@@ -6814,7 +6818,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/filming-software",
@@ -6843,7 +6847,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/find-references",
@@ -6870,7 +6874,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/fixing-accessibility",
@@ -6899,7 +6903,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/fixing-metadata",
@@ -6928,7 +6932,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/fixing-motion-performance",
@@ -6957,7 +6961,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/improve-ui",
@@ -6986,7 +6990,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/photographing-software",
@@ -7015,7 +7019,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/refine-taste",
@@ -7043,7 +7047,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/session-reels",
@@ -7072,7 +7076,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "ibelick/ui-skills-root",
@@ -7101,7 +7105,7 @@
       "commitSha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/afk",
@@ -7130,7 +7134,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/better-accessibility",
@@ -7159,7 +7163,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/better-colors",
@@ -7188,7 +7192,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/better-interface",
@@ -7217,7 +7221,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/better-layout",
@@ -7246,7 +7250,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/better-motion",
@@ -7275,7 +7279,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/better-typography",
@@ -7304,7 +7308,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/better-ui",
@@ -7333,7 +7337,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/better-writing",
@@ -7362,7 +7366,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/break",
@@ -7391,7 +7395,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/build-design",
@@ -7420,7 +7424,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/explain-interface",
@@ -7449,7 +7453,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/interface-review",
@@ -7478,7 +7482,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/state-machine",
@@ -7507,7 +7511,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/upskill",
@@ -7536,7 +7540,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/variant",
@@ -7565,7 +7569,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "jakubkrehel/viewport-audit",
@@ -7594,7 +7598,7 @@
       "commitSha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/amazon-bedrock",
@@ -7623,7 +7627,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-ai-ml",
@@ -7651,7 +7655,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-amplify",
@@ -7679,7 +7683,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-app-monetization",
@@ -7707,7 +7711,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-auth",
@@ -7735,7 +7739,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-billing-and-cost-management",
@@ -7765,7 +7769,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-cdk",
@@ -7795,7 +7799,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-cdk-blocks",
@@ -7823,7 +7827,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-cloudformation",
@@ -7851,7 +7855,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-compute",
@@ -7879,7 +7883,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-containers",
@@ -7907,7 +7911,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-database",
@@ -7937,7 +7941,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-deployment",
@@ -7965,7 +7969,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-emulator",
@@ -7993,7 +7997,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-iam",
@@ -8022,7 +8026,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-investigation",
@@ -8052,7 +8056,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-messaging-and-streaming",
@@ -8080,7 +8084,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-networking",
@@ -8110,7 +8114,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-observability",
@@ -8140,7 +8144,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-sdk-js-v3-usage",
@@ -8170,7 +8174,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-sdk-python-usage",
@@ -8200,7 +8204,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-sdk-swift-usage",
@@ -8228,7 +8232,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-secrets-manager",
@@ -8257,7 +8261,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-security",
@@ -8286,7 +8290,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-serverless",
@@ -8316,7 +8320,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-storage",
@@ -8346,7 +8350,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/aws-well-architected-review",
@@ -8374,7 +8378,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/launch-with-aws",
@@ -8402,7 +8406,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "aws/signing-in-to-aws",
@@ -8432,7 +8436,7 @@
       "commitSha": "b3e2fb352afe2884851ff6b7479527d015000af3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/agents-sdk",
@@ -8461,7 +8465,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/artifacts",
@@ -8489,7 +8493,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/basin",
@@ -8517,7 +8521,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/cf-cli",
@@ -8546,7 +8550,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/cloudflare",
@@ -8575,7 +8579,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/cloudflare-app-bootstrap",
@@ -8603,7 +8607,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/cloudflare-email-service",
@@ -8631,7 +8635,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/cloudflare-one",
@@ -8659,7 +8663,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/cloudflare-one-migrations",
@@ -8687,7 +8691,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/durable-objects",
@@ -8716,7 +8720,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/flagship",
@@ -8744,7 +8748,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/frameworks-on-cloudflare",
@@ -8773,7 +8777,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/gateway-workers",
@@ -8801,7 +8805,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/k2",
@@ -8829,7 +8833,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/nextjs-on-cloudflare",
@@ -8858,7 +8862,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/programmable-flow-protection",
@@ -8886,7 +8890,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/sandbox-migrate-to-next",
@@ -8914,7 +8918,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/sandbox-next",
@@ -8942,7 +8946,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/sandbox-stable",
@@ -8970,7 +8974,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/turnstile-spin",
@@ -8999,7 +9003,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/web-perf",
@@ -9027,7 +9031,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/workers-best-practices",
@@ -9055,7 +9059,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/workers-development",
@@ -9084,7 +9088,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/workers-profiling",
@@ -9113,7 +9117,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "cloudflare/wrangler",
@@ -9142,7 +9146,7 @@
       "commitSha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "supabase/supabase",
@@ -9172,7 +9176,7 @@
       "commitSha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "supabase/supabase-postgres-best-practices",
@@ -9200,7 +9204,7 @@
       "commitSha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "railway/use-railway",
@@ -9228,7 +9232,7 @@
       "commitSha": "a4064f24f16d856f74d4183abacb876533776c82",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "obsidian/defuddle",
@@ -9257,7 +9261,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "obsidian/json-canvas",
@@ -9286,7 +9290,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "obsidian/knap",
@@ -9314,7 +9318,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "obsidian/obsidian-bases",
@@ -9343,7 +9347,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "obsidian/obsidian-cli",
@@ -9371,7 +9375,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "obsidian/obsidian-headless",
@@ -9400,7 +9404,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "obsidian/obsidian-markdown",
@@ -9429,7 +9433,7 @@
       "commitSha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "janestreet/socratic-tutor",
@@ -9457,7 +9461,7 @@
       "commitSha": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "monid/monid",
@@ -9486,7 +9490,7 @@
       "commitSha": "be16513362a8c8c6869e6a1d74d9a99231210c8f",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-best-practices",
@@ -9515,7 +9519,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-captions",
@@ -9545,7 +9549,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-create",
@@ -9574,7 +9578,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-docs",
@@ -9603,7 +9607,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-elements",
@@ -9633,7 +9637,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-interactivity",
@@ -9663,7 +9667,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-license",
@@ -9692,7 +9696,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-maps",
@@ -9722,7 +9726,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-markup",
@@ -9752,7 +9756,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-multimedia",
@@ -9781,7 +9785,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-render",
@@ -9811,7 +9815,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-saas",
@@ -9841,7 +9845,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-studio",
@@ -9870,7 +9874,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "remotion/remotion-upgrade",
@@ -9899,7 +9903,7 @@
       "commitSha": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
       "license": "Remotion License",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/agent-wrapped",
@@ -9927,7 +9931,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/figma",
@@ -9956,7 +9960,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/hyperframes",
@@ -9986,7 +9990,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/hyperframes-cli",
@@ -10016,7 +10020,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/hyperframes-registry",
@@ -10046,7 +10050,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/media-use",
@@ -10076,7 +10080,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/remotion-to-hyperframes",
@@ -10106,7 +10110,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/reverse-any-video",
@@ -10136,7 +10140,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/slideshow",
@@ -10166,7 +10170,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hyperframes/style-sampling",
@@ -10196,7 +10200,7 @@
       "commitSha": "78a0dea70297f70025aa852c665f801e70549bf3",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hairline/hairline-adopt",
@@ -10223,7 +10227,7 @@
       "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "hairline/hairline-create",
@@ -10251,7 +10255,7 @@
       "commitSha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "rea/reverse-engineer-anything",
@@ -10280,7 +10284,7 @@
       "commitSha": "c3454dfdb720861f8baa34c1b41eb44f1a16f44a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "rea-video/rea-video",
@@ -10309,7 +10313,7 @@
       "commitSha": "951275620a906f2aa16bd071af1c50aecc89be0d",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "show-me/show-me",
@@ -10338,7 +10342,7 @@
       "commitSha": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "visual-explainer/visual-explainer",
@@ -10367,7 +10371,7 @@
       "commitSha": "916b21212eac7ed002d00ef5dd12695099775521",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "beautiful-mermaid/beautiful-mermaid",
@@ -10396,7 +10400,7 @@
       "commitSha": null,
       "license": "MIT",
       "status": "local",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "stageshow/stageshow",
@@ -10424,7 +10428,7 @@
       "commitSha": "299140fafd08df55a9c234e610c3f64af3f45531",
       "license": "Unlicensed",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "logo-design/logo-design",
@@ -10452,7 +10456,7 @@
       "commitSha": "9e92d677c1c4b971c13f492d62d81a3de7d27442",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "icon-design/icon-design",
@@ -10480,7 +10484,7 @@
       "commitSha": "da41f91f2d72e467571eb4332a8c0d113279b795",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "shaders/shader-art-coding",
@@ -10508,7 +10512,7 @@
       "commitSha": "6b5b79a60355a65126fede68501b22306bfc43be",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "inkworks/inkworks",
@@ -10536,7 +10540,7 @@
       "commitSha": "8769b7d4191088a94448294d7bd28ae84d34906c",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "reav/reav",
@@ -10564,7 +10568,7 @@
       "commitSha": "47d114553590e635e307c5e730adf52bfeeb77f6",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "text-to-cad/cad",
@@ -10592,7 +10596,7 @@
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "text-to-cad/engineering-drawing",
@@ -10620,7 +10624,7 @@
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "text-to-cad/fea",
@@ -10648,7 +10652,7 @@
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "text-to-cad/implicits",
@@ -10676,7 +10680,7 @@
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "text-to-cad/pcb",
@@ -10704,7 +10708,7 @@
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "text-to-cad/print3d",
@@ -10732,7 +10736,7 @@
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "text-to-cad/render",
@@ -10760,7 +10764,7 @@
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "text-to-cad/robot-simulation",
@@ -10788,7 +10792,7 @@
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "text-to-cad/sendcutsend",
@@ -10816,7 +10820,7 @@
       "commitSha": "505e299a1bfe506a31c20a655f677c1bed951533",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "papercraft/papercraft",
@@ -10844,7 +10848,7 @@
       "commitSha": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "pixelcore/pixelcore",
@@ -10872,7 +10876,7 @@
       "commitSha": "8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "sprite-stacking/sprite-stacking",
@@ -10900,7 +10904,7 @@
       "commitSha": "d375859b6950fd9b33c91dbf69a991bbf1e4a784",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "living-ascii/living-ascii",
@@ -10928,7 +10932,7 @@
       "commitSha": "510bd644e88d37a40a0143e8c926ad989f60da32",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "threejs-cinematic/threejs-cinematic-scenes",
@@ -10956,7 +10960,7 @@
       "commitSha": "97cabb3a2703d4793ac7ae94aba950fd8318267a",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "splat-walkthrough/splat-walkthrough",
@@ -10984,7 +10988,7 @@
       "commitSha": "cbf73ce6deeb043cf1d735b2a4fe6610bddb541e",
       "license": "Apache-2.0",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "sketch-to-3d/sketch-to-3d",
@@ -11012,7 +11016,7 @@
       "commitSha": "7c471f0a7ec0d88ec7037985774c2dbe4e400078",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "image-to-sculpt/image-to-sculpt",
@@ -11040,7 +11044,7 @@
       "commitSha": "0fc2e072d9dd7023e0827630adf498ff605cfc16",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "see-through/see-through",
@@ -11068,7 +11072,7 @@
       "commitSha": "912f5ca549932dc909fa59197e5dfa152e473d4e",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-accessibility",
@@ -11086,17 +11090,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Review and build accessible controls, cues and settings for Game-Anything.",
-      "upstreamDescription": "Review and build accessible controls, cues and settings for Game-Anything. Use at the style review, greybox, playable slice and release when checking the design and the real play loop across devices and languages. Not for formal assistive technology certification.",
-      "upstreamRelPath": "modes/guided/skills/ga-accessibility/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-accessibility/SKILL.md",
+      "description": "Evaluate keyboard and touch reach, canvas alternatives, color vision, captions, reduced motion and adjustable challenge. 无障碍与可读性。 Not for release administration.",
+      "upstreamDescription": "Evaluate keyboard and touch reach, canvas alternatives, color vision, captions, reduced motion and adjustable challenge. 无障碍与可读性。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-accessibility/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-accessibility/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-accessibility",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-accessibility",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-animation",
@@ -11114,17 +11118,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Produce character animation, world VFX and staged sequences for a Game-Anything game.",
-      "upstreamDescription": "Produce character animation, world VFX and staged sequences for a Game-Anything game. Use when designing motion in the vertical slice, adding action clips and ceremonies, or diagnosing motion in playable builds. Not for independent art verdicts.",
-      "upstreamRelPath": "modes/guided/skills/ga-animation/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-animation/SKILL.md",
+      "description": "Animate readable actions, character weight, locomotion, anticipation, impacts, recovery and bounded particle effects. 角色动作与特效。 Not for release administration.",
+      "upstreamDescription": "Animate readable actions, character weight, locomotion, anticipation, impacts, recovery and bounded particle effects. 角色动作与特效。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-animation/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-animation/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-animation",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-animation",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-art-direction",
@@ -11142,45 +11146,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Set the look of a Game-Anything game before polishing.",
-      "upstreamDescription": "Set the look of a Game-Anything game before polishing. Write the art bible and choose the art route before the template, then have the owner approve the style from key art and a live first move. Develop the reference board and style studies before ga-art-polish. Not for polishing an established look.",
-      "upstreamRelPath": "modes/guided/skills/ga-art-direction/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-art-direction/SKILL.md",
+      "description": "Develop coherent visual language, silhouettes, material, light, composition and art review for playable scenes. 美术风格与画面评审。 Not for release administration.",
+      "upstreamDescription": "Develop coherent visual language, silhouettes, material, light, composition and art review for playable scenes. 美术风格与画面评审。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-art-direction/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-art-direction/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-art-direction",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-art-direction",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
-    },
-    {
-      "id": "game-anything/ga-art-polish",
-      "name": "ga-art-polish",
-      "frontmatterName": "ga-art-polish",
-      "sourceId": "game-anything",
-      "sourceName": "Game-Anything",
-      "kind": "skill-repo",
-      "sync": "index",
-      "official": false,
-      "tag": "Games",
-      "category": "3D, Shaders & Games",
-      "labels": [
-        "games",
-        "interactive",
-        "learning"
-      ],
-      "description": "Compare live gameplay to the chosen visual target and the reference board, repair the worst defects at their source, and collect evidence for independent art review.",
-      "upstreamDescription": "Compare live gameplay to the chosen visual target and the reference board, repair the worst defects at their source, and collect evidence for independent art review. Use after ga-art-direction. Not for choosing the initial visual target or giving the independent verdict.",
-      "upstreamRelPath": "modes/guided/skills/ga-art-polish/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-art-polish/SKILL.md",
-      "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-art-polish",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-art-review",
@@ -11200,15 +11176,15 @@
       ],
       "description": "Independently judge a Game-Anything build against the reference board and the owner's brief.",
       "upstreamDescription": "Independently judge a Game-Anything build against the reference board and the owner's brief. Use a fresh session for a playable slice or final review and write qa/art-review.json for the reviewed round. Not for creating art or judging implementation requirements.",
-      "upstreamRelPath": "modes/guided/skills/ga-art-review/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-art-review/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-art-review/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-art-review/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-art-review",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-art-review",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-assets",
@@ -11226,17 +11202,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Import local art and sound into a Game-Anything browser package with ga assets import.",
-      "upstreamDescription": "Import local art and sound into a Game-Anything browser package with ga assets import. Use for rigged GLBs, prop mounts, collision proxies, sprite sheets, seamless WAV loops and asset budgets. Not for choosing visual references or generating new artwork.",
-      "upstreamRelPath": "modes/guided/skills/ga-assets/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-assets/SKILL.md",
+      "description": "Choose and integrate editable GameHub code, models and audio, check ownership, imports, rendering cost and offline portability. 素材选用与源码接入。 Not for publishing or project administration.",
+      "upstreamDescription": "Choose and integrate editable GameHub code, models and audio, check ownership, imports, rendering cost and offline portability. 素材选用与源码接入。 Not for publishing or project administration.",
+      "upstreamRelPath": "integrations/skills/ga-assets/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-assets/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-assets",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-assets",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-audio",
@@ -11254,17 +11230,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Choose audio with the style pack, then design interaction sounds, compose adaptive music and mix the browser game.",
-      "upstreamDescription": "Choose audio with the style pack, then design interaction sounds, compose adaptive music and mix the browser game. Use for sound designer and composer work from the playable slice through release. Not for visual style reviews or level design.",
-      "upstreamRelPath": "modes/guided/skills/ga-audio/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-audio/SKILL.md",
+      "description": "Design and debug game sound, musical transitions, Web Audio unlock, mixing, spatial cues and mute behavior. 音效、配乐与混音。 Not for release administration.",
+      "upstreamDescription": "Design and debug game sound, musical transitions, Web Audio unlock, mixing, spatial cues and mute behavior. 音效、配乐与混音。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-audio/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-audio/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-audio",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-audio",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-blind-playtest",
@@ -11284,15 +11260,15 @@
       ],
       "description": "Play a Game-Anything blind pack as a first-time player who has never seen its design or code, and report what happened in playtest.json.",
       "upstreamDescription": "Play a Game-Anything blind pack as a first-time player who has never seen its design or code, and report what happened in playtest.json. Use only inside a folder produced by `npx --no-install ga blind-pack`. Not for reviewing requirements (ga-review) or building games.",
-      "upstreamRelPath": "modes/guided/skills/ga-blind-playtest/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-blind-playtest/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-blind-playtest/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-blind-playtest/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-blind-playtest",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-blind-playtest",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-build",
@@ -11312,15 +11288,15 @@
       ],
       "description": "Implement a Game-Anything game as static web files on the template kernel with deterministic rules, world input, window.__GA__, headless agent support and playable layouts for the declared locales.",
       "upstreamDescription": "Implement a Game-Anything game as static web files on the template kernel with deterministic rules, world input, window.__GA__, headless agent support and playable layouts for the declared locales. Build the first real move for style, then complete the first owner-playable. Not for choosing the game concept or visual direction.",
-      "upstreamRelPath": "modes/guided/skills/ga-build/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-build/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-build/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-build/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-build",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-build",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-camera-feel",
@@ -11338,17 +11314,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Tune playable framing, follow, occlusion and event feedback in Game-Anything.",
-      "upstreamDescription": "Tune playable framing, follow, occlusion and event feedback in Game-Anything. Use when the target goes off-screen, the view jitters, or an action lands without a readable consequence. Not for redesigning the art style, movement physics or remapping controls.",
-      "upstreamRelPath": "modes/guided/skills/ga-camera-feel/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-camera-feel/SKILL.md",
+      "description": "Frame fast movement, tracking, aiming, perspective, occlusion, shake and camera recovery in 2D or 3D. 镜头、运镜、眩晕与视野。 Not for release administration.",
+      "upstreamDescription": "Frame fast movement, tracking, aiming, perspective, occlusion, shake and camera recovery in 2D or 3D. 镜头、运镜、眩晕与视野。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-camera-feel/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-camera-feel/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-camera-feel",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-camera-feel",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-domain",
@@ -11368,15 +11344,15 @@
       ],
       "description": "Source the real rules that drive a Game-Anything game, map them to player decisions and consequences, and test the shared simulation against them.",
       "upstreamDescription": "Source the real rules that drive a Game-Anything game, map them to player decisions and consequences, and test the shared simulation against them. Use before concept pitches, when binding a sourced content fill, and when verifying a deciding rule in play. Not for choosing the genre or grading a finished build.",
-      "upstreamRelPath": "modes/guided/skills/ga-domain/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-domain/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-domain/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-domain/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-domain",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-domain",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-economy-balance",
@@ -11394,17 +11370,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Tune prices, resources, rewards, upgrades and difficulty in a Game-Anything game using ledgers, restricted policies and paired replays.",
-      "upstreamDescription": "Tune prices, resources, rewards, upgrades and difficulty in a Game-Anything game using ledgers, restricted policies and paired replays. Use when one action dominates, a resource stops mattering or a lead becomes irreversible. Not for changing sourced domain rules or verification thresholds.",
-      "upstreamRelPath": "modes/guided/skills/ga-economy-balance/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-economy-balance/SKILL.md",
+      "description": "Balance currencies, crafting costs, rewards, upgrade loops and recovery when a resource runs out. 数值平衡、定价与成长曲线。 Not for release administration.",
+      "upstreamDescription": "Balance currencies, crafting costs, rewards, upgrade loops and recovery when a resource runs out. 数值平衡、定价与成长曲线。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-economy-balance/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-economy-balance/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-economy-balance",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-economy-balance",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-engine-godot",
@@ -11424,15 +11400,15 @@
       ],
       "description": "Build an original GDScript Game-Anything project for the `--engine godot` route and package its Web export with shared headless rules, browser controls for declared locales and the standard gates.",
       "upstreamDescription": "Build an original GDScript Game-Anything project for the `--engine godot` route and package its Web export with shared headless rules, browser controls for declared locales and the standard gates. Not for native binaries or C# projects.",
-      "upstreamRelPath": "modes/guided/skills/ga-engine-godot/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-engine-godot/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-engine-godot/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-engine-godot/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-engine-godot",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-engine-godot",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-engine-unity",
@@ -11452,15 +11428,15 @@
       ],
       "description": "Build an original Game-Anything project for the `--engine unity` route and export a browser-playable WebGL package with deterministic shared rules and the standard gates.",
       "upstreamDescription": "Build an original Game-Anything project for the `--engine unity` route and export a browser-playable WebGL package with deterministic shared rules and the standard gates. Not for native builds or projects that use a browser-native renderer.",
-      "upstreamRelPath": "modes/guided/skills/ga-engine-unity/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-engine-unity/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-engine-unity/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-engine-unity/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-engine-unity",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-engine-unity",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-environment",
@@ -11480,15 +11456,15 @@
       ],
       "description": "Build and evaluate a Game-Anything environment with shared browser and headless rules, tasks, difficulty, seat views, verifiers, and reproducible policy comparisons.",
       "upstreamDescription": "Build and evaluate a Game-Anything environment with shared browser and headless rules, tasks, difficulty, seat views, verifiers, and reproducible policy comparisons. Not for rendering or player-facing copy.",
-      "upstreamRelPath": "modes/guided/skills/ga-environment/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-environment/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-environment/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-environment/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-environment",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-environment",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-game-design",
@@ -11506,17 +11482,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Choose a genre and design a Game-Anything loop whose outcomes follow real domain rules.",
-      "upstreamDescription": "Choose a genre and design a Game-Anything loop whose outcomes follow real domain rules. Use for the concept, first minute, playable decisions, difficulty and endings. Use ga-domain to source the rules. Not for sourcing the rules themselves or for art direction.",
-      "upstreamRelPath": "modes/guided/skills/ga-game-design/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-game-design/SKILL.md",
+      "description": "Choose an original core action, compare design alternatives, test tradeoffs and decide what to cut after play. 核心玩法创新、关卡、成长曲线、操作手感、敌人 AI、玩家心理与重玩性。 Not for release administration.",
+      "upstreamDescription": "Choose an original core action, compare design alternatives, test tradeoffs and decide what to cut after play. 核心玩法创新、关卡、成长曲线、操作手感、敌人 AI、玩家心理与重玩性。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-game-design/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-game-design/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-game-design",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-game-design",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-input-controls",
@@ -11534,17 +11510,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Design, implement and test stable input bindings for a Game-Anything browser game.",
-      "upstreamDescription": "Design, implement and test stable input bindings for a Game-Anything browser game. Use for keyboard, pointer, touch, gamepad, remapping, stuck controls and phone adaptation. Not for deciding game physics or writing the first-play flow.",
-      "upstreamRelPath": "modes/guided/skills/ga-input-controls/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-input-controls/SKILL.md",
+      "description": "Troubleshoot pointer, key, controller, touch and drag input, buffered actions, hit testing and focus loss. 操作手感、输入与命中反馈。 Not for release administration.",
+      "upstreamDescription": "Troubleshoot pointer, key, controller, touch and drag input, buffered actions, hit testing and focus loss. 操作手感、输入与命中反馈。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-input-controls/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-input-controls/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-input-controls",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-input-controls",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-interactions",
@@ -11562,17 +11538,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Design, inspect or improve a game's hands-on interactions, especially when different scenes play identically. Use for input, consequences and recovery. Not for packaging or host setup.",
-      "upstreamDescription": "Design, inspect or improve a game's hands-on interactions, especially when different scenes play identically. Use for input, consequences and recovery. Not for packaging or host setup.",
-      "upstreamRelPath": "modes/guided/skills/ga-interactions/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-interactions/SKILL.md",
+      "description": "Tune visual hierarchy, input, camera, sound and motion for a playable scene, including touch and accessible feedback. Not for release administration.",
+      "upstreamDescription": "Tune visual hierarchy, input, camera, sound and motion for a playable scene, including touch and accessible feedback. Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-interactions/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-interactions/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-interactions",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-interactions",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-level-design",
@@ -11590,17 +11566,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Design the opening, encounters, routes, difficulty and rewards for a Game-Anything game.",
-      "upstreamDescription": "Design the opening, encounters, routes, difficulty and rewards for a Game-Anything game. Use after choosing the core activity and genre, and when adding playable levels, cases or cards through JSON. Covers the level editor, content lint and handoff to browser and headless play. Not for choosing a genre or sourcing the domain rules.",
-      "upstreamRelPath": "modes/guided/skills/ga-level-design/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-level-design/SKILL.md",
+      "description": "Design spatial layouts, encounters, progression, puzzle dependencies, pacing, checkpoints and retry difficulty. 关卡与节奏。 Not for release administration.",
+      "upstreamDescription": "Design spatial layouts, encounters, progression, puzzle dependencies, pacing, checkpoints and retry difficulty. 关卡与节奏。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-level-design/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-level-design/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-level-design",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-level-design",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-localization",
@@ -11618,45 +11594,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Write native game copy in the shipped languages, set tone and glossary, check real layouts and run an independent language review.",
-      "upstreamDescription": "Write native game copy in the shipped languages, set tone and glossary, check real layouts and run an independent language review. Use when building a Game-Anything slice, revising game text or adding a locale. Not for translating project documentation.",
-      "upstreamRelPath": "modes/guided/skills/ga-localization/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-localization/SKILL.md",
+      "description": "Localize game text, fit captions and HUD labels, preserve terminology and support mixed scripts or right-to-left text. 本地化与排版。 Not for release administration.",
+      "upstreamDescription": "Localize game text, fit captions and HUD labels, preserve terminology and support mixed scripts or right-to-left text. 本地化与排版。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-localization/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-localization/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-localization",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-localization",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
-    },
-    {
-      "id": "game-anything/ga-mod",
-      "name": "ga-mod",
-      "frontmatterName": "ga-mod",
-      "sourceId": "game-anything",
-      "sourceName": "Game-Anything",
-      "kind": "skill-repo",
-      "sync": "index",
-      "official": false,
-      "tag": "Games",
-      "category": "3D, Shaders & Games",
-      "labels": [
-        "games",
-        "interactive",
-        "learning"
-      ],
-      "description": "Build always-on enhancements for a game the player already owns.",
-      "upstreamDescription": "Build always-on enhancements for a game the player already owns. Use when a player wants a real principle to change regular play in Minecraft, Civilization VI, Cities Skylines, GTA V on FiveM, Stardew Valley, or Terraria. Generate a standalone mod or combine it with a mod they use. Not for browser games; not for quizzes.",
-      "upstreamRelPath": "modes/guided/skills/ga-mod/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-mod/SKILL.md",
-      "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-mod",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
-      "license": "MIT",
-      "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-multi-seat",
@@ -11676,15 +11624,15 @@
       ],
       "description": "Design local shared-screen, pass-and-play or host-driven multi-seat games in Game-Anything.",
       "upstreamDescription": "Design local shared-screen, pass-and-play or host-driven multi-seat games in Game-Anything. Use for turn order, simultaneous commitments, seat privacy, fair resolution and replay. Not for online transport, matchmaking or implementing rollback netcode.",
-      "upstreamRelPath": "modes/guided/skills/ga-multi-seat/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-multi-seat/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-multi-seat/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-multi-seat/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-multi-seat",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-multi-seat",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-narrative",
@@ -11702,17 +11650,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Write the world, cast and words of a Game-Anything game.",
-      "upstreamDescription": "Write the world, cast and words of a Game-Anything game. Develop world laws, character voices, dialogue that acts on game state, environmental storytelling, localized copy and subtitles, portrait and voice direction, readable failure and endings that reflect play. Writes design/narrative.md and supports Ink dialogue production. Use after concept approval and whenever player-facing text is written. Not for game rules (ga-game-design) or visuals (ga-art-direction).",
-      "upstreamRelPath": "modes/guided/skills/ga-narrative/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-narrative/SKILL.md",
+      "description": "Write interactive scenes, dialogue, branching consequences, character voice, environmental storytelling and endings. 叙事与分支。 Not for release administration.",
+      "upstreamDescription": "Write interactive scenes, dialogue, branching consequences, character voice, environmental storytelling and endings. 叙事与分支。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-narrative/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-narrative/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-narrative",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-narrative",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-npc-behavior",
@@ -11730,17 +11678,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Design and implement deterministic opponents, allies and autonomous characters in Game-Anything.",
-      "upstreamDescription": "Design and implement deterministic opponents, allies and autonomous characters in Game-Anything. Use for decision states, public perception, readable intent, navigation and fair difficulty. Not for dialogue writing or training the agent that plays the game.",
-      "upstreamRelPath": "modes/guided/skills/ga-npc-behavior/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-npc-behavior/SKILL.md",
+      "description": "Model NPC perception, patrols, rivals, believable reactions, planning, state transitions and deadlock recovery. 敌人 AI、NPC 行为与对手决策。 Not for release administration.",
+      "upstreamDescription": "Model NPC perception, patrols, rivals, believable reactions, planning, state transitions and deadlock recovery. 敌人 AI、NPC 行为与对手决策。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-npc-behavior/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-npc-behavior/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-npc-behavior",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-npc-behavior",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-performance",
@@ -11758,17 +11706,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Diagnose a slow opening or uneven browser play on laptop and phone.",
-      "upstreamDescription": "Diagnose a slow opening or uneven browser play on laptop and phone. Pick a repeatable route, measure response sizes and frame pacing, and fix the expensive part of the scene. Not for grading a game’s visual direction.",
-      "upstreamRelPath": "modes/guided/skills/ga-performance/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-performance/SKILL.md",
+      "description": "Investigate startup latency, frame spikes, memory churn, excessive draw calls and slow restarts or missing WebGL geometry. 性能、卡顿与渲染异常。 Not for release administration.",
+      "upstreamDescription": "Investigate startup latency, frame spikes, memory churn, excessive draw calls and slow restarts or missing WebGL geometry. 性能、卡顿与渲染异常。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-performance/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-performance/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-performance",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-performance",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-physics-tuning",
@@ -11786,17 +11734,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Tune deterministic movement, forces, contacts and sensors in a Game-Anything game.",
-      "upstreamDescription": "Tune deterministic movement, forces, contacts and sensors in a Game-Anything game. Use for tunneling, jitter, slopes, friction, braking, jumps and fixed-tick browser/headless parity. Not for camera smoothing, input binding or decorative effects.",
-      "upstreamRelPath": "modes/guided/skills/ga-physics-tuning/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-physics-tuning/SKILL.md",
+      "description": "Tune jump arcs, braking, slopes, contact response, collision tunneling and physical consistency across frame rates. 物理与碰撞。 Not for release administration.",
+      "upstreamDescription": "Tune jump arcs, braking, slopes, contact response, collision tunneling and physical consistency across frame rates. 物理与碰撞。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-physics-tuning/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-physics-tuning/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-physics-tuning",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-physics-tuning",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-playtest-research",
@@ -11814,17 +11762,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Observe where a first-time player gets stuck.",
-      "upstreamDescription": "Observe where a first-time player gets stuck. Run an uncoached five-minute think-aloud, collect optional local telemetry, and hand the evidence to the newcomer check. Not for replacing consent or observing a player remotely.",
-      "upstreamRelPath": "modes/guided/skills/ga-playtest-research/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-playtest-research/SKILL.md",
+      "description": "Interpret playtests, independent player reports, missed interactions and replay differences. 玩家心理、重玩性、试玩评审与盲玩迭代。 Not for publishing or project administration.",
+      "upstreamDescription": "Interpret playtests, independent player reports, missed interactions and replay differences. 玩家心理、重玩性、试玩评审与盲玩迭代。 Not for publishing or project administration.",
+      "upstreamRelPath": "integrations/skills/ga-playtest-research/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-playtest-research/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-playtest-research",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-playtest-research",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-procedural-content",
@@ -11842,17 +11790,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Generate solvable, replayable maps, encounters, or cases for Game-Anything from a seed.",
-      "upstreamDescription": "Generate solvable, replayable maps, encounters, or cases for Game-Anything from a seed. Use when variation needs constraints, deterministic retry, seed sampling and inspection of bad rolls. Not for hand-authoring individual levels or adding decorative randomness.",
-      "upstreamRelPath": "modes/guided/skills/ga-procedural-content/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-procedural-content/SKILL.md",
+      "description": "Generate solvable maps, puzzle cases and varied encounters, validate seeds and diagnose impossible routes. 程序化生成。 Not for release administration.",
+      "upstreamDescription": "Generate solvable maps, puzzle cases and varied encounters, validate seeds and diagnose impossible routes. 程序化生成。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-procedural-content/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-procedural-content/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-procedural-content",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-procedural-content",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-production",
@@ -11872,15 +11820,43 @@
       ],
       "description": "Turn the chosen activity into a playable Game-Anything slice and grow it through content milestones.",
       "upstreamDescription": "Turn the chosen activity into a playable Game-Anything slice and grow it through content milestones. Use after concept selection to plan, build, review or resume a game whose domain drives the rules. Not for choosing the activity or grading a finished build.",
-      "upstreamRelPath": "modes/guided/skills/ga-production/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-production/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-production/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-production/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-production",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-production",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
+    },
+    {
+      "id": "game-anything/ga-project",
+      "name": "ga-project",
+      "frontmatterName": "ga-project",
+      "sourceId": "game-anything",
+      "sourceName": "Game-Anything",
+      "kind": "skill-repo",
+      "sync": "index",
+      "official": false,
+      "tag": "Games",
+      "category": "3D, Shaders & Games",
+      "labels": [
+        "games",
+        "interactive",
+        "learning"
+      ],
+      "description": "Create reusable moves, 3D routes, Blender assets, bilingual quests and resource ledgers.",
+      "upstreamDescription": "Create reusable moves, 3D routes, Blender assets, bilingual quests and resource ledgers. Inspect and edit existing Unreal 5, Unity 6 and Godot 4 projects, query nodes and dependencies, preview scene changes, run native tests, capture frames, export and recover. Not for publishing or executing untrusted projects.",
+      "upstreamRelPath": "integrations/skills/ga-project/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-project/SKILL.md",
+      "repoUrl": "https://github.com/HKUDS/Game-Anything",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-project",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-qa",
@@ -11900,15 +11876,15 @@
       ],
       "description": "Run the Game-Anything long-session browser diagnostic for resource leaks, missed input, late frame drops, save/restore, language switching and content repetition.",
       "upstreamDescription": "Run the Game-Anything long-session browser diagnostic for resource leaks, missed input, late frame drops, save/restore, language switching and content repetition. Use before handing off a longer playable build. Not for first-screen comprehension or art review.",
-      "upstreamRelPath": "modes/guided/skills/ga-qa/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-qa/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-qa/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-qa/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-qa",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-qa",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-release",
@@ -11928,15 +11904,15 @@
       ],
       "description": "Prepare a local, bilingual store page and showcase kit from real browser play.",
       "upstreamDescription": "Prepare a local, bilingual store page and showcase kit from real browser play. Use for store copy, key art, titled covers (ga pack), a gameplay GIF, game capsules, screenshot captions, a gameplay trailer, hub media, or release handoff. Not for publishing to an external store.",
-      "upstreamRelPath": "modes/guided/skills/ga-release/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-release/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-release/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-release/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-release",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-release",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-review",
@@ -11956,15 +11932,15 @@
       ],
       "description": "Independently judge a Game-Anything build against its frozen requirement contract and knowledge map, writing qa/review.json with a verdict and evidence for every visual and play requirement and a…",
       "upstreamDescription": "Independently judge a Game-Anything build against its frozen requirement contract and knowledge map, writing qa/review.json with a verdict and evidence for every visual and play requirement and a check of the knowledge tags. Use in a session separate from the one that built the game. Not for building or fixing the game, and never by the builder.",
-      "upstreamRelPath": "modes/guided/skills/ga-review/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-review/SKILL.md",
+      "upstreamRelPath": "integrations/skills/ga-review/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-review/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-review",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-review",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-save-progression",
@@ -11982,17 +11958,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Build local progress, checkpoints, resume and versioned saves for a Game-Anything game.",
-      "upstreamDescription": "Build local progress, checkpoints, resume and versioned saves for a Game-Anything game. Use when a run spans sessions, choices persist, a content update changes IDs or recovery must survive a reload. Not for cloud accounts, monetization or economic balance.",
-      "upstreamRelPath": "modes/guided/skills/ga-save-progression/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-save-progression/SKILL.md",
+      "description": "Handle saves, retries, persistence, migration, progression unlocks and duplicate rewards. 存档与进度恢复。 Not for release administration.",
+      "upstreamDescription": "Handle saves, retries, persistence, migration, progression unlocks and duplicate rewards. 存档与进度恢复。 Not for release administration.",
+      "upstreamRelPath": "integrations/skills/ga-save-progression/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-save-progression/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-save-progression",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-save-progression",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-start",
@@ -12010,17 +11986,45 @@
         "interactive",
         "learning"
       ],
-      "description": "Start, resume or polish an original Game-Anything game. Resolve the project's creation mode before reading craft guidance. Not for general coding requests.",
-      "upstreamDescription": "Start, resume or polish an original Game-Anything game. Resolve the project's creation mode before reading craft guidance. Not for general coding requests.",
-      "upstreamRelPath": "modes/guided/skills/ga-start/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-start/SKILL.md",
+      "description": "Create a new playable game from a brief or reshape a prototype. Choose what to make playable first and what to leave open. Not for packaging or publishing.",
+      "upstreamDescription": "Create a new playable game from a brief or reshape a prototype. Choose what to make playable first and what to leave open. Not for packaging or publishing.",
+      "upstreamRelPath": "integrations/skills/ga-start/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-start/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-start",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-start",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
+    },
+    {
+      "id": "game-anything/ga-threejs",
+      "name": "ga-threejs",
+      "frontmatterName": "ga-threejs",
+      "sourceId": "game-anything",
+      "sourceName": "Game-Anything",
+      "kind": "skill-repo",
+      "sync": "index",
+      "official": false,
+      "tag": "Games",
+      "category": "3D, Shaders & Games",
+      "labels": [
+        "games",
+        "interactive",
+        "learning"
+      ],
+      "description": "Build an offline Three.js or WebGL game with playable scale, readable depth, local modules, lighting, procedural scenery and reliable camera movement.",
+      "upstreamDescription": "Build an offline Three.js or WebGL game with playable scale, readable depth, local modules, lighting, procedural scenery and reliable camera movement. 三维场景、3D 网页游戏、离线依赖、空间辨识。 Not for unrelated server development.",
+      "upstreamRelPath": "integrations/skills/ga-threejs/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-threejs/SKILL.md",
+      "repoUrl": "https://github.com/HKUDS/Game-Anything",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-threejs",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/ga-ux-flow",
@@ -12038,17 +12042,17 @@
         "interactive",
         "learning"
       ],
-      "description": "Design and check the player experience of a Game-Anything game at studio level - screen state diagram, core-loop interaction cost (pointing-time model, choice-time model), spatial and information…",
-      "upstreamDescription": "Design and check the player experience of a Game-Anything game at studio level - screen state diagram, core-loop interaction cost (pointing-time model, choice-time model), spatial and information flow, first 30 s / 1 min / 5 min onboarding, HUD hierarchy with consequence previews and warnings before failure, responsive layouts and touch targets, game feel (latency, anticipation-impact-settle, shake, hit-stop, flash limits) and web accessibility standard version 2.2 / game accessibility guidance. Writes design/flow.md and runs the UX review and usability test. Not for game rules or the knowledge-mechanic mapping (ga-game-design), the visual style (ga-art-direction) or code structure (ga-build).",
-      "upstreamRelPath": "modes/guided/skills/ga-ux-flow/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/ga-ux-flow/SKILL.md",
+      "description": "Design onboarding, HUD hierarchy, navigation and retry flow. 新手引导、信息层级、暂停和重试。 Not for publishing or project administration.",
+      "upstreamDescription": "Design onboarding, HUD hierarchy, navigation and retry flow. 新手引导、信息层级、暂停和重试。 Not for publishing or project administration.",
+      "upstreamRelPath": "integrations/skills/ga-ux-flow/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/ga-ux-flow/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill ga-ux-flow",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill ga-ux-flow",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "game-anything/game-anything",
@@ -12066,17 +12070,45 @@
         "interactive",
         "learning"
       ],
-      "description": "Reference for existing staged Guided projects, checkpoints and formal release. Use it to resume an existing checkpoint. Not for starting a new game, which uses ga-start.",
-      "upstreamDescription": "Reference for existing staged Guided projects, checkpoints and formal release. Use it to resume an existing checkpoint. Not for starting a new game, which uses ga-start.",
-      "upstreamRelPath": "modes/guided/skills/game-anything/SKILL.md",
-      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/modes/guided/skills/game-anything/SKILL.md",
+      "description": "Inspect project milestones, player evidence and the requirements for a formal release. Use for stage-specific review and delivery decisions. Not for starting a new game, which uses ga-start.",
+      "upstreamDescription": "Inspect project milestones, player evidence and the requirements for a formal release. Use for stage-specific review and delivery decisions. Not for starting a new game, which uses ga-start.",
+      "upstreamRelPath": "integrations/skills/game-anything/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/game-anything/SKILL.md",
       "repoUrl": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
-      "installCommand": "npx skills add https://github.com/HKUDS/Game-Anything/tree/main/modes/guided --skill game-anything",
-      "commitSha": "74110d05ab7de2a62f6385457d1a6271dacf9f6c",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill game-anything",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
+    },
+    {
+      "id": "game-anything/game-tools",
+      "name": "game-tools",
+      "frontmatterName": "game-tools",
+      "sourceId": "game-anything",
+      "sourceName": "Game-Anything",
+      "kind": "skill-repo",
+      "sync": "index",
+      "official": false,
+      "tag": "Games",
+      "category": "3D, Shaders & Games",
+      "labels": [
+        "games",
+        "interactive",
+        "learning"
+      ],
+      "description": "Develop, debug and playtest a browser game with real input, reuse GameHub components, interpret player feedback and retest edits. Not for generic coding tasks.",
+      "upstreamDescription": "Develop, debug and playtest a browser game with real input, reuse GameHub components, interpret player feedback and retest edits. Not for generic coding tasks.",
+      "upstreamRelPath": "integrations/skills/game-tools/SKILL.md",
+      "upstreamSkillUrl": "https://github.com/HKUDS/Game-Anything/blob/main/integrations/skills/game-tools/SKILL.md",
+      "repoUrl": "https://github.com/HKUDS/Game-Anything",
+      "installTarget": "HKUDS/Game-Anything",
+      "installCommand": "npx skills add HKUDS/Game-Anything --skill game-tools",
+      "commitSha": "5480b6f9c67433d12b86ebfa988332752b3763cc",
+      "license": "MIT",
+      "status": "synced",
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     },
     {
       "id": "reference-to-game/reference-to-game",
@@ -12104,7 +12136,7 @@
       "commitSha": "6a00e491f578bbfcbdba45f0c7bddf4693016e61",
       "license": "MIT",
       "status": "synced",
-      "lastSynced": "2026-12-21T15:44:52.787Z"
+      "lastSynced": "2026-12-28T15:19:01.285Z"
     }
   ],
   "workflows": [],

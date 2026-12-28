@@ -2462,9 +2462,8 @@
       "kind": "skill-repo",
       "repo": "HKUDS/Game-Anything",
       "branch": "main",
-      "subdir": "modes/guided/skills",
+      "subdir": "integrations/skills",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "installTarget": "https://github.com/HKUDS/Game-Anything/tree/main/modes/guided",
       "license": "MIT",
       "tag": "Games",
       "category": "3D, Shaders & Games",
@@ -2477,6 +2476,14 @@
       "whenToUse": "Building full playable interactive learning or domain-rule games with playtest loops.",
       "sync": "index",
       "include": "*",
+      "exclude": [
+        "ga-art-polish",
+        "ga-blender",
+        "ga-mod",
+        "ga-online",
+        "ga-simulation",
+        "ga-workshop"
+      ],
       "skills": {}
     },
     {

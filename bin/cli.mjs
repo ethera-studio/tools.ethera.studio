@@ -1252,8 +1252,9 @@ function buildAuthorPlans(catalog, selectedSet, opts) {
     const target = src.installTarget || src.repo;
     const args = ["--yes", "skills", "add", target];
 
-    // Never pass `--skill *` for local ethera-studio/tools.ethera.studio sources so unrelated local skills/playbooks aren't swept in
-    if (allInSource && !isLocalSource) {
+    // The upstream wildcard would include skills filtered out of the catalog.
+    const useWildcard = allInSource && !isLocalSource && !src.hasExcludedSkills;
+    if (useWildcard) {
       args.push("--skill", "*");
     } else {
       args.push("--skill", ...picked.map((s) => s.name));
@@ -1271,7 +1272,7 @@ function buildAuthorPlans(catalog, selectedSet, opts) {
     plans.push({
       source: src,
       pickedCount: picked.length,
-      allInSource: allInSource && !isLocalSource,
+      allInSource: useWildcard,
       cmd: "npx",
       args,
       display: `npx skills add ${target} ${displayArgs.join(" ")}`.trim(),

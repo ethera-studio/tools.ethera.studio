@@ -566,7 +566,6 @@ function main() {
         source.url ||
         (source.installTarget && /^https?:\/\//.test(source.installTarget) ? source.installTarget : null) ||
         (source.repo ? `https://github.com/${source.repo}` : null);
-      const sourceInstallCommand = source.installCommand || `npx skills add ${installTarget}`;
 
       const shouldFetch = !DOCS_ONLY && !CHECK_ONLY && (!ONLY_SOURCE || ONLY_SOURCE === source.id);
       let sourceStatus = prevSource?.status || "synced";
@@ -647,6 +646,7 @@ function main() {
       }
 
       const excludeSet = new Set(source.exclude || []);
+      const hasExcludedSkills = excludeSet.size > 0;
       let selected = discoveredList.filter((sk) => !excludeSet.has(sk.name));
       if (Array.isArray(source.include)) {
         const includeSet = new Set(source.include);
@@ -699,6 +699,9 @@ function main() {
         });
       }
 
+      const skillSelector = hasExcludedSkills && skillNames.length ? ` --skill ${skillNames.join(" ")}` : "";
+      const sourceInstallCommand = source.installCommand || `npx skills add ${installTarget}${skillSelector}`;
+
       outputSources.push({
         id: source.id,
         name: source.name,
@@ -713,6 +716,7 @@ function main() {
         repoUrl,
         installTarget,
         installCommand: sourceInstallCommand,
+        ...(hasExcludedSkills ? { hasExcludedSkills } : {}),
         license: source.license || "MIT",
         category: source.category,
         labels: uniqueStrings(source.labels || []),
