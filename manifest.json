@@ -2482,6 +2482,7 @@
         "ga-mod",
         "ga-online",
         "ga-simulation",
+        "ga-threejs",
         "ga-workshop"
       ],
       "skills": {}
